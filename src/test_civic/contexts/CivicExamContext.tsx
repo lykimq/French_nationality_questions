@@ -10,6 +10,8 @@ import React, {
 import { createLogger } from "../../shared/utils/logger";
 import { processAllQuestions } from "../../shared/utils/questionUtils";
 import { loadCivicExamQuestions } from "../utils/civicExamDataLoader";
+import { loadCivicExamQuestionsFromDb } from "../utils/civicExamDbLoader";
+import { useDatabase } from "../../shared/contexts/DatabaseContext";
 import {
     CivicExamSessionProvider,
     useCivicExamSession,
@@ -134,14 +136,35 @@ export const CivicExamProvider: React.FC<{ children: ReactNode }> = ({
         CivicExamQuestionWithOptions[]
     >([]);
 
+    const { db, isDbReady } = useDatabase();
+
     useEffect(() => {
-        loadCivicExamQuestions()
-            .then(setCivicQuestions)
-            .catch((error) => {
-                logger.warn("Could not load civic exam questions:", error);
-                setCivicQuestions([]);
-            });
-    }, []);
+        const loadQuestions = async () => {
+            if (isDbReady && db) {
+                // Primary: load from SQLite
+                logger.info("Loading civic exam questions from database");
+                const dbQuestions = await loadCivicExamQuestionsFromDb(db);
+                if (dbQuestions.length > 0) {
+                    setCivicQuestions(dbQuestions);
+                    return;
+                }
+                logger.warn(
+                    "DB returned no civic questions — falling back to JSON"
+                );
+            }
+
+            // Fallback: JSON (original path)
+            logger.info("Loading civic exam questions from JSON (fallback)");
+            loadCivicExamQuestions()
+                .then(setCivicQuestions)
+                .catch((error) => {
+                    logger.warn("Could not load civic exam questions:", error);
+                    setCivicQuestions([]);
+                });
+        };
+
+        loadQuestions();
+    }, [isDbReady, db]);
 
     const allProcessedQuestions = civicQuestions as TestQuestion[];
 

@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
 
+import { DatabaseProvider } from "../contexts/DatabaseContext";
 import { DataProvider } from "../contexts/DataContext";
 import { IconProvider } from "../contexts/IconContext";
 import { ThemeProvider } from "../contexts/ThemeContext";
@@ -22,19 +23,21 @@ const AppProviders: React.FC<AppProvidersProps> = ({ children }) => {
     }, []);
 
     return (
-        <DataProvider>
-            <IconProvider>
-                <ThemeProvider>
-                    <TextFormattingProvider>
-                        <SpeechProvider>
-                            <CivicExamProvider>
-                                <MasteryProvider>{children}</MasteryProvider>
-                            </CivicExamProvider>
-                        </SpeechProvider>
-                    </TextFormattingProvider>
-                </ThemeProvider>
-            </IconProvider>
-        </DataProvider>
+        <DatabaseProvider>
+            <DataProvider>
+                <IconProvider>
+                    <ThemeProvider>
+                        <TextFormattingProvider>
+                            <SpeechProvider>
+                                <CivicExamProvider>
+                                    <MasteryProvider>{children}</MasteryProvider>
+                                </CivicExamProvider>
+                            </SpeechProvider>
+                        </TextFormattingProvider>
+                    </ThemeProvider>
+                </IconProvider>
+            </DataProvider>
+        </DatabaseProvider>
     );
 };
 
