@@ -1,120 +1,60 @@
-import { useState, useEffect, useRef } from "react";
-import { StyleSheet, View } from "react-native";
-import { SafeAreaView } from "react-native-safe-area-context";
+import React from "react";
+import { FlatList, Keyboard, StyleSheet, View } from "react-native";
+import {
+    useNavigation,
+    useRoute,
+    type NavigationProp,
+    type ParamListBase,
+} from "@react-navigation/native";
+import { useData } from "../shared/contexts/DataContext";
 import { useTheme } from "../shared/contexts/ThemeContext";
 import { FormattedText, ScreenHeader } from "../shared/components";
-import { useQuestionSearch, SEARCH_TAB_OPTIONS } from "../shared/hooks";
-import type { SearchSuggestion } from "../shared/utils/searchQuestions";
-import { clearStoredSearchHistory } from "../shared/utils/searchHistoryStorage";
-import {
-    SearchBar,
-    SearchSuggestions,
-    AdvancedSearchPanel,
-    SearchHistory,
-    SearchResults,
-    SearchStats,
-} from "./components";
+import { useQuestionSearch, type SearchResultQuestion } from "../shared/hooks";
+import { openSearchResult } from "../shared/utils/searchNavigation";
+import SearchField from "./components/SearchField";
+import ChapterChips from "./components/ChapterChips";
+import SearchHistory from "./components/SearchHistory";
+import SearchResultRow from "./components/SearchResultRow";
+
+const HOME_STACK_ROUTE = "QuestionSearch";
+
+const countLabel = (shown: number, total: number): string => {
+    const label = `${total} résultat${total > 1 ? "s" : ""}`;
+    return total > shown ? `${label} (${shown} premiers affichés)` : label;
+};
 
 const SearchScreen = () => {
     const { theme } = useTheme();
-    const [showAdvancedSearch, setShowAdvancedSearch] = useState(false);
-    const [showSuggestions, setShowSuggestions] = useState(false);
-    const [suggestionsDismissed, setSuggestionsDismissed] = useState(false);
-    const [pendingSelection, setPendingSelection] = useState<string | null>(
-        null
-    );
-    const selectionTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(
-        null
-    );
+    const navigation = useNavigation<NavigationProp<ParamListBase>>();
+    const route = useRoute();
+    const { questionsData } = useData();
+    const fromHome = route.name === HOME_STACK_ROUTE;
 
     const {
-        searchQuery,
-        setSearchQuery,
-        searchResults,
-        totalMatchCount,
-        searchSuggestions,
-        filters,
-        setFilters,
-        searchHistory,
-        setSearchHistory,
-        availableGroups,
-        getSearchStats,
-        performSearch,
-        resetFilters,
-        isSearching,
-    } = useQuestionSearch(SEARCH_TAB_OPTIONS);
+        query,
+        setQuery,
+        chapterId,
+        setChapterId,
+        chapters,
+        results,
+        totalCount,
+        history,
+        recordSearch,
+        clearHistory,
+    } = useQuestionSearch();
 
-    useEffect(() => {
-        const shouldShowSuggestions =
-            searchQuery.length >= 2 &&
-            searchSuggestions.length > 0 &&
-            !suggestionsDismissed;
-
-        setShowSuggestions(shouldShowSuggestions);
-    }, [searchQuery, searchSuggestions.length, suggestionsDismissed]);
-
-    useEffect(() => {
-        return () => {
-            if (selectionTimeoutRef.current) {
-                clearTimeout(selectionTimeoutRef.current);
-            }
-        };
-    }, []);
-
-    const clearSearch = () => {
-        setSearchQuery("");
-        setShowSuggestions(false);
-        setSuggestionsDismissed(false);
-        setPendingSelection(null);
-        if (selectionTimeoutRef.current) {
-            clearTimeout(selectionTimeoutRef.current);
-        }
-        performSearch("");
+    const openResult = (item: SearchResultQuestion) => {
+        recordSearch(query);
+        Keyboard.dismiss();
+        openSearchResult(
+            navigation,
+            item,
+            questionsData,
+            fromHome ? "homeStack" : "tabRoot"
+        );
     };
 
-    const handleSearchChange = (query: string) => {
-        setSuggestionsDismissed(false);
-        setSearchQuery(query);
-        if (pendingSelection) {
-            setPendingSelection(null);
-        }
-    };
-
-    const toggleAdvancedSearch = () => {
-        setShowAdvancedSearch(!showAdvancedSearch);
-    };
-
-    const applySuggestion = (suggestion: SearchSuggestion) => {
-        if (selectionTimeoutRef.current) {
-            clearTimeout(selectionTimeoutRef.current);
-        }
-
-        setPendingSelection(suggestion.text);
-        setSearchQuery(suggestion.text);
-        selectionTimeoutRef.current = setTimeout(() => {
-            setPendingSelection(null);
-            setSuggestionsDismissed(true);
-            setShowSuggestions(false);
-        }, 200);
-    };
-
-    const handleSearch = () => {
-        if (searchQuery.trim()) {
-            performSearch(searchQuery.trim(), undefined, {
-                recordHistory: true,
-            });
-            setSuggestionsDismissed(true);
-            setShowSuggestions(false);
-        }
-    };
-
-    const clearSearchHistory = () => {
-        setSearchHistory([]);
-        void clearStoredSearchHistory();
-    };
-
-    const { totalQuestions, livretQuestions, personalQuestions } =
-        getSearchStats();
+    const hasQuery = query.trim() !== "";
 
     return (
         <View
@@ -123,67 +63,51 @@ const SearchScreen = () => {
                 { backgroundColor: theme.colors.background },
             ]}
         >
-            <ScreenHeader title="Rechercher" />
+            <ScreenHeader
+                title="Rechercher"
+                onBack={fromHome ? () => navigation.goBack() : undefined}
+            />
+            <SearchField
+                value={query}
+                onChangeText={setQuery}
+                onSubmit={() => recordSearch(query)}
+                autoFocus={fromHome}
+            />
+            <ChapterChips
+                chapters={chapters}
+                selectedId={chapterId}
+                onSelect={setChapterId}
+            />
 
-            <View
-                style={[
-                    styles.searchContainer,
-                    { backgroundColor: theme.colors.background },
-                ]}
-            >
-                <SearchBar
-                    searchQuery={searchQuery}
-                    onSearchChange={handleSearchChange}
-                    onToggleAdvanced={toggleAdvancedSearch}
-                    showAdvanced={showAdvancedSearch}
-                    onClear={clearSearch}
-                    onSearch={handleSearch}
-                    isSearching={isSearching}
+            {hasQuery ? (
+                <FlatList
+                    data={results}
+                    keyExtractor={(item) => item.id}
+                    renderItem={({ item }) => (
+                        <SearchResultRow item={item} onPress={openResult} />
+                    )}
+                    keyboardShouldPersistTaps="handled"
+                    contentContainerStyle={styles.list}
+                    ListHeaderComponent={
+                        <FormattedText
+                            style={[
+                                styles.count,
+                                { color: theme.colors.textMuted },
+                            ]}
+                        >
+                            {totalCount === 0
+                                ? "Aucun résultat"
+                                : countLabel(results.length, totalCount)}
+                        </FormattedText>
+                    }
                 />
-
-                {showSuggestions && (
-                    <SearchSuggestions
-                        suggestions={searchSuggestions}
-                        onApplySuggestion={applySuggestion}
-                        highlightedSuggestion={pendingSelection}
-                    />
-                )}
-
-                {showAdvancedSearch && (
-                    <AdvancedSearchPanel
-                        filters={filters}
-                        availableGroups={availableGroups}
-                        onFilterChange={setFilters}
-                        onResetFilters={resetFilters}
-                    />
-                )}
-
-                <SearchStats
-                    totalQuestions={totalQuestions}
-                    livretQuestions={livretQuestions}
-                    personalQuestions={personalQuestions}
-                    hasActiveFilters={filters.groups.length > 0}
-                />
-            </View>
-
-            {searchQuery === "" && searchResults.length === 0 && (
+            ) : (
                 <SearchHistory
-                    history={searchHistory}
-                    onSelectQuery={(query) => {
-                        setSearchQuery(query);
-                        performSearch(query, undefined, {
-                            recordHistory: true,
-                        });
-                    }}
-                    onClearHistory={clearSearchHistory}
+                    history={history}
+                    onSelect={setQuery}
+                    onClear={clearHistory}
                 />
             )}
-
-            <SearchResults
-                results={searchResults}
-                searchQuery={searchQuery}
-                totalMatchCount={totalMatchCount}
-            />
         </View>
     );
 };
@@ -191,11 +115,13 @@ const SearchScreen = () => {
 const styles = StyleSheet.create({
     container: {
         flex: 1,
+    },
+    list: {
+        paddingHorizontal: 16,
         paddingBottom: 24,
     },
-    searchContainer: {
-        paddingHorizontal: 20,
-        paddingVertical: 15,
+    count: {
+        paddingVertical: 8,
     },
 });
 

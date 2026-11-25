@@ -18,8 +18,6 @@ const light: ThemeColors = {
     buttonText: "#FFFFFF",
     switchTrack: "#C9C9C6",
     switchThumb: "#FFFFFF",
-    headerBackground: "#1F4E9E",
-    headerText: "#FFFFFF",
 };
 
 const dark: ThemeColors = {
@@ -40,8 +38,6 @@ const dark: ThemeColors = {
     buttonText: "#0B1B33",
     switchTrack: "#555555",
     switchThumb: "#EDEDED",
-    headerBackground: "#1E1E1E",
-    headerText: "#EDEDED",
 };
 
 export const palettes: Record<ThemeMode, ThemeColors> = { light, dark };

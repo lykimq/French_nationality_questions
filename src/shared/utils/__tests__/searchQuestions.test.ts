@@ -7,7 +7,6 @@ import {
 import { normalizeForSearch } from "../stringUtils";
 import {
     buildSearchCatalog,
-    generateSearchSuggestions,
     searchQuestions,
     type SearchCatalog,
 } from "../searchQuestions";
@@ -82,11 +81,7 @@ describe("searchQuestions on the database catalog", () => {
 
     it("finds a question by its full id only, ignoring case", () => {
         expect(findIds(catalog, "P1_L_1")).toEqual(["p1_l_1"]);
-        expect(generateSearchSuggestions(catalog, "vpi_l_127", [])[0]).toEqual({
-            text: "vpi_l_127",
-            type: "id",
-            count: 1,
-        });
+        expect(findIds(catalog, "vpi_l_127")).toEqual(["vpi_l_127"]);
     });
 
     it("indexes each question with a unique key", () => {

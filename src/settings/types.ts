@@ -23,8 +23,6 @@ export interface ThemeColors {
     buttonText: string;
     switchTrack: string;
     switchThumb: string;
-    headerBackground: string;
-    headerText: string;
 }
 
 // Resolved theme provided to components by ThemeContext

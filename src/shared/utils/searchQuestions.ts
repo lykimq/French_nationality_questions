@@ -22,22 +22,9 @@ export interface SearchResultQuestion {
     contentSource: QuestionSource;
 }
 
-/** A group offered as a search filter, with its number of questions. */
-export interface GroupCount {
-    id: string;
-    title: string;
-    count: number;
-}
-
 export interface SearchFilters {
     groups: string[];
     searchIn: ("question" | "explanation" | "both")[];
-}
-
-export interface SearchSuggestion {
-    text: string;
-    type: "keyword" | "group" | "id" | "question";
-    count?: number;
 }
 
 export interface SearchCatalog {
@@ -245,120 +232,4 @@ export const searchQuestions = (
         results: results.slice(0, MAX_SEARCH_RESULTS),
         totalCount: results.length,
     };
-};
-
-const scoreSuggestionMatch = (text: string, normalizedQuery: string): number => {
-    const normalizedText = normalizeForSearch(text);
-    if (normalizedText.startsWith(normalizedQuery)) {
-        return 1000 - normalizedText.length;
-    }
-    const words = normalizedText.split(/\s+/);
-    for (const word of words) {
-        if (word.startsWith(normalizedQuery)) {
-            return 500 - word.length;
-        }
-    }
-    if (normalizedText.includes(normalizedQuery)) {
-        return 100 - normalizedText.length;
-    }
-    const textTokens = tokenize(normalizedText);
-    const queryTokens = tokenize(normalizedQuery);
-    let tokenScore = 0;
-    for (const qt of queryTokens) {
-        if (
-            textTokens.some((tt) => tt.startsWith(qt) || qt.startsWith(tt))
-        ) {
-            tokenScore += 10;
-        }
-    }
-    return tokenScore;
-};
-
-export const generateSearchSuggestions = (
-    catalog: SearchCatalog,
-    query: string,
-    availableGroups: readonly GroupCount[]
-): SearchSuggestion[] => {
-    if (query.length < 2) return [];
-
-    const suggestions: SearchSuggestion[] = [];
-    const normalizedQuery = normalizeForSearch(query);
-
-    availableGroups
-        .map((group) => ({
-            group,
-            score: scoreSuggestionMatch(group.title, normalizedQuery),
-        }))
-        .filter(({ score }) => score > 0)
-        .sort((a, b) => b.score - a.score)
-        .slice(0, 3)
-        .forEach(({ group }) => {
-            suggestions.push({
-                text: group.title,
-                type: "group",
-                count: group.count,
-            });
-        });
-
-    const questionSuggestions: Array<{ text: string; score: number }> = [];
-    for (const q of catalog.allQuestions) {
-        const score = scoreSuggestionMatch(q.question, normalizedQuery);
-        if (score >= 400) {
-            questionSuggestions.push({ text: q.question, score });
-        }
-    }
-    questionSuggestions
-        .sort((a, b) => b.score - a.score)
-        .slice(0, 3)
-        .forEach((entry) => {
-            suggestions.push({
-                text: entry.text,
-                type: "question",
-            });
-        });
-
-    const keywordMap = new Map<string, { count: number; score: number }>();
-    for (const tokens of catalog.questionTokens.values()) {
-        for (const word of tokens) {
-            if (word.length < 2) continue;
-            const score = scoreSuggestionMatch(word, normalizedQuery);
-            if (score > 0) {
-                const existing = keywordMap.get(word);
-                if (existing) {
-                    existing.count++;
-                    existing.score = Math.max(existing.score, score);
-                } else {
-                    keywordMap.set(word, { count: 1, score });
-                }
-            }
-        }
-    }
-
-    Array.from(keywordMap.entries())
-        .sort(([, aData], [, bData]) => {
-            if (bData.score !== aData.score) return bData.score - aData.score;
-            if (bData.count !== aData.count) return bData.count - aData.count;
-            return 0;
-        })
-        .slice(0, 6)
-        .forEach(([keyword, data]) => {
-            if (keyword.length >= 2) {
-                suggestions.push({
-                    text: keyword,
-                    type: "keyword",
-                    count: data.count,
-                });
-            }
-        });
-
-    const idMatches = questionsWithId(catalog.allQuestions, query);
-    if (idMatches.length > 0) {
-        suggestions.unshift({
-            text: idMatches[0].id,
-            type: "id",
-            count: idMatches.length,
-        });
-    }
-
-    return suggestions.slice(0, 8);
 };

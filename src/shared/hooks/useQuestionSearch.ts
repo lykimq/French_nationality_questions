@@ -1,238 +1,93 @@
-import { useState, useMemo, useEffect, useCallback, useRef } from "react";
+import { useState, useMemo, useEffect, useCallback } from "react";
 import { useSearchCatalog } from "./useSearchCatalog";
 import { useData } from "../contexts/DataContext";
 import { useDebouncedValue } from "./useDebouncedValue";
 import {
+    clearStoredSearchHistory,
     loadSearchHistory,
     persistSearchHistory,
 } from "../utils/searchHistoryStorage";
 import {
-    DEFAULT_SEARCH_FILTERS,
-    generateSearchSuggestions,
     searchQuestions,
-    type GroupCount,
     type SearchFilters,
     type SearchResultQuestion,
-    type SearchSuggestion,
 } from "../utils/searchQuestions";
 
-export type { SearchFilters, SearchResultQuestion, SearchSuggestion };
+export type { SearchResultQuestion };
 
-export type {
-    UseQuestionSearchFeatures,
-    UseQuestionSearchOptions,
-} from "./searchHookConfig";
+const SEARCH_DEBOUNCE_MS = 150;
+const MAX_HISTORY_ENTRIES = 8;
 
-export {
-    DEFAULT_SEARCH_FEATURES,
-    SEARCH_TAB_OPTIONS,
-    SEARCH_LIVE_OPTIONS,
-    mergeSearchOptions,
-} from "./searchHookConfig";
+export interface SearchChapter {
+    readonly id: string;
+    readonly title: string;
+}
 
-import {
-    DEFAULT_SEARCH_FEATURES,
-    type UseQuestionSearchFeatures,
-    type UseQuestionSearchOptions,
-} from "./searchHookConfig";
-
-const SUGGESTIONS_DEBOUNCE_MS = 120;
-
-export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
-    const features: Required<UseQuestionSearchFeatures> = {
-        ...DEFAULT_SEARCH_FEATURES,
-        ...options.features,
-    };
-    const debounceMs = options.debounceMs ?? 200;
-    const suggestionsDebounceMs =
-        options.suggestionsDebounceMs ?? SUGGESTIONS_DEBOUNCE_MS;
-
+export const useQuestionSearch = () => {
     const catalog = useSearchCatalog();
     const { questionsData } = useData();
-    const [searchQuery, setSearchQuery] = useState("");
-    const [searchHistory, setSearchHistory] = useState<string[]>([]);
-    const [searchSuggestions, setSearchSuggestions] = useState<
-        SearchSuggestion[]
-    >([]);
-    const [filters, setFilters] = useState<SearchFilters>(
-        DEFAULT_SEARCH_FILTERS
-    );
-    const suggestionsTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-    const historyLoadedRef = useRef(false);
+    const [query, setQuery] = useState("");
+    const [chapterId, setChapterId] = useState<string | null>(null);
+    const [history, setHistory] = useState<string[]>([]);
 
-    const debouncedQuery = useDebouncedValue(searchQuery.trim(), debounceMs);
-    const isSearching = searchQuery.trim() !== debouncedQuery;
+    const trimmedQuery = query.trim();
+    const debouncedQuery = useDebouncedValue(trimmedQuery, SEARCH_DEBOUNCE_MS);
+    const isSearching = trimmedQuery !== debouncedQuery;
 
     useEffect(() => {
-        if (!features.history) {
-            historyLoadedRef.current = false;
-            return;
-        }
-
         let cancelled = false;
-        historyLoadedRef.current = false;
-
         void loadSearchHistory().then((stored) => {
-            if (!cancelled) {
-                setSearchHistory(stored);
-                historyLoadedRef.current = true;
-            }
+            if (!cancelled) setHistory(stored);
         });
-
         return () => {
             cancelled = true;
         };
-    }, [features.history]);
+    }, []);
 
-    useEffect(() => {
-        if (!features.history || !historyLoadedRef.current) {
-            return;
-        }
-        void persistSearchHistory(searchHistory);
-    }, [searchHistory, features.history]);
-
-    const effectiveFilters = features.filters
-        ? filters
-        : DEFAULT_SEARCH_FILTERS;
-
-    const { searchResults, totalMatchCount } = useMemo(() => {
-        if (!debouncedQuery) {
-            return { searchResults: [], totalMatchCount: 0 };
-        }
-        const { results, totalCount } = searchQuestions(
-            catalog,
-            debouncedQuery,
-            effectiveFilters
-        );
-        return { searchResults: results, totalMatchCount: totalCount };
-    }, [catalog, debouncedQuery, effectiveFilters]);
-
-    const availableGroups: GroupCount[] = useMemo(
-        () =>
-            questionsData.groups.map((g) => ({
-                id: g.id,
-                title: g.title,
-                count: g.questions.length,
-            })),
+    const chapters: SearchChapter[] = useMemo(
+        () => questionsData.groups.map(({ id, title }) => ({ id, title })),
         [questionsData.groups]
     );
 
-    const recordSearchHistory = useCallback((query: string) => {
-        const trimmedQuery = query.trim();
-        if (!trimmedQuery || !features.history) {
-            return;
-        }
-        setSearchHistory((prev) => {
-            if (prev.includes(trimmedQuery)) {
-                return prev;
-            }
-            return [trimmedQuery, ...prev.slice(0, 9)];
-        });
-    }, [features.history]);
+    const { results, totalCount } = useMemo(() => {
+        if (!debouncedQuery) return { results: [], totalCount: 0 };
+        const filters: SearchFilters = {
+            groups: chapterId ? [chapterId] : [],
+            searchIn: ["both"],
+        };
+        return searchQuestions(catalog, debouncedQuery, filters);
+    }, [catalog, debouncedQuery, chapterId]);
 
-    const performSearch = useCallback(
-        (
-            query: string,
-            appliedFilters: SearchFilters = effectiveFilters,
-            searchOptions?: { recordHistory?: boolean }
-        ) => {
-            const trimmedQuery = query.trim();
-            if (trimmedQuery === "") {
-                setSearchQuery("");
-                return;
-            }
-
-            if (features.filters) {
-                setFilters(appliedFilters);
-            }
-            setSearchQuery(trimmedQuery);
-
-            if (searchOptions?.recordHistory) {
-                recordSearchHistory(trimmedQuery);
-            }
+    const recordSearch = useCallback(
+        (text: string) => {
+            const entry = text.trim();
+            if (!entry) return;
+            const next = [entry, ...history.filter((h) => h !== entry)].slice(
+                0,
+                MAX_HISTORY_ENTRIES
+            );
+            setHistory(next);
+            void persistSearchHistory(next);
         },
-        [effectiveFilters, features.filters, recordSearchHistory]
+        [history]
     );
 
-    const resetFilters = useCallback(() => {
-        setFilters(DEFAULT_SEARCH_FILTERS);
+    const clearHistory = useCallback(() => {
+        setHistory([]);
+        void clearStoredSearchHistory();
     }, []);
 
-    useEffect(() => {
-        if (!features.suggestions) {
-            return;
-        }
-
-        return () => {
-            if (suggestionsTimeoutRef.current) {
-                clearTimeout(suggestionsTimeoutRef.current);
-            }
-        };
-    }, [features.suggestions]);
-
-    useEffect(() => {
-        if (!features.suggestions) {
-            return;
-        }
-
-        if (suggestionsTimeoutRef.current) {
-            clearTimeout(suggestionsTimeoutRef.current);
-        }
-
-        if (searchQuery.length < 2) {
-            setSearchSuggestions([]);
-            return;
-        }
-
-        suggestionsTimeoutRef.current = setTimeout(() => {
-            setSearchSuggestions(
-                generateSearchSuggestions(
-                    catalog,
-                    searchQuery,
-                    availableGroups
-                )
-            );
-        }, suggestionsDebounceMs);
-
-        return () => {
-            if (suggestionsTimeoutRef.current) {
-                clearTimeout(suggestionsTimeoutRef.current);
-            }
-        };
-    }, [
-        searchQuery,
-        catalog,
-        availableGroups,
-        features.suggestions,
-        suggestionsDebounceMs,
-    ]);
-
-    const getSearchStats = useCallback(() => {
-        const totalQuestions = catalog.allQuestions.length;
-        const personalQuestions = catalog.allQuestions.filter(
-            (q) => q.contentSource === "vie_personnelle"
-        ).length;
-        const livretQuestions = totalQuestions - personalQuestions;
-
-        return { totalQuestions, livretQuestions, personalQuestions };
-    }, [catalog.allQuestions]);
-
     return {
-        searchQuery,
-        setSearchQuery,
-        searchResults,
-        results: searchResults,
-        totalMatchCount,
-        searchSuggestions,
-        filters,
-        setFilters,
-        searchHistory,
-        setSearchHistory,
-        availableGroups,
-        getSearchStats,
-        performSearch,
-        resetFilters,
+        query,
+        setQuery,
+        chapterId,
+        setChapterId,
+        chapters,
+        results,
+        totalCount,
         isSearching,
-        catalog,
+        history,
+        recordSearch,
+        clearHistory,
     };
 };

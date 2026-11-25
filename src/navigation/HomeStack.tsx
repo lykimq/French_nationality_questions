@@ -3,7 +3,7 @@ import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import HomeScreen from "../welcome/HomeScreen";
 import GroupQuestionsScreen from "../welcome/GroupQuestionsScreen";
 import GroupScreen from "../welcome/GroupScreen";
-import QuestionSearchScreen from "../welcome/QuestionSearchScreen";
+import SearchScreen from "../search/SearchScreen";
 import { useTheme } from "../shared/contexts/ThemeContext";
 
 const Stack = createNativeStackNavigator();
@@ -24,10 +24,7 @@ const HomeStack = () => {
                 name="GroupQuestions"
                 component={GroupQuestionsScreen}
             />
-            <Stack.Screen
-                name="QuestionSearch"
-                component={QuestionSearchScreen}
-            />
+            <Stack.Screen name="QuestionSearch" component={SearchScreen} />
         </Stack.Navigator>
     );
 };

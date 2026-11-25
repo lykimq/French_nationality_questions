@@ -1,104 +1,97 @@
 import React from "react";
-import { StyleSheet, View, ScrollView, TouchableOpacity } from "react-native";
-import { FormattedText } from "../../shared/components";
+import { StyleSheet, TouchableOpacity, View } from "react-native";
+import { Ionicons } from "@expo/vector-icons";
 import { useTheme } from "../../shared/contexts/ThemeContext";
+import { Button, FormattedText } from "../../shared/components";
 
 interface SearchHistoryProps {
-    history: string[];
-    onSelectQuery: (query: string) => void;
-    onClearHistory: () => void;
+    history: readonly string[];
+    onSelect: (text: string) => void;
+    onClear: () => void;
 }
 
-export const SearchHistory: React.FC<SearchHistoryProps> = ({
+const SearchHistory: React.FC<SearchHistoryProps> = ({
     history,
-    onSelectQuery,
-    onClearHistory,
+    onSelect,
+    onClear,
 }) => {
     const { theme } = useTheme();
 
     if (history.length === 0) {
-        return null;
+        return (
+            <FormattedText
+                style={[styles.hint, { color: theme.colors.textMuted }]}
+            >
+                Tapez un mot, un numéro de question ou une année.
+            </FormattedText>
+        );
     }
 
     return (
-        <View
-            style={[
-                styles.historyContainer,
-                { backgroundColor: theme.colors.background },
-            ]}
-        >
-            <View style={styles.historyHeader}>
+        <View style={styles.container}>
+            <View style={styles.header}>
                 <FormattedText
-                    style={[styles.historyTitle, { color: theme.colors.text }]}
+                    style={{ color: theme.colors.textMuted, fontWeight: "600" }}
                 >
-                    Recherches récentes:
+                    Recherches récentes
                 </FormattedText>
-                <TouchableOpacity onPress={onClearHistory}>
+                <Button
+                    variant="ghost"
+                    label="Effacer"
+                    accessibilityLabel="Effacer les recherches récentes"
+                    onPress={onClear}
+                />
+            </View>
+            {history.map((entry) => (
+                <TouchableOpacity
+                    key={entry}
+                    style={[
+                        styles.row,
+                        { borderBottomColor: theme.colors.divider },
+                    ]}
+                    onPress={() => onSelect(entry)}
+                    activeOpacity={0.7}
+                >
+                    <Ionicons
+                        name="time-outline"
+                        size={18}
+                        color={theme.colors.textMuted}
+                    />
                     <FormattedText
-                        style={[
-                            styles.clearHistoryText,
-                            { color: theme.colors.primary },
-                        ]}
+                        style={[styles.entry, { color: theme.colors.text }]}
+                        numberOfLines={1}
                     >
-                        Effacer
+                        {entry}
                     </FormattedText>
                 </TouchableOpacity>
-            </View>
-            <ScrollView horizontal showsHorizontalScrollIndicator={false}>
-                {history.map((item, index) => (
-                    <TouchableOpacity
-                        key={index}
-                        style={[
-                            styles.historyItem,
-                            {
-                                backgroundColor: theme.colors.card,
-                                borderColor: theme.colors.border,
-                            },
-                        ]}
-                        onPress={() => onSelectQuery(item)}
-                    >
-                        <FormattedText
-                            style={[
-                                styles.historyText,
-                                { color: theme.colors.text },
-                            ]}
-                        >
-                            {item}
-                        </FormattedText>
-                    </TouchableOpacity>
-                ))}
-            </ScrollView>
+            ))}
         </View>
     );
 };
 
 const styles = StyleSheet.create({
-    historyContainer: {
-        paddingHorizontal: 20,
-        paddingVertical: 10,
+    container: {
+        paddingHorizontal: 16,
     },
-    historyHeader: {
+    header: {
         flexDirection: "row",
-        justifyContent: "space-between",
         alignItems: "center",
-        marginBottom: 10,
+        justifyContent: "space-between",
     },
-    historyTitle: {
-        fontSize: 14,
-        fontWeight: "600",
+    row: {
+        flexDirection: "row",
+        alignItems: "center",
+        gap: 12,
+        minHeight: 48,
+        borderBottomWidth: StyleSheet.hairlineWidth,
     },
-    historyItem: {
-        paddingVertical: 8,
-        paddingHorizontal: 15,
-        borderWidth: 1,
-        borderRadius: 20,
-        marginRight: 10,
+    entry: {
+        flex: 1,
     },
-    historyText: {
-        fontSize: 13,
-    },
-    clearHistoryText: {
-        fontSize: 14,
-        fontWeight: "600",
+    hint: {
+        paddingHorizontal: 20,
+        paddingTop: 24,
     },
 });
+
+export default SearchHistory;
