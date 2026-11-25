@@ -14,7 +14,7 @@ const livretItem: SearchResultQuestion = {
     explanation: "Exp",
     categoryId: "cat-a",
     categoryTitle: "Cat A",
-    contentSource: "livret",
+    contentSource: "livret_2026",
 };
 
 const questionsData: FrenchQuestionsData = {

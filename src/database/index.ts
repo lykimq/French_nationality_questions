@@ -5,7 +5,7 @@
  * import paths stable as the internals evolve.
  *
  * Example:
- *   import { useDatabaseInit, getFlashcardQuestions } from '../database';
+ *   import { useDatabaseInit, getQuestionsByCategory } from '../database';
  */
 
 // Initialisation
@@ -13,20 +13,12 @@ export { useDatabaseInit } from "./useDatabaseInit";
 export type { DatabaseInitState } from "./useDatabaseInit";
 
 // Types
-export type {
-    CategoryRow,
-    SubCategoryRow,
-    CategoryWithSubCategories,
-    QuestionRow,
-    QuestionSource,
-} from "./types";
+export type { CategoryRow, QuestionRow, QuestionSource } from "./types";
 
 // Category repository
 export {
     getAllCategories,
     getCategoryById,
-    getSubCategoriesForCategory,
-    getAllCategoriesWithSubCategories,
     getCategoryQuestionCounts,
 } from "./repositories/categoryRepository";
 
@@ -40,9 +32,6 @@ export {
     getQuestionCountBySource,
     getQuestionCountByCategory,
     getSearchCatalogRows,
-    // Deprecated aliases (still work, kept for migration period)
-    getFlashcardQuestions,
-    getKnowledgeQuestions,
 } from "./repositories/questionRepository";
 
 // Seed version (for display in settings/debug)

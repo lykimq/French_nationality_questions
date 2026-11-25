@@ -44,7 +44,7 @@ export const DatabaseProvider: React.FC<{ children: ReactNode }> = ({
  * Example:
  *   const { db, isDbReady } = useDatabase();
  *   if (!isDbReady || !db) return <LoadingScreen />;
- *   const questions = await getFlashcardQuestions(db, categoryId);
+ *   const questions = await getQuestionsByCategory(db, categoryId);
  */
 export const useDatabase = (): DatabaseContextType => {
     return useContext(DatabaseContext);

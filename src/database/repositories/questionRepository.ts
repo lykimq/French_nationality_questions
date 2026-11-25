@@ -5,8 +5,8 @@
  * UI's perspective there are only CATEGORIES. The source field is kept as
  * internal metadata for debugging and admin, never to filter what users see.
  *
- *    getQuestionsByCategory(db, categoryId?, subCategoryId?, shuffle?)
- *     → All questions for a category, deduplicated, source-agnostic.
+ *    getQuestionsByCategory(db, categoryId?, shuffle?)
+ *     → All questions for a category, source-agnostic.
  */
 
 import type { SQLiteDatabase } from "expo-sqlite";
@@ -16,41 +16,25 @@ import type { QuestionRow, QuestionSource } from "../types";
 // 1. Unified content review queries
 // ─────────────────────────────────────────────────────────────────────────────
 
-/**
- * Returns all questions for a category (or sub-category), regardless of source.
- * Deduplication is guaranteed at the DB level via the content_fingerprint index.
- *
- * Questions are ordered by source priority, then sort_order, so that the
- * 2026 livret comes first: livret_2026 > new_livret > formation
- *
- * @param categoryId    Optional - omit to get all categories.
- * @param subCategoryId Optional - drill down to a sub-category.
- * @param shuffle       If true, questions are returned in random order.
- */
+/** Livret questions first, then the personal interview questions. */
 const sourcePriorityOrder = (table = ""): string => `ORDER BY
     CASE ${table}source
         WHEN 'livret_2026' THEN 1
-        WHEN 'new_livret'  THEN 2
-        ELSE 3
+        ELSE 2
     END ASC,
     ${table}sort_order ASC`;
 
+/**
+ * Returns all questions for a category, or all questions without one.
+ * With `shuffle` the order is random.
+ */
 export const getQuestionsByCategory = async (
     db: SQLiteDatabase,
     categoryId?: string,
-    subCategoryId?: string,
     shuffle = false
 ): Promise<readonly QuestionRow[]> => {
     const orderClause = shuffle ? "ORDER BY RANDOM()" : sourcePriorityOrder();
 
-    if (subCategoryId) {
-        return db.getAllAsync<QuestionRow>(
-            `SELECT * FROM questions
-             WHERE sub_category_id = ?
-             ${orderClause}`,
-            [subCategoryId]
-        );
-    }
     if (categoryId) {
         return db.getAllAsync<QuestionRow>(
             `SELECT * FROM questions
@@ -130,7 +114,6 @@ export interface SearchCatalogRow {
     readonly id: string;
     readonly question: string;
     readonly explanation: string;
-    readonly image_path: string | null;
     readonly source: QuestionSource;
     readonly category_id: string;
     readonly category_title: string;
@@ -141,7 +124,7 @@ export interface SearchCatalogRow {
 
 // Matching runs in memory because SQLite LIKE does not fold accents.
 export const SEARCH_CATALOG_SQL = `
-    SELECT q.id, q.question, q.explanation, q.image_path, q.source,
+    SELECT q.id, q.question, q.explanation, q.source,
            q.category_id, c.title AS category_title,
            s.title AS section_title, k.keywords
     FROM questions q
@@ -156,21 +139,3 @@ export const getSearchCatalogRows = async (
     db: SQLiteDatabase
 ): Promise<readonly SearchCatalogRow[]> =>
     db.getAllAsync<SearchCatalogRow>(SEARCH_CATALOG_SQL);
-
-// ─────────────────────────────────────────────────────────────────────────────
-// Kept for backwards compatibility - internally use getQuestionsByCategory
-// ─────────────────────────────────────────────────────────────────────────────
-
-/** @deprecated Use getQuestionsByCategory(db, categoryId, undefined, shuffle) */
-export const getFlashcardQuestions = (
-    db: SQLiteDatabase,
-    categoryId?: string,
-    shuffle = false
-) => getQuestionsByCategory(db, categoryId, undefined, shuffle);
-
-/** @deprecated Use getQuestionsByCategory(db, categoryId, subCategoryId) */
-export const getKnowledgeQuestions = (
-    db: SQLiteDatabase,
-    categoryId?: string,
-    subCategoryId?: string
-) => getQuestionsByCategory(db, categoryId, subCategoryId);

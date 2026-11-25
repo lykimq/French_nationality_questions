@@ -53,7 +53,7 @@ export const loadAllQuestionsFromDb = async (
     const frenchCategories: FrenchCategory[] = [];
 
     for (const cat of categories) {
-        // getQuestionsByCategory returns all sources merged, sorted by richness
+        // getQuestionsByCategory returns livret questions first, then personal ones
         const questions = await getQuestionsByCategory(db, cat.id);
         if (questions.length > 0) {
             frenchCategories.push(buildFrenchCategory(cat, questions));

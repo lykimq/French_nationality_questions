@@ -6,7 +6,7 @@
 import type { SeedRows } from "./plan";
 
 /** Bump when the seeded content changes, so installed apps re-seed. */
-export const SEED_VERSION = 3;
+export const SEED_VERSION = 4;
 
 export type SeedValue = string | number | null;
 
@@ -22,7 +22,6 @@ const CONTENT_TABLES = [
     "questions",
     "sections",
     "chapters",
-    "sub_categories",
     "categories",
 ] as const;
 
@@ -57,11 +56,6 @@ export const seedStatements = (
         rows.categories
     ),
     insertInto(
-        "sub_categories",
-        ["id", "category_id", "title", "sort_order"],
-        rows.subCategories
-    ),
-    insertInto(
         "chapters",
         ["id", "title", "sort_order", "page_start", "page_end"],
         rows.chapters
@@ -92,16 +86,13 @@ export const seedStatements = (
         [
             "id",
             "category_id",
-            "sub_category_id",
             "section_id",
             "question",
             "explanation",
-            "image_path",
             "source",
             "source_file",
             "source_page_start",
             "source_page_end",
-            "needs_review",
             "sort_order",
             "content_fingerprint",
         ],

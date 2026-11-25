@@ -1,15 +1,11 @@
 /**
  * Category repository.
  *
- * All read queries against the `categories` and `sub_categories` tables.
+ * All read queries against the `categories` table.
  */
 
 import type { SQLiteDatabase } from "expo-sqlite";
-import type {
-    CategoryRow,
-    SubCategoryRow,
-    CategoryWithSubCategories,
-} from "../types";
+import type { CategoryRow } from "../types";
 
 export const getAllCategories = async (
     db: SQLiteDatabase
@@ -27,34 +23,6 @@ export const getCategoryById = async (
         "SELECT * FROM categories WHERE id = ?",
         [id]
     );
-};
-
-export const getSubCategoriesForCategory = async (
-    db: SQLiteDatabase,
-    categoryId: string
-): Promise<readonly SubCategoryRow[]> => {
-    return db.getAllAsync<SubCategoryRow>(
-        "SELECT * FROM sub_categories WHERE category_id = ? ORDER BY sort_order ASC",
-        [categoryId]
-    );
-};
-
-/**
- * Returns all categories with their sub-categories pre-loaded.
- * Useful for rendering the home/category navigation screen.
- */
-export const getAllCategoriesWithSubCategories = async (
-    db: SQLiteDatabase
-): Promise<readonly CategoryWithSubCategories[]> => {
-    const categories = await getAllCategories(db);
-    const result: CategoryWithSubCategories[] = [];
-
-    for (const cat of categories) {
-        const subCategories = await getSubCategoriesForCategory(db, cat.id);
-        result.push({ ...cat, subCategories });
-    }
-
-    return result;
 };
 
 /**

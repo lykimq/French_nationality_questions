@@ -444,18 +444,6 @@
             "image": null
         },
         {
-            "id": "vpi_l_75",
-            "question": "Qu'est-ce que le principe de confidentialité dans le domaine de la santé ?",
-            "explanation": "Le secret médical : les informations de santé sont protégées et ne peuvent être divulguées sans accord du patient.",
-            "image": null
-        },
-        {
-            "id": "vpi_l_76",
-            "question": "À quoi sert la carte Vitale ?",
-            "explanation": "Elle atteste des droits à l'Assurance Maladie et permet le remboursement électronique des soins.",
-            "image": null
-        },
-        {
             "id": "vpi_l_77",
             "question": "À quoi sert une mutuelle santé ?",
             "explanation": "À compléter les remboursements de l'Assurance Maladie pour réduire le reste à charge.",

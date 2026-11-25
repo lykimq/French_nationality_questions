@@ -5,15 +5,15 @@ import { useTheme } from "../../shared/contexts/ThemeContext";
 
 interface SearchStatsProps {
     totalQuestions: number;
-    mainQuestions: number;
-    historyQuestions: number;
+    livretQuestions: number;
+    personalQuestions: number;
     hasActiveFilters: boolean;
 }
 
 export const SearchStats: React.FC<SearchStatsProps> = ({
     totalQuestions,
-    mainQuestions,
-    historyQuestions,
+    livretQuestions,
+    personalQuestions,
     hasActiveFilters,
 }) => {
     const { theme } = useTheme();
@@ -23,7 +23,7 @@ export const SearchStats: React.FC<SearchStatsProps> = ({
             <FormattedText
                 style={[styles.statsText, { color: theme.colors.textMuted }]}
             >
-                {`${totalQuestions} questions disponibles (${mainQuestions} principales + ${historyQuestions} histoire)`}
+                {`${totalQuestions} questions disponibles (${livretQuestions} livret + ${personalQuestions} vie personnelle)`}
             </FormattedText>
             {hasActiveFilters && (
                 <FormattedText

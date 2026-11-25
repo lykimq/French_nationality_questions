@@ -28,8 +28,8 @@ const SEED_SQL = `
             'L’hymne national.', 'livret_2026', 'p-08.md', 8, 8, 'fp1');
     INSERT INTO questions (id, category_id, question, explanation, source,
             source_file, content_fingerprint)
-        VALUES ('pv_f_250', 'valeurs', 'Qu’est-ce qu’une devise ?',
-            'Liberté, Égalité, Fraternité.', 'formation', 'pv.json', 'fp2');
+        VALUES ('vpi_l_127', 'valeurs', 'Qu’est-ce qu’une devise ?',
+            'Liberté, Égalité, Fraternité.', 'vie_personnelle', 'vp.json', 'fp2');
 `;
 
 const loadCatalog = (): SearchCatalog => {
@@ -74,15 +74,17 @@ describe("searchQuestions on the database catalog", () => {
     });
 
     it("ranks first a question typed with keyboard apostrophes, any case", () => {
-        expect(findIds(catalog, "QU'EST-CE QU'UNE DEVISE")[0]).toBe("pv_f_250");
+        expect(findIds(catalog, "QU'EST-CE QU'UNE DEVISE")[0]).toBe(
+            "vpi_l_127"
+        );
     });
 
-    it("keeps formation as the content source and ids above 200", () => {
-        const formation = catalog.allQuestions.find(
-            (q) => q.rawQuestionId === "pv_f_250"
+    it("keeps the source of a personal question and ids above 100", () => {
+        const personal = catalog.allQuestions.find(
+            (q) => q.rawQuestionId === "vpi_l_127"
         );
-        expect(formation?.contentSource).toBe("formation");
-        expect(catalog.idRange.max).toBe(250);
+        expect(personal?.contentSource).toBe("vie_personnelle");
+        expect(catalog.idRange.max).toBe(127);
     });
 
     it("indexes each question with a unique key", () => {

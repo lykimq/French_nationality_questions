@@ -235,12 +235,12 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
 
     const getSearchStats = useCallback(() => {
         const totalQuestions = catalog.allQuestions.length;
-        const historyQuestions = catalog.allQuestions.filter(
-            (q) => q.contentSource === "formation"
+        const personalQuestions = catalog.allQuestions.filter(
+            (q) => q.contentSource === "vie_personnelle"
         ).length;
-        const mainQuestions = totalQuestions - historyQuestions;
+        const livretQuestions = totalQuestions - personalQuestions;
 
-        return { totalQuestions, mainQuestions, historyQuestions };
+        return { totalQuestions, livretQuestions, personalQuestions };
     }, [catalog.allQuestions]);
 
     return {

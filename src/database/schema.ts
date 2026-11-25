@@ -4,7 +4,7 @@
  * schemaUpgradeSql with the steps from the previous version.
  */
 
-export const SCHEMA_VERSION = 2;
+export const SCHEMA_VERSION = 3;
 
 export const DB_NAME = "french_questions.db";
 
@@ -12,11 +12,8 @@ export const DB_NAME = "french_questions.db";
 export const LIVRET_LAST_PAGE = 83;
 
 /**
- * Content tables dropped when upgrading from v1 (v2 has no answers table:
- * the civic exam MCQ was removed). They hold only data
- * seeded from bundled JSON (user progress lives in AsyncStorage), and
- * SQLite cannot ALTER a CHECK constraint, so they are rebuilt and re-seeded.
- * Children before parents so foreign keys never dangle.
+ * Content tables dropped when upgrading from v1 or v2; they hold only seeded
+ * data (progress is in AsyncStorage) and SQLite cannot ALTER a CHECK.
  */
 export const DROP_CONTENT_TABLES_SQL: readonly string[] = [
     "DROP TABLE IF EXISTS answers",
@@ -78,32 +75,20 @@ export const CREATE_TABLES_SQL: readonly string[] = [
         sort_order  INTEGER NOT NULL DEFAULT 0
     )`,
 
-    // ─── Sub-categories ───────────────────────────────────────────────────
-    `CREATE TABLE IF NOT EXISTS sub_categories (
-        id          TEXT PRIMARY KEY,
-        category_id TEXT NOT NULL REFERENCES categories(id) ON DELETE CASCADE,
-        title       TEXT NOT NULL,
-        sort_order  INTEGER NOT NULL DEFAULT 0
-    )`,
-
     // ─── Questions ────────────────────────────────────────────────────────
-    // content_fingerprint is SHA-256(normalise(question_text)).
-    // It is the deduplication key across sources.
-    // needs_review = 1 marks questions not yet checked against the 2026 livret.
+    // content_fingerprint is SHA-256(normalise(question_text)); the seed
+    // fails on two equal texts.
     // The page CHECK spells out IS NOT NULL because SQLite passes a NULL CHECK.
     `CREATE TABLE IF NOT EXISTS questions (
         id                  TEXT PRIMARY KEY,
         category_id         TEXT NOT NULL REFERENCES categories(id) ON DELETE CASCADE,
-        sub_category_id     TEXT REFERENCES sub_categories(id) ON DELETE SET NULL,
         section_id          TEXT REFERENCES sections(id) ON DELETE SET NULL,
         question            TEXT NOT NULL,
         explanation         TEXT NOT NULL,
-        image_path          TEXT,
-        source              TEXT NOT NULL CHECK(source IN ('formation','new_livret','livret_2026')),
+        source              TEXT NOT NULL CHECK(source IN ('livret_2026','vie_personnelle')),
         source_file         TEXT NOT NULL,
         source_page_start   INTEGER,
         source_page_end     INTEGER,
-        needs_review        INTEGER NOT NULL DEFAULT 0 CHECK(needs_review IN (0,1)),
         sort_order          INTEGER NOT NULL DEFAULT 0,
         content_fingerprint TEXT NOT NULL,
         CHECK (
@@ -150,7 +135,7 @@ export const storedSchemaVersion = (
 ): number => (row ? Number(row.value) : 0);
 
 /** Databases below this version have content tables of an older shape. */
-const CONTENT_TABLES_VERSION = 2;
+const CONTENT_TABLES_VERSION = 3;
 
 /**
  * Returns the statements that bring a database at `storedVersion` to

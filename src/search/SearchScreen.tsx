@@ -115,7 +115,7 @@ const SearchScreen = () => {
         void clearStoredSearchHistory();
     };
 
-    const { totalQuestions, mainQuestions, historyQuestions } =
+    const { totalQuestions, livretQuestions, personalQuestions } =
         getSearchStats();
 
     return (
@@ -162,8 +162,8 @@ const SearchScreen = () => {
 
                 <SearchStats
                     totalQuestions={totalQuestions}
-                    mainQuestions={mainQuestions}
-                    historyQuestions={historyQuestions}
+                    livretQuestions={livretQuestions}
+                    personalQuestions={personalQuestions}
                     hasActiveFilters={filters.categories.length > 0}
                 />
             </View>

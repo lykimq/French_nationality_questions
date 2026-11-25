@@ -1,4 +1,5 @@
 import type { SearchCatalogRow } from "../../database/repositories/questionRepository";
+import type { QuestionSource } from "../../database/types";
 import { extractNumericId } from "./idUtils";
 import {
     buildQuestionTokens,
@@ -8,8 +9,6 @@ import {
     tokenize,
 } from "./searchIndex";
 import { normalizeForSearch } from "./stringUtils";
-
-export type SearchContentSource = "livret" | "formation";
 
 export interface SearchResultQuestion {
     id: number;
@@ -23,7 +22,7 @@ export interface SearchResultQuestion {
     keywords?: string;
     matchScore?: number;
     matches?: string[];
-    contentSource: SearchContentSource;
+    contentSource: QuestionSource;
 }
 
 export interface SearchFilters {
@@ -72,26 +71,18 @@ export const isQuestionRangeFilterActive = (
 
 const toSearchResultQuestion = (
     row: SearchCatalogRow
-): SearchResultQuestion => {
-    const contentSource: SearchContentSource =
-        row.source === "formation" ? "formation" : "livret";
-    return {
-        id: extractNumericId(row.id) ?? 0,
-        questionKey: getQuestionSearchKey(
-            contentSource,
-            row.category_id,
-            row.id
-        ),
-        rawQuestionId: row.id,
-        question: row.question,
-        explanation: row.explanation,
-        categoryId: row.category_id,
-        categoryTitle: row.category_title,
-        sectionTitle: row.section_title ?? undefined,
-        keywords: row.keywords ?? undefined,
-        contentSource,
-    };
-};
+): SearchResultQuestion => ({
+    id: extractNumericId(row.id) ?? 0,
+    questionKey: getQuestionSearchKey(row.source, row.category_id, row.id),
+    rawQuestionId: row.id,
+    question: row.question,
+    explanation: row.explanation,
+    categoryId: row.category_id,
+    categoryTitle: row.category_title,
+    sectionTitle: row.section_title ?? undefined,
+    keywords: row.keywords ?? undefined,
+    contentSource: row.source,
+});
 
 export const buildSearchCatalog = (
     rows: readonly SearchCatalogRow[]

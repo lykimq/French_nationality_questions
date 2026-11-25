@@ -2,46 +2,20 @@
  * buildSeedRows on small hand-made sources and the real livret structure.
  */
 
-import { DATA_FILES } from "../../shared/config/dataPaths";
 import { buildSeedRows, fingerprintQuestions } from "../../database/seed/plan";
 import {
     loadSeedSources,
-    type LegacyFile,
-    type LegacyQuestion,
     type LivretQaFile,
+    type PersonalQuestion,
     type SeedSources,
 } from "../../database/seed/sources";
 
-const filesOf = (
-    names: readonly string[],
-    name: string,
-    questions: readonly LegacyQuestion[]
-): Record<string, LegacyFile> =>
-    Object.fromEntries(
-        names.map((n) => [
-            n,
-            { id: n, title: n, questions: n === name ? questions : [] },
-        ])
-    );
-
 const sourcesWith = (
-    formation: readonly LegacyQuestion[],
-    newLivret: readonly LegacyQuestion[],
+    personal: readonly PersonalQuestion[],
     livretQa: Record<string, LivretQaFile> = {}
 ): SeedSources => ({
     structure: loadSeedSources().structure,
-    legacy: {
-        formation: filesOf(
-            DATA_FILES.FORMATION.FILES,
-            "principes_et_valeurs.json",
-            formation
-        ),
-        new_livret: filesOf(
-            DATA_FILES.SUBCATEGORIES.FILES,
-            "principes_valeurs.json",
-            newLivret
-        ),
-    },
+    personal: { questions: personal },
     livretQa,
 });
 
@@ -79,15 +53,14 @@ const plan = async (sources: SeedSources) =>
     buildSeedRows(await fingerprintQuestions(async (t) => t, sources), sources);
 
 describe("buildSeedRows", () => {
-    it("keeps the livret_2026 question over a richer legacy duplicate", async () => {
-        const legacy = {
-            id: "pv_f_1",
-            question: "Quelle est la devise de la France",
-            explanation: "x".repeat(400),
-            image: "pics/card.png",
+    it("links livret questions to their section and personal ones to none", async () => {
+        const personal = {
+            id: "vpi_l_1",
+            question: "Pourquoi voulez-vous devenir Français ?",
+            explanation: "Parce que.",
         };
 
-        const rows = await plan(sourcesWith([legacy], [], devisaQa()));
+        const rows = await plan(sourcesWith([personal], devisaQa()));
 
         expect(rows.questions).toEqual([
             expect.objectContaining({
@@ -95,7 +68,13 @@ describe("buildSeedRows", () => {
                 source: "livret_2026",
                 section_id: "partie_1.I",
                 source_file: "src/data/knowledge/livret_2026/qa/partie_1.json",
-                needs_review: 0,
+            }),
+            expect.objectContaining({
+                id: "vpi_l_1",
+                source: "vie_personnelle",
+                category_id: "vivre_en_france",
+                section_id: null,
+                source_page_start: null,
             }),
         ]);
         expect(rows.sectionKeywords).toEqual([
@@ -103,24 +82,16 @@ describe("buildSeedRows", () => {
         ]);
     });
 
-    it("keeps the richer legacy duplicate and marks it for review", async () => {
-        const question = "Quelle est la devise ?";
-        const rows = await plan(
-            sourcesWith(
-                [{ id: "pv_f_1", question, explanation: "court" }],
-                [{ id: "pv_l_1", question, explanation: "x".repeat(400) }]
-            )
-        );
+    it("rejects a personal question with the text of a livret question", async () => {
+        const duplicate = {
+            id: "vpi_l_1",
+            question: "Quelle est la devise de la France",
+            explanation: "Liberté, égalité, fraternité.",
+        };
 
-        expect(rows.questions).toEqual([
-            expect.objectContaining({
-                id: "pv_l_1",
-                source: "new_livret",
-                source_file:
-                    "src/data/knowledge/new_livret/principes_valeurs.json",
-                needs_review: 1,
-            }),
-        ]);
+        await expect(
+            plan(sourcesWith([duplicate], devisaQa()))
+        ).rejects.toThrow(/l26_p1_1 and vpi_l_1 are the same/);
     });
 
     it.each([
@@ -138,7 +109,7 @@ describe("buildSeedRows", () => {
         ["an empty explanation", { explanation: " " }, /empty text/],
     ])("rejects livret Q&A with %s", async (_case, overrides, message) => {
         await expect(
-            plan(sourcesWith([], [], devisaQa(overrides)))
+            plan(sourcesWith([], devisaQa(overrides)))
         ).rejects.toThrow(message);
     });
 });

@@ -1,5 +1,5 @@
 /**
- * The bundled data seeded through the shared statements into schema v2.
+ * The bundled data seeded through the shared statements into the schema.
  */
 
 import type Database from "better-sqlite3";
