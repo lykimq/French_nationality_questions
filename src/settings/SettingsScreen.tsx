@@ -8,6 +8,7 @@ import TextSettings from "./components/TextSettings";
 import VoiceSettings from "./components/VoiceSettings";
 import AppInfoSettings from "./components/AppInfoSettings";
 import SettingsSection from "./components/SettingsSection";
+import { SECTION_COLORS } from "./sectionColors";
 
 const SettingsScreen = () => {
     const { theme } = useTheme();
@@ -26,17 +27,29 @@ const SettingsScreen = () => {
                 contentContainerStyle={styles.scrollContent}
                 showsVerticalScrollIndicator={false}
             >
-                <SettingsSection title="Affichage">
+                <SettingsSection
+                    title="Affichage"
+                    icon="contrast"
+                    color={SECTION_COLORS.display}
+                >
                     <ThemeSettings />
                 </SettingsSection>
 
-                <SettingsSection title="Texte">
+                <SettingsSection
+                    title="Texte"
+                    icon="text"
+                    color={SECTION_COLORS.text}
+                >
                     <TextSettings />
                 </SettingsSection>
 
                 <VoiceSettings />
 
-                <SettingsSection title="À propos">
+                <SettingsSection
+                    title="À propos"
+                    icon="information-circle"
+                    color={SECTION_COLORS.about}
+                >
                     <AppInfoSettings onRateApp={openRatingModal} />
                 </SettingsSection>
             </ScrollView>

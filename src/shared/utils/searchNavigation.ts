@@ -5,7 +5,7 @@ import type { SearchResultQuestion } from "./searchQuestions";
 
 export type SearchResultNavigator = Pick<
     NavigationProp<ParamListBase>,
-    "navigate" | "getParent"
+    "navigate"
 > & {
     push?: (screen: string, params?: object) => void;
 };
@@ -43,7 +43,6 @@ export const openSearchResult = (
     questionsData: QuestionsData,
     origin: SearchResultNavigationOrigin
 ): void => {
-    const tabNavigation = navigation.getParent?.();
     const params = buildGroupQuestionsParams(
         questionsData,
         item.groupId,
@@ -62,13 +61,10 @@ export const openSearchResult = (
         return;
     }
 
-    tabNavigation?.navigate("HomeTab", {
-        state: {
-            routes: [
-                { name: "Home" },
-                { name: "GroupQuestions", params },
-            ],
-            index: 1,
-        },
+    // initial: false keeps Home under the question, so Back returns to it.
+    navigation.navigate("HomeTab", {
+        screen: "GroupQuestions",
+        params,
+        initial: false,
     });
 };

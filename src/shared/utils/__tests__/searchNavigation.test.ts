@@ -44,7 +44,7 @@ describe("searchNavigation", () => {
     it("openSearchResult pushes GroupQuestions from home stack for livret", () => {
         const push = jest.fn();
         const navigate = jest.fn();
-        const navigation = { navigate, push, getParent: jest.fn() };
+        const navigation = { navigate, push };
 
         openSearchResult(navigation, livretItem, questionsData, "homeStack");
 
@@ -57,35 +57,25 @@ describe("searchNavigation", () => {
     });
 
     it("openSearchResult opens the selected livret question from search tab", () => {
-        const tabNavigate = jest.fn();
-        const navigation = {
-            navigate: jest.fn(),
-            push: jest.fn(),
-            getParent: () => ({ navigate: tabNavigate }),
-        };
+        const navigate = jest.fn();
+        const push = jest.fn();
 
         openSearchResult(
-            navigation as SearchResultNavigator,
+            { navigate, push } as SearchResultNavigator,
             { ...livretItem, id: "l26_p1_2" },
             questionsData,
             "tabRoot"
         );
 
-        expect(tabNavigate).toHaveBeenCalledWith("HomeTab", {
-            state: {
-                routes: [
-                    { name: "Home" },
-                    {
-                        name: "GroupQuestions",
-                        params: {
-                            groupId: "partie_1",
-                            questionId: "l26_p1_2",
-                            initialIndex: 1,
-                        },
-                    },
-                ],
-                index: 1,
+        expect(navigate).toHaveBeenCalledWith("HomeTab", {
+            screen: "GroupQuestions",
+            params: {
+                groupId: "partie_1",
+                questionId: "l26_p1_2",
+                initialIndex: 1,
             },
+            initial: false,
         });
+        expect(push).not.toHaveBeenCalled();
     });
 });

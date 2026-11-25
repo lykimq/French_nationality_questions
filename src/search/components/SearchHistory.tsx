@@ -2,7 +2,9 @@ import React from "react";
 import { StyleSheet, TouchableOpacity, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useTheme } from "../../shared/contexts/ThemeContext";
-import { Button, FormattedText } from "../../shared/components";
+import { Button, FormattedText, Illustration } from "../../shared/components";
+
+const ILLUSTRATION_COLORS = ["#5B8DE0", "#1F4E9E"] as const;
 
 interface SearchHistoryProps {
     history: readonly string[];
@@ -19,11 +21,18 @@ const SearchHistory: React.FC<SearchHistoryProps> = ({
 
     if (history.length === 0) {
         return (
-            <FormattedText
-                style={[styles.hint, { color: theme.colors.textMuted }]}
-            >
-                Tapez un mot, un numéro de question ou une année.
-            </FormattedText>
+            <View style={styles.empty}>
+                <Illustration
+                    icon="search"
+                    colors={ILLUSTRATION_COLORS}
+                    size={112}
+                />
+                <FormattedText
+                    style={[styles.hint, { color: theme.colors.textMuted }]}
+                >
+                    Tapez un mot, un numéro de question ou une année.
+                </FormattedText>
+            </View>
         );
     }
 
@@ -88,9 +97,14 @@ const styles = StyleSheet.create({
     entry: {
         flex: 1,
     },
+    empty: {
+        alignItems: "center",
+        gap: 16,
+        paddingHorizontal: 32,
+        paddingTop: 40,
+    },
     hint: {
-        paddingHorizontal: 20,
-        paddingTop: 24,
+        textAlign: "center",
     },
 });
 

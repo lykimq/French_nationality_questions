@@ -1,11 +1,14 @@
 import React from "react";
-import { ScrollView, StyleSheet, TouchableOpacity } from "react-native";
+import { ScrollView, StyleSheet, TouchableOpacity, View } from "react-native";
 import { useTheme } from "../../shared/contexts/ThemeContext";
 import { FormattedText } from "../../shared/components";
 import type { SearchChapter } from "../../shared/hooks";
+import { getChapterAccent } from "../../theme/chapterAccents";
 
 const CHIP_TEXT_SCALE = 0.9;
-const CHIP_MAX_WIDTH = 220;
+const CHIP_MAX_WIDTH = 240;
+const DOT_SIZE = 8;
+const ON_FILL = "#FFFFFF";
 
 interface ChapterChipsProps {
     chapters: readonly SearchChapter[];
@@ -18,7 +21,7 @@ const ChapterChips: React.FC<ChapterChipsProps> = ({
     selectedId,
     onSelect,
 }) => {
-    const { theme } = useTheme();
+    const { theme, themeMode } = useTheme();
     const chips: { id: string | null; title: string }[] = [
         { id: null, title: "Tous" },
         ...chapters,
@@ -34,6 +37,18 @@ const ChapterChips: React.FC<ChapterChipsProps> = ({
         >
             {chips.map((chip) => {
                 const selected = chip.id === selectedId;
+                const { fill, tint } = chip.id
+                    ? getChapterAccent(chip.id, themeMode)
+                    : {
+                          fill: theme.colors.primary,
+                          tint: theme.colors.primary,
+                      };
+                const selectedText = chip.id
+                    ? ON_FILL
+                    : theme.colors.buttonText;
+                const textColor = selected
+                    ? selectedText
+                    : theme.colors.textSecondary;
                 return (
                     <TouchableOpacity
                         key={chip.id ?? "all"}
@@ -45,21 +60,24 @@ const ChapterChips: React.FC<ChapterChipsProps> = ({
                             styles.chip,
                             {
                                 backgroundColor: selected
-                                    ? theme.colors.primary
+                                    ? fill
                                     : theme.colors.card,
                                 borderColor: selected
-                                    ? theme.colors.primary
+                                    ? fill
                                     : theme.colors.border,
                             },
                         ]}
                     >
+                        {chip.id && !selected ? (
+                            <View
+                                style={[styles.dot, { backgroundColor: tint }]}
+                            />
+                        ) : null}
                         <FormattedText
                             scale={CHIP_TEXT_SCALE}
                             numberOfLines={1}
                             style={{
-                                color: selected
-                                    ? theme.colors.buttonText
-                                    : theme.colors.textSecondary,
+                                color: textColor,
                                 fontWeight: selected ? "600" : "400",
                             }}
                         >
@@ -75,6 +93,7 @@ const ChapterChips: React.FC<ChapterChipsProps> = ({
 const styles = StyleSheet.create({
     scroll: {
         flexGrow: 0,
+        flexShrink: 0,
     },
     row: {
         paddingHorizontal: 16,
@@ -82,11 +101,19 @@ const styles = StyleSheet.create({
         gap: 8,
     },
     chip: {
+        flexDirection: "row",
+        alignItems: "center",
+        gap: 8,
         maxWidth: CHIP_MAX_WIDTH,
         paddingHorizontal: 14,
         paddingVertical: 8,
         borderRadius: 18,
         borderWidth: StyleSheet.hairlineWidth,
+    },
+    dot: {
+        width: DOT_SIZE,
+        height: DOT_SIZE,
+        borderRadius: DOT_SIZE / 2,
     },
 });
 

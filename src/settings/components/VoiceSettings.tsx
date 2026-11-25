@@ -4,6 +4,7 @@ import { useTheme } from "../../shared/contexts/ThemeContext";
 import { useSpeech } from "../../shared/contexts/SpeechContext";
 import { FormattedText } from "../../shared/components";
 import SettingsSection from "./SettingsSection";
+import { SECTION_COLORS } from "../sectionColors";
 
 const VoiceSettings: React.FC = () => {
     const { theme } = useTheme();
@@ -12,7 +13,11 @@ const VoiceSettings: React.FC = () => {
     if (!isCloudSpeechEnabled) return null;
 
     return (
-        <SettingsSection title="Voix">
+        <SettingsSection
+            title="Voix"
+            icon="volume-high"
+            color={SECTION_COLORS.voice}
+        >
             <View style={styles.row}>
                 <View style={styles.text}>
                     <FormattedText style={{ color: theme.colors.text }}>
