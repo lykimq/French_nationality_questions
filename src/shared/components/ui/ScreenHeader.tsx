@@ -5,6 +5,8 @@ import { useTheme } from "../../contexts/ThemeContext";
 import FormattedText from "../FormattedText";
 import Button from "./Button";
 
+const TITLE_SCALE = 1.25;
+
 interface ScreenHeaderProps {
     title: string;
     subtitle?: string;
@@ -38,6 +40,7 @@ const ScreenHeader: React.FC<ScreenHeaderProps> = ({
                 ) : null}
                 <View style={styles.titles}>
                     <FormattedText
+                        scale={TITLE_SCALE}
                         style={[styles.title, { color: theme.colors.text }]}
                         numberOfLines={1}
                     >

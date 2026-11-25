@@ -1,12 +1,12 @@
 /**
  * Unit tests for question data processing utilities
  *
- * Purpose: finding a question in a list and formatting explanations.
+ * Purpose: finding a question in a list and splitting explanations into blocks.
  */
 import {
     findQuestionIndexById,
     resolveQuestionIndex,
-    formatExplanation,
+    parseExplanation,
 } from "../questionUtils";
 
 describe("questionUtils", () => {
@@ -44,29 +44,52 @@ describe("questionUtils", () => {
         });
     });
 
-    describe("formatExplanation", () => {
-        it("should format explanation with proper line breaks", () => {
-            const input = "First sentence. Second sentence! Third sentence?";
-            const result = formatExplanation(input);
+    describe("parseExplanation", () => {
+        it("keeps a plain answer as one paragraph", () => {
+            const input = "Bleu, blanc, rouge. Créé pendant la Révolution.";
 
-            expect(result).toContain("First sentence.");
-            expect(result).toContain("Second sentence!");
-            expect(result).toContain("Third sentence?");
+            expect(parseExplanation(input)).toEqual([
+                { type: "paragraph", text: input },
+            ]);
         });
 
-        it("should preserve numbered lists without adding extra breaks", () => {
-            const input = "1. First item. 2. Second item.";
-            const result = formatExplanation(input);
+        it("splits an intro line from its bullet list", () => {
+            const input =
+                "Exprimez votre attachement :\n- Vous aimez la culture\n- Vous souhaitez vous intégrer";
 
-            expect(result).not.toContain("1. First item.\n\n");
-            expect(result).toContain("1. First item.");
+            expect(parseExplanation(input)).toEqual([
+                { type: "paragraph", text: "Exprimez votre attachement :" },
+                {
+                    type: "bullets",
+                    items: [
+                        { lead: null, text: "Vous aimez la culture" },
+                        { lead: null, text: "Vous souhaitez vous intégrer" },
+                    ],
+                },
+            ]);
         });
 
-        it("should format bracketed content with arrows", () => {
-            const input = "Text [important note] more text";
-            const result = formatExplanation(input);
+        it("takes the date before a colon as the bullet lead", () => {
+            const input =
+                "- 14 juillet 1789 : prise de la Bastille\n- 1792-1804 : Première République\n- Cinq : pas de date";
 
-            expect(result).toContain("→ important note ←");
+            expect(parseExplanation(input)).toEqual([
+                {
+                    type: "bullets",
+                    items: [
+                        {
+                            lead: "14 juillet 1789",
+                            text: "prise de la Bastille",
+                        },
+                        { lead: "1792-1804", text: "Première République" },
+                        { lead: null, text: "Cinq : pas de date" },
+                    ],
+                },
+            ]);
+        });
+
+        it("returns no blocks for an empty explanation", () => {
+            expect(parseExplanation("")).toEqual([]);
         });
     });
 });

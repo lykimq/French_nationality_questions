@@ -25,6 +25,7 @@ const stripFontSize = (styleObj: unknown): Record<string, unknown> | null => {
 const FormattedText: React.FC<FormattedTextProps> = ({
     children,
     style,
+    scale,
     ...otherProps
 }) => {
     let settings;
@@ -34,19 +35,18 @@ const FormattedText: React.FC<FormattedTextProps> = ({
     } catch {
         settings = DEFAULT_TEXT_SETTINGS;
     }
-    const formattedStyles = getTextStyles(settings);
 
-    // Process styles to remove fontSize, allowing user settings to control font size
+    // Component styles first, then the user's text settings, which override
     const processedStyle = React.useMemo(() => {
+        const formattedStyles = getTextStyles(settings, scale);
         if (!style) return formattedStyles;
 
         const stripped = Array.isArray(style)
             ? style.map(stripFontSize).filter(Boolean)
             : stripFontSize(style);
 
-        // Merge: component styles first, then user formatting settings (which override)
         return [stripped, formattedStyles].filter(Boolean);
-    }, [style, formattedStyles]);
+    }, [style, settings, scale]);
 
     return (
         <Text style={processedStyle} {...otherProps}>

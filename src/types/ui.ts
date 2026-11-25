@@ -39,6 +39,8 @@ export type ExtendedSettingsComponent<
 // Formatted text component props - extends TextProps for full type safety
 export interface FormattedTextProps extends TextProps {
     readonly children: React.ReactNode;
+    /** Size relative to the user's text size; 1 is body text. */
+    readonly scale?: number;
 }
 
 // Text formatting settings

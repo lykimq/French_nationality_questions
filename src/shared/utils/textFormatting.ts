@@ -33,9 +33,13 @@ export const parseStoredSettings = (
     };
 };
 
-export const getTextStyles = (settings: TextFormattingSettings) => ({
-    fontSize: settings.fontSize,
-    lineHeight: Math.round(
-        settings.fontSize * LINE_SPACING_FACTORS[settings.lineSpacing]
-    ),
-});
+/** `scale` sizes a title or caption relative to the user's body size. */
+export const getTextStyles = (settings: TextFormattingSettings, scale = 1) => {
+    const fontSize = Math.round(settings.fontSize * scale);
+    return {
+        fontSize,
+        lineHeight: Math.round(
+            fontSize * LINE_SPACING_FACTORS[settings.lineSpacing]
+        ),
+    };
+};
