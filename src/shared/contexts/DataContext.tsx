@@ -5,7 +5,6 @@ import React, {
     useEffect,
     useRef,
 } from "react";
-import { preloadImages } from "../utils";
 import { loadAllQuestionsFromDb } from "../utils/dbDataUtils";
 import { createLogger } from "../utils/logger";
 import { getErrorMessage } from "../utils/errorUtils";
@@ -57,12 +56,6 @@ export const DataProvider: React.FC<DataProviderProps> = ({ children }) => {
                 }
                 if (isMountedRef.current) {
                     setQuestionsData(frenchData);
-                    preloadImages(frenchData).catch((error) => {
-                        logger.warn(
-                            "Image preloading error (non-critical):",
-                            error
-                        );
-                    });
                 }
             } catch (error: unknown) {
                 if (isMountedRef.current) {

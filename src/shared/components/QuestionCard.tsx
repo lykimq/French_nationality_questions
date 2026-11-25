@@ -6,7 +6,6 @@ import FormattedText from "./FormattedText";
 import SpeakButton from "./SpeakButton";
 import Icon3D from "./Icon3D";
 import QuestionNumberBadge from "./QuestionNumberBadge";
-import QuestionImage from "./QuestionImage";
 import { useTheme } from "../contexts/ThemeContext";
 import { useIcons } from "../contexts/IconContext";
 import { QuestionCardProps } from "../../types";
@@ -16,7 +15,6 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
     id,
     question,
     explanation,
-    image,
     alwaysExpanded = false,
 }) => {
     const [expanded, setExpanded] = useState(alwaysExpanded);
@@ -135,15 +133,6 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
                         },
                     ]}
                 >
-                    {image ? (
-                        <QuestionImage
-                            image={image}
-                            enableFullscreen
-                            showExpandOverlay
-                            showLoadingText
-                        />
-                    ) : null}
-
                     {explanationText !== "" && (
                         <View style={styles.explanationContainer}>
                             <View

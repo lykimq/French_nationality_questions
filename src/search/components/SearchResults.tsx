@@ -31,7 +31,6 @@ export const SearchResults: React.FC<SearchResultsProps> = ({
     const { getIcon } = useIcon3D();
 
     const searchIcon = getIcon("search") || { name: "search" };
-    const imageIcon = getIcon("image") || { name: "image" };
     const displayedCount = results.length;
     const hasMoreResults =
         totalMatchCount > 0 && totalMatchCount > displayedCount;
@@ -57,15 +56,6 @@ export const SearchResults: React.FC<SearchResultsProps> = ({
                                 result.categoryId ||
                                 "Sans catégorie"}
                         </FormattedText>
-                        {result.hasImage && (
-                            <Icon3D
-                                name={imageIcon.name}
-                                size={10}
-                                color={theme.colors.primary}
-                                variant="default"
-                                containerStyle={styles.imageIcon}
-                            />
-                        )}
                         {isMastered && (
                             <Ionicons
                                 name="checkmark-circle"
@@ -78,12 +68,11 @@ export const SearchResults: React.FC<SearchResultsProps> = ({
                         id={result.rawQuestionId}
                         question={result.question}
                         explanation={result.explanation}
-                        image={result.image}
                     />
                 </View>
             );
         },
-        [theme.colors.primary, imageIcon.name, masteryMap]
+        [theme.colors.primary, masteryMap]
     );
 
     const keyExtractor = useCallback(
@@ -226,9 +215,6 @@ const styles = StyleSheet.create({
         fontWeight: "600",
         textTransform: "uppercase",
         letterSpacing: 0.5,
-    },
-    imageIcon: {
-        marginLeft: 4,
     },
     noResults: {
         flex: 1,

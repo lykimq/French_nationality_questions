@@ -363,7 +363,6 @@ const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
                             id={question.id}
                             question={question.question}
                             explanation={question.explanation || ""}
-                            image={question.image || null}
                             alwaysExpanded={true}
                         />
                     </ScrollView>

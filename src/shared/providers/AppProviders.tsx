@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import React from "react";
 
 import { DatabaseProvider } from "../contexts/DatabaseContext";
 import { DataProvider } from "../contexts/DataContext";
@@ -7,20 +7,12 @@ import { ThemeProvider } from "../contexts/ThemeContext";
 import { TextFormattingProvider } from "../contexts/TextFormattingContext";
 import { SpeechProvider } from "../contexts/SpeechContext";
 import { MasteryProvider } from "../contexts/MasteryContext";
-import { startCacheCleanup, stopCacheCleanup } from "../services/dataService";
 
 interface AppProvidersProps {
     children: React.ReactNode;
 }
 
 const AppProviders: React.FC<AppProvidersProps> = ({ children }) => {
-    useEffect(() => {
-        startCacheCleanup();
-        return () => {
-            stopCacheCleanup();
-        };
-    }, []);
-
     return (
         <DatabaseProvider>
             <DataProvider>

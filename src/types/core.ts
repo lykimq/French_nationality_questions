@@ -14,7 +14,6 @@ export interface TitledEntity extends BaseEntity {
 // Visual entity - adds visual representation
 export interface VisualEntity {
     readonly icon?: string;
-    readonly image?: string | null;
 }
 
 // Categorizable entity - for items that belong to categories

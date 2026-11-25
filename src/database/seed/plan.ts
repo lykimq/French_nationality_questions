@@ -39,7 +39,7 @@ export interface SeedRows {
     readonly questions: readonly QuestionRow[];
 }
 
-/** Question text → SHA-256 hex of its normalised form. */
+/** Question text -> SHA-256 hex of its normalised form. */
 export type Fingerprints = ReadonlyMap<string, string>;
 
 /** Legacy sources in seed order: on a richness tie the earlier one is kept. */

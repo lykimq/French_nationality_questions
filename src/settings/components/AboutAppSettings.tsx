@@ -102,7 +102,7 @@ const AboutAppSettings: React.FC = () => {
                 icon="search"
                 iconColor={theme.colors.info}
                 title="Recherche avancée"
-                description="Recherchez des questions par mot-clé avec des filtres par catégorie, présence d'image et plage de questions."
+                description="Recherchez des questions par mot-clé avec des filtres par catégorie et plage de questions."
             />
         </View>
     );

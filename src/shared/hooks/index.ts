@@ -14,7 +14,5 @@ export {
     type SearchResultQuestion,
     type SearchSuggestion,
 } from "./useQuestionSearch";
-export * from "./usePanZoom";
-export * from "./useFirebaseImage";
 export { default as useIcon3D } from "./useIcon3D";
 export { useRatingPrompt } from "../contexts/RatingPromptContext";

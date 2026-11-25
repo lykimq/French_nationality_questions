@@ -12,11 +12,9 @@ const livretItem: SearchResultQuestion = {
     rawQuestionId: "livret_1",
     question: "Test?",
     explanation: "Exp",
-    image: null,
     categoryId: "cat-a",
     categoryTitle: "Cat A",
     contentSource: "livret",
-    hasImage: false,
 };
 
 const questionsData: FrenchQuestionsData = {
@@ -31,14 +29,12 @@ const questionsData: FrenchQuestionsData = {
                     id: "livret_1",
                     question: "Q1",
                     explanation: "E1",
-                    image: null,
                     categoryId: "cat-a",
                 },
                 {
                     id: "livret_2",
                     question: "Q2",
                     explanation: "E2",
-                    image: null,
                     categoryId: "cat-a",
                 },
             ],

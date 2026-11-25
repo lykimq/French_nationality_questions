@@ -1,8 +1,6 @@
 const sharedModuleNameMapper = {
     "^@/(.*)$": "<rootDir>/src/$1",
     "^firebase/app$": "<rootDir>/src/__tests__/__mocks__/firebase-app.js",
-    "^firebase/storage$":
-        "<rootDir>/src/__tests__/__mocks__/firebase-storage.js",
     "\\.(png|jpg|jpeg|gif|svg|webp)$":
         "<rootDir>/src/__tests__/__mocks__/fileMock.js",
 };

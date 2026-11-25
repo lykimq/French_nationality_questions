@@ -8,7 +8,6 @@ jest.mock("expo-store-review", () => ({
 }));
 
 jest.mock("./src/config/firebaseConfig", () => ({
-    storage: null,
     default: null,
 }));
 

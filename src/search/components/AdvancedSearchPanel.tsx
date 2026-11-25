@@ -11,7 +11,6 @@ interface Category {
 
 interface SearchFilters {
     categories: string[];
-    hasImage: "all" | "with" | "without";
     questionRange: { min: number; max: number };
     searchIn: ("question" | "explanation" | "both")[];
 }
@@ -38,10 +37,6 @@ export const AdvancedSearchPanel: React.FC<AdvancedSearchPanelProps> = ({
                 ? filters.categories.filter((id) => id !== categoryId)
                 : [...filters.categories, categoryId],
         });
-    };
-
-    const handleImageFilterChange = (option: "all" | "with" | "without") => {
-        onFilterChange({ ...filters, hasImage: option });
     };
 
     const handleSearchScopeChange = (
@@ -139,48 +134,6 @@ export const AdvancedSearchPanel: React.FC<AdvancedSearchPanelProps> = ({
                 <FormattedText
                     style={[styles.filterLabel, { color: theme.colors.text }]}
                 >
-                    Questions avec images:
-                </FormattedText>
-                <View style={styles.imageFilterButtons}>
-                    {(["all", "with", "without"] as const).map((option) => (
-                        <TouchableOpacity
-                            key={option}
-                            style={[
-                                styles.imageFilterButton,
-                                { borderColor: theme.colors.border },
-                                filters.hasImage === option && {
-                                    backgroundColor: theme.colors.primary,
-                                    borderColor: theme.colors.primary,
-                                },
-                            ]}
-                            onPress={() => handleImageFilterChange(option)}
-                        >
-                            <FormattedText
-                                style={[
-                                    styles.imageFilterText,
-                                    {
-                                        color:
-                                            filters.hasImage === option
-                                                ? theme.colors.buttonText
-                                                : theme.colors.text,
-                                    },
-                                ]}
-                            >
-                                {option === "all"
-                                    ? "Toutes"
-                                    : option === "with"
-                                      ? "Avec"
-                                      : "Sans"}
-                            </FormattedText>
-                        </TouchableOpacity>
-                    ))}
-                </View>
-            </View>
-
-            <View style={styles.filterSection}>
-                <FormattedText
-                    style={[styles.filterLabel, { color: theme.colors.text }]}
-                >
                     Rechercher dans:
                 </FormattedText>
                 <View style={styles.scopeButtons}>
@@ -272,23 +225,6 @@ const styles = StyleSheet.create({
     },
     categoryTagText: {
         fontSize: 12,
-        fontWeight: "500",
-    },
-    imageFilterButtons: {
-        flexDirection: "row",
-        justifyContent: "space-around",
-    },
-    imageFilterButton: {
-        flex: 1,
-        paddingVertical: 10,
-        paddingHorizontal: 15,
-        borderWidth: 1,
-        borderRadius: 20,
-        marginHorizontal: 5,
-        alignItems: "center",
-    },
-    imageFilterText: {
-        fontSize: 13,
         fontWeight: "500",
     },
     scopeButtons: {

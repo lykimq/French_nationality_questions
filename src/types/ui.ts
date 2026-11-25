@@ -1,5 +1,5 @@
 import * as React from "react";
-import { TextProps, ImageSourcePropType } from "react-native";
+import { TextProps } from "react-native";
 import type { Question } from "../welcome/types";
 import type { FrenchQuestionsData } from "./questionsData";
 // Base props for components with title and description
@@ -18,7 +18,6 @@ export interface InteractiveProps {
 // Base props for visual components
 export interface VisualProps {
     readonly icon?: string;
-    readonly image?: string | null;
     readonly color?: string;
 }
 // Generic value component props - functional approach
@@ -59,7 +58,6 @@ export interface QuestionCardProps {
     readonly id: number | string;
     readonly question: string;
     readonly explanation: string;
-    readonly image?: string | null;
     readonly alwaysExpanded?: boolean;
 }
 
@@ -97,11 +95,4 @@ export interface SettingItemProps {
     readonly value?: boolean;
     readonly onValueChange?: (value: boolean) => void;
     readonly onPress?: () => void;
-}
-
-// Image modal props
-export interface ImageModalProps {
-    readonly visible: boolean;
-    readonly imageSource: ImageSourcePropType | null;
-    readonly onClose: () => void;
 }

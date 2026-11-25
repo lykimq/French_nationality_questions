@@ -21,16 +21,13 @@ export interface SearchResultQuestion {
     categoryTitle?: string;
     sectionTitle?: string;
     keywords?: string;
-    image?: string | null;
     matchScore?: number;
     matches?: string[];
-    hasImage?: boolean;
     contentSource: SearchContentSource;
 }
 
 export interface SearchFilters {
     categories: string[];
-    hasImage: "all" | "with" | "without";
     questionRange: { min: number; max: number };
     searchIn: ("question" | "explanation" | "both")[];
 }
@@ -63,7 +60,6 @@ export const createDefaultSearchFilters = (
     idRange: CatalogIdRange
 ): SearchFilters => ({
     categories: [],
-    hasImage: "all",
     questionRange: { min: idRange.min, max: idRange.max },
     searchIn: ["both"],
 });
@@ -93,8 +89,6 @@ const toSearchResultQuestion = (
         categoryTitle: row.category_title,
         sectionTitle: row.section_title ?? undefined,
         keywords: row.keywords ?? undefined,
-        image: row.image_path,
-        hasImage: !!row.image_path,
         contentSource,
     };
 };
@@ -124,11 +118,6 @@ const filterQuestionsByAdvancedFilters = (
     if (filters.categories.length > 0) {
         const categorySet = new Set(filters.categories);
         filtered = filtered.filter((q) => categorySet.has(q.categoryId));
-    }
-
-    if (filters.hasImage !== "all") {
-        const hasImageFilter = filters.hasImage === "with";
-        filtered = filtered.filter((q) => q.hasImage === hasImageFilter);
     }
 
     if (isQuestionRangeFilterActive(filters.questionRange, catalogRange)) {

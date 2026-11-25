@@ -64,7 +64,6 @@ const QuestionSearchScreen = () => {
                     id={item.rawQuestionId}
                     question={item.question}
                     explanation={item.explanation}
-                    image={item.image}
                 />
             </View>
         );

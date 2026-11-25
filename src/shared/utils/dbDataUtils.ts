@@ -22,7 +22,6 @@ const rowToFrenchQuestion = (row: QuestionRow) => ({
     id: row.id,
     question: row.question,
     explanation: row.explanation,
-    image: row.image_path ?? null,
 });
 
 const buildFrenchCategory = (

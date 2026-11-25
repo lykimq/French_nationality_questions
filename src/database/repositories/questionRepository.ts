@@ -1,5 +1,5 @@
 /**
- * Question repository — unified, source-agnostic.
+ * Question repository - unified, source-agnostic.
  *
  * The database contains questions from several JSON sources, but from the
  * UI's perspective there are only CATEGORIES. The source field is kept as
@@ -23,8 +23,8 @@ import type { QuestionRow, QuestionSource } from "../types";
  * Questions are ordered by source priority, then sort_order, so that the
  * 2026 livret comes first: livret_2026 > new_livret > formation
  *
- * @param categoryId    Optional — omit to get all categories.
- * @param subCategoryId Optional — drill down to a sub-category.
+ * @param categoryId    Optional - omit to get all categories.
+ * @param subCategoryId Optional - drill down to a sub-category.
  * @param shuffle       If true, questions are returned in random order.
  */
 const sourcePriorityOrder = (table = ""): string => `ORDER BY
@@ -83,7 +83,7 @@ export const getAllQuestions = async (
 
 /**
  * Returns all questions for a given source type.
- * Use only for admin/debug screens — the UI should use getQuestionsByCategory().
+ * Use only for admin/debug screens - the UI should use getQuestionsByCategory().
  */
 export const getQuestionsBySource = async (
     db: SQLiteDatabase,
@@ -158,7 +158,7 @@ export const getSearchCatalogRows = async (
     db.getAllAsync<SearchCatalogRow>(SEARCH_CATALOG_SQL);
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Kept for backwards compatibility — internally use getQuestionsByCategory
+// Kept for backwards compatibility - internally use getQuestionsByCategory
 // ─────────────────────────────────────────────────────────────────────────────
 
 /** @deprecated Use getQuestionsByCategory(db, categoryId, undefined, shuffle) */

@@ -1,5 +1,4 @@
 import { initializeApp, FirebaseApp } from "firebase/app";
-import { getStorage, FirebaseStorage } from "firebase/storage";
 import {
     getFunctions,
     connectFunctionsEmulator,
@@ -33,7 +32,6 @@ const requiredFields = ["apiKey", "projectId", "storageBucket"] as const;
 const missingFields = requiredFields.filter((field) => !firebaseConfig[field]);
 
 let app: FirebaseApp | null = null;
-let storage: FirebaseStorage | null = null;
 let functions: Functions | null = null;
 
 if (missingFields.length > 0) {
@@ -50,7 +48,6 @@ if (missingFields.length > 0) {
 } else {
     try {
         app = initializeApp(firebaseConfig);
-        storage = getStorage(app);
         functions = getFunctions(app, FUNCTIONS_REGION);
 
         if (
@@ -70,5 +67,3 @@ if (missingFields.length > 0) {
 export const isFirebaseConfigured = (): boolean => app !== null;
 
 export const getFirebaseFunctions = (): Functions | null => functions;
-
-export { storage };

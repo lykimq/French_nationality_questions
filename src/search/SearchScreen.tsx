@@ -164,10 +164,7 @@ const SearchScreen = () => {
                     totalQuestions={totalQuestions}
                     mainQuestions={mainQuestions}
                     historyQuestions={historyQuestions}
-                    hasActiveFilters={
-                        filters.categories.length > 0 ||
-                        filters.hasImage !== "all"
-                    }
+                    hasActiveFilters={filters.categories.length > 0}
                 />
             </View>
 
