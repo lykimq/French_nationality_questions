@@ -1,0 +1,776 @@
+{
+    "sections": {
+        "partie_2.I": {
+            "keywords": [
+                "démocratie",
+                "État de droit",
+                "État arbitraire",
+                "article 2 de la Constitution",
+                "référendum",
+                "Vème République",
+                "Congrès",
+                "séparation des trois pouvoirs",
+                "indépendance de la justice",
+                "pouvoir législatif",
+                "pouvoir exécutif",
+                "pouvoir judiciaire",
+                "partis politiques"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p2_1",
+                    "question": "Que signifie « État de droit » ?",
+                    "explanation": "C'est un système dans lequel la loi doit être respectée par tous, y compris par l'État. L'État de droit est une condition de la démocratie, en opposition à l'État arbitraire.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_2",
+                    "question": "Quel article de la Constitution inscrit le principe de la démocratie, et comment le définit-il ?",
+                    "explanation": "L'article 2 de la Constitution de 1958 : « le Gouvernement du peuple, par le peuple et pour le peuple ».",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_3",
+                    "question": "Qu'est-ce qu'un référendum ?",
+                    "explanation": "Un vote où les citoyens sont consultés directement. En France, la Constitution est approuvée par référendum.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_4",
+                    "question": "Quelle est la Constitution actuelle de la France ?",
+                    "explanation": "Celle de la Vème République, adoptée en 1958.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_5",
+                    "question": "Comment la Constitution peut-elle être modifiée ?",
+                    "explanation": "Les modifications de la Constitution doivent être approuvées par référendum ou par le Parlement réuni en Congrès.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_6",
+                    "question": "Quels textes les décisions de l'État doivent-elles respecter ?",
+                    "explanation": "La Constitution française et la Déclaration des droits de l'homme et du citoyen de 1789, citée dans le préambule de la Constitution.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_7",
+                    "question": "Quels sont les principes de l'État de droit ?",
+                    "explanation": "La protection des libertés fondamentales, la séparation des trois pouvoirs et l'indépendance de la justice.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_8",
+                    "question": "Quels sont les trois pouvoirs ?",
+                    "explanation": "Le pouvoir législatif (élaborer et voter des lois), le pouvoir exécutif (définir la politique de la Nation et mettre en œuvre les lois) et le pouvoir judiciaire (rendre la justice).",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_9",
+                    "question": "Qui exerce le pouvoir législatif ?",
+                    "explanation": "Les députés et les sénateurs : ils élaborent et votent les lois.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_10",
+                    "question": "Qui exerce le pouvoir exécutif ?",
+                    "explanation": "Le gouvernement : il définit la politique de la Nation et met en œuvre les lois.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_11",
+                    "question": "Qui exerce le pouvoir judiciaire ?",
+                    "explanation": "Les juges, qui rendent la justice.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_12",
+                    "question": "Les partis politiques sont-ils libres en France ?",
+                    "explanation": "Oui, les partis politiques se forment et exercent leur activité librement.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_13",
+                    "question": "Sous le contrôle de qui l'administration agit-elle ?",
+                    "explanation": "Sous le contrôle du juge. L'administration exerce ses missions dans le respect de la Constitution, des lois et des principes républicains.",
+                    "page_start": 16,
+                    "page_end": 16
+                }
+            ]
+        },
+        "partie_2.I.A": {
+            "keywords": [
+                "Président de la République",
+                "chef de l'État et des armées",
+                "suffrage universel direct",
+                "Premier ministre",
+                "Gouvernement",
+                "Parlement",
+                "Assemblée nationale",
+                "Sénat",
+                "députés",
+                "sénateurs",
+                "suffrage universel indirect",
+                "500 parrainages",
+                "juges",
+                "Conseil constitutionnel"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p2_14",
+                    "question": "Qui est le chef de l'État et des armées ?",
+                    "explanation": "Le Président de la République.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_15",
+                    "question": "Comment et pour combien de temps le Président de la République est-il élu ?",
+                    "explanation": "Au suffrage universel direct, pour cinq ans, renouvelables une fois.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_16",
+                    "question": "Qui nomme le Gouvernement ?",
+                    "explanation": "Le Président de la République nomme les ministres, issus de la majorité aux élections législatives, sur proposition du Premier ministre.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_17",
+                    "question": "Qui dirige l'action du Gouvernement ?",
+                    "explanation": "Le Premier ministre.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_18",
+                    "question": "De quoi est composé le Parlement et quel est son rôle ?",
+                    "explanation": "Le Parlement est composé de l'Assemblée nationale et du Sénat. Il vote les lois et contrôle le Gouvernement.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_19",
+                    "question": "Combien y a-t-il de députés et comment sont-ils élus ?",
+                    "explanation": "577 députés siègent à l'Assemblée nationale. Ils sont élus au suffrage universel direct tous les cinq ans, lors des élections législatives.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_20",
+                    "question": "Combien y a-t-il de sénateurs et comment sont-ils élus ?",
+                    "explanation": "348 sénateurs siègent au Sénat. Ils sont élus au suffrage universel indirect pour un mandat de six ans.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_21",
+                    "question": "Que faut-il pour pouvoir se présenter à l'élection présidentielle ?",
+                    "explanation": "Avoir obtenu 500 parrainages d'élus.",
+                    "page_start": 16,
+                    "page_end": 16
+                },
+                {
+                    "id": "l26_p2_22",
+                    "question": "Qui rend la justice et quels litiges règle-t-elle ?",
+                    "explanation": "La justice est rendue par les juges. Elle règle les litiges entre les particuliers ou les entreprises, et entre les citoyens et l'administration.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_23",
+                    "question": "Comment la justice sanctionne-t-elle les infractions ?",
+                    "explanation": "Par des peines prévues par la loi, par exemple l'emprisonnement ou l'amende.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_24",
+                    "question": "Quel est le rôle du Conseil constitutionnel ?",
+                    "explanation": "Il veille à la conformité des lois avec la Constitution. Il contrôle aussi la régularité des élections nationales.",
+                    "page_start": 17,
+                    "page_end": 17
+                }
+            ]
+        },
+        "partie_2.I.B": {
+            "keywords": [
+                "droit de vote",
+                "suffrage universel",
+                "1848",
+                "avril 1944",
+                "avril 1945",
+                "18 ans",
+                "listes électorales",
+                "droits civiques",
+                "bureau de vote",
+                "isoloir",
+                "bulletin de vote",
+                "urne",
+                "panneaux d'affichage électoral",
+                "pièce d'identité"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p2_25",
+                    "question": "Qu'est-ce que le droit de vote ?",
+                    "explanation": "Le droit reconnu aux citoyens d'exprimer leur volonté à l'occasion d'une élection.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_26",
+                    "question": "Que signifie « suffrage universel » ?",
+                    "explanation": "L'ensemble des citoyens vote.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_27",
+                    "question": "Quand a eu lieu le premier vote au suffrage universel en France ?",
+                    "explanation": "En 1848, mais il ne concernait que les hommes en âge de voter.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_28",
+                    "question": "Quand les femmes françaises ont-elles obtenu le droit de vote ?",
+                    "explanation": "En avril 1944. Elles ont voté pour la première fois un an plus tard, en avril 1945.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_29",
+                    "question": "Quelles sont les conditions pour voter ?",
+                    "explanation": "Avoir la nationalité française (ou être ressortissant d'un État membre de l'Union européenne pour les élections municipales ou européennes), être majeur (au moins 18 ans), ne pas avoir été privé de ses droits civiques et être inscrit sur les listes électorales.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_30",
+                    "question": "À quelles élections un ressortissant d'un État membre de l'Union européenne peut-il voter en France ?",
+                    "explanation": "Aux élections municipales et aux élections du Parlement européen.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_31",
+                    "question": "Où peut-on s'inscrire sur les listes électorales ?",
+                    "explanation": "Sur internet ou à la mairie de son lieu de résidence.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_32",
+                    "question": "Qu'est-ce que la privation des droits civiques ?",
+                    "explanation": "Une sanction pour des infractions graves, qui retire à une personne certains de ses droits fondamentaux, comme le droit de vote ou de se présenter à une élection.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_33",
+                    "question": "Comment se déroule le vote dans un bureau de vote ?",
+                    "explanation": "Le vote est personnel et secret. L'électeur passe par un isoloir pour mettre son bulletin de vote dans une enveloppe, qu'il dépose ensuite dans une urne.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_34",
+                    "question": "Peut-on entrer à plusieurs dans un isoloir ?",
+                    "explanation": "Non, c'est interdit. Il est aussi interdit de communiquer avec une personne située dans un autre isoloir.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_35",
+                    "question": "À quoi servent les panneaux d'affichage électoral ?",
+                    "explanation": "Pendant les élections, les candidats y présentent leur candidature dans chaque commune afin d'informer les citoyens. Aucune dégradation n'est tolérée sur ces panneaux.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_36",
+                    "question": "Pour voter, quel document dois-je présenter à mon arrivée en bureau de vote ?",
+                    "explanation": "Les Français ou les ressortissants de l'Union européenne doivent présenter une pièce d'identité (plus d'informations sur le site : https://www.service-public.gouv.fr/particuliers/vosdroits/F1361). La pièce d'identité n'est pas obligatoire dans les communes de moins de 1 000 habitants. Mais, en cas de doute, le président du bureau de vote peut vous demander de prouver votre identité par tout moyen.",
+                    "page_start": 17,
+                    "page_end": 17
+                },
+                {
+                    "id": "l26_p2_37",
+                    "question": "Pour combien de temps sont élus les conseillers régionaux, les conseillers départementaux, le maire et les conseillers municipaux ?",
+                    "explanation": "Pour 6 ans.",
+                    "page_start": 18,
+                    "page_end": 18
+                },
+                {
+                    "id": "l26_p2_38",
+                    "question": "Qui élit les sénateurs ?",
+                    "explanation": "D'après le schéma des principales élections, les sénateurs sont élus par les régions, les départements et les communes, et non directement par les citoyens.",
+                    "page_start": 18,
+                    "page_end": 18
+                },
+                {
+                    "id": "l26_p2_39",
+                    "question": "Qui nomme le Premier ministre ?",
+                    "explanation": "Le Président de la République. Le Gouvernement détermine et conduit la politique de la Nation.",
+                    "page_start": 18,
+                    "page_end": 18
+                },
+                {
+                    "id": "l26_p2_40",
+                    "question": "Qui les citoyens élisent-ils directement ?",
+                    "explanation": "Les conseillers régionaux, les conseillers départementaux, le maire et les conseillers municipaux, les députés de l'Assemblée nationale et le Président de la République.",
+                    "page_start": 18,
+                    "page_end": 18
+                }
+            ]
+        },
+        "partie_2.II": {
+            "keywords": [
+                "décentralisation",
+                "collectivités territoriales",
+                "communes",
+                "départements",
+                "régions",
+                "préfets",
+                "hauts commissaires"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p2_41",
+                    "question": "Qu'est-ce que la décentralisation ?",
+                    "explanation": "L'État transfère des compétences et des moyens à d'autres autorités, appelées collectivités territoriales.",
+                    "page_start": 19,
+                    "page_end": 19
+                },
+                {
+                    "id": "l26_p2_42",
+                    "question": "Quels sont les niveaux de collectivités territoriales ?",
+                    "explanation": "Les communes, les départements, les régions et les collectivités d'outre-mer.",
+                    "page_start": 19,
+                    "page_end": 19
+                },
+                {
+                    "id": "l26_p2_43",
+                    "question": "Qui représente l'État dans les territoires ?",
+                    "explanation": "Les préfets de région et de département (ou les hauts commissaires dans certaines collectivités d'outre-mer).",
+                    "page_start": 19,
+                    "page_end": 19
+                }
+            ]
+        },
+        "partie_2.II.A": {
+            "keywords": [
+                "34 875 communes",
+                "maire",
+                "conseil municipal",
+                "élections municipales",
+                "écoles primaires",
+                "état civil",
+                "intercommunalités"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p2_44",
+                    "question": "Combien de communes compte la France ?",
+                    "explanation": "34 875 communes au 1er janvier 2025.",
+                    "page_start": 19,
+                    "page_end": 19
+                },
+                {
+                    "id": "l26_p2_45",
+                    "question": "Qui gère une commune ?",
+                    "explanation": "Un maire et un conseil municipal élu pour six ans.",
+                    "page_start": 19,
+                    "page_end": 19
+                },
+                {
+                    "id": "l26_p2_46",
+                    "question": "Qui peut voter et se présenter aux élections municipales ?",
+                    "explanation": "Les citoyens français et les ressortissants de l'Union européenne.",
+                    "page_start": 19,
+                    "page_end": 19
+                },
+                {
+                    "id": "l26_p2_47",
+                    "question": "De quoi les communes sont-elles responsables ?",
+                    "explanation": "Notamment des écoles primaires publiques (maternelles et élémentaires), des activités sportives et culturelles et de l'entretien des routes communales. Elles tiennent aussi les registres de l'état civil.",
+                    "page_start": 19,
+                    "page_end": 19
+                },
+                {
+                    "id": "l26_p2_48",
+                    "question": "Que signifie tenir les registres de l'état civil ?",
+                    "explanation": "La commune enregistre les naissances, les mariages et les décès.",
+                    "page_start": 19,
+                    "page_end": 19
+                },
+                {
+                    "id": "l26_p2_49",
+                    "question": "Que sont les intercommunalités ?",
+                    "explanation": "Des regroupements de communes (communautés de communes, métropoles…) qui gèrent des services publics : eau, assainissement, déchets, transports urbains…",
+                    "page_start": 19,
+                    "page_end": 19
+                }
+            ]
+        },
+        "partie_2.II.B": {
+            "keywords": [
+                "conseils départementaux",
+                "collèges publics",
+                "action sociale",
+                "protection de l'enfance",
+                "personnes âgées",
+                "101 départements",
+                "Mayotte"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p2_50",
+                    "question": "Par qui les départements sont-ils administrés ?",
+                    "explanation": "Par les conseils départementaux.",
+                    "page_start": 19,
+                    "page_end": 19
+                },
+                {
+                    "id": "l26_p2_51",
+                    "question": "De quoi les départements sont-ils responsables ?",
+                    "explanation": "Notamment des collèges publics, de l'action sociale, de l'entretien des routes départementales, de la protection de l'enfance et de l'aide aux personnes âgées.",
+                    "page_start": 19,
+                    "page_end": 19
+                },
+                {
+                    "id": "l26_p2_52",
+                    "question": "Combien de départements compte la France ?",
+                    "explanation": "101 départements, dont 96 en métropole et 5 en outre-mer.",
+                    "page_start": 19,
+                    "page_end": 19
+                },
+                {
+                    "id": "l26_p2_53",
+                    "question": "Quel est le département le plus récent ?",
+                    "explanation": "Mayotte, créé en 2011.",
+                    "page_start": 19,
+                    "page_end": 19
+                }
+            ]
+        },
+        "partie_2.II.C": {
+            "keywords": [
+                "13 régions métropolitaines",
+                "conseils régionaux",
+                "18 régions",
+                "transports publics",
+                "développement économique",
+                "formation professionnelle",
+                "lycées publics"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p2_54",
+                    "question": "Combien de régions compte la France ?",
+                    "explanation": "13 régions métropolitaines et 5 régions en outre-mer, soit 18 régions en tout.",
+                    "page_start": 19,
+                    "page_end": 19
+                },
+                {
+                    "id": "l26_p2_55",
+                    "question": "Par qui les régions sont-elles administrées ?",
+                    "explanation": "Par les conseils régionaux.",
+                    "page_start": 19,
+                    "page_end": 19
+                },
+                {
+                    "id": "l26_p2_56",
+                    "question": "De quoi les régions sont-elles chargées ?",
+                    "explanation": "Notamment des transports publics, du développement économique, de la formation professionnelle et de la construction et l'entretien des lycées publics.",
+                    "page_start": 19,
+                    "page_end": 19
+                }
+            ]
+        },
+        "partie_2.II.D": {
+            "keywords": [
+                "territoires d'outre-mer",
+                "Guadeloupe",
+                "Martinique",
+                "Mayotte",
+                "Guyane",
+                "La Réunion",
+                "collectivités d'outre-mer à statut particulier",
+                "Nouvelle-Calédonie",
+                "Polynésie française",
+                "Antilles françaises",
+                "Préfecture de région"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p2_57",
+                    "question": "Combien de territoires d'outre-mer compte la France ?",
+                    "explanation": "12 territoires d'outre-mer, situés en dehors de la France métropolitaine.",
+                    "page_start": 20,
+                    "page_end": 20
+                },
+                {
+                    "id": "l26_p2_58",
+                    "question": "Quels territoires d'outre-mer sont à la fois des départements et des régions ?",
+                    "explanation": "Les 5 suivants : Guadeloupe, Martinique, Mayotte, Guyane et La Réunion.",
+                    "page_start": 20,
+                    "page_end": 20
+                },
+                {
+                    "id": "l26_p2_59",
+                    "question": "Quelles sont les collectivités d'outre-mer à statut particulier ?",
+                    "explanation": "Les 7 suivantes : Nouvelle-Calédonie, Polynésie française, Saint-Martin, Saint-Barthélémy, Saint-Pierre-et-Miquelon, Terres australes et antarctiques françaises, Wallis-et-Futuna.",
+                    "page_start": 20,
+                    "page_end": 20
+                },
+                {
+                    "id": "l26_p2_60",
+                    "question": "Quelles îles constituent les Antilles françaises ?",
+                    "explanation": "La Martinique, la Guadeloupe, Saint-Martin et Saint-Barthélemy.",
+                    "page_start": 20,
+                    "page_end": 20
+                },
+                {
+                    "id": "l26_p2_61",
+                    "question": "Quelles sont les préfectures de région en métropole ?",
+                    "explanation": "D'après la carte administrative : Lille (Hauts-de-France), Rouen (Normandie), Rennes (Bretagne), Nantes (Pays-de-la-Loire), Orléans (Centre-Val de Loire), Paris (Île-de-France), Strasbourg (Grand-Est), Dijon (Bourgogne-Franche-Comté), Bordeaux (Nouvelle-Aquitaine), Lyon (Auvergne-Rhône-Alpes), Toulouse (Occitanie), Marseille (Provence-Alpes-Côte-d'Azur) et Ajaccio (Corse).",
+                    "page_start": 21,
+                    "page_end": 21
+                }
+            ]
+        },
+        "partie_2.III": {
+            "keywords": [
+                "construction européenne",
+                "Communauté Européenne du Charbon et de l'Acier",
+                "traité de Rome",
+                "Communauté économique européenne",
+                "six pays fondateurs",
+                "drapeau européen",
+                "12 étoiles",
+                "traité de Maastricht",
+                "27 États membres",
+                "Charte des droits fondamentaux"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p2_62",
+                    "question": "Quel traité instaure la Communauté économique européenne, et en quelle année ?",
+                    "explanation": "Le traité de Rome, en 1957, entre six pays fondateurs dont la France.",
+                    "page_start": 22,
+                    "page_end": 22
+                },
+                {
+                    "id": "l26_p2_63",
+                    "question": "Quelle communauté européenne a précédé la Communauté économique européenne ?",
+                    "explanation": "La Communauté européenne du charbon et de l'acier, en 1951.",
+                    "page_start": 22,
+                    "page_end": 22
+                },
+                {
+                    "id": "l26_p2_64",
+                    "question": "Quel était l'objectif de la Communauté économique européenne ?",
+                    "explanation": "Créer une union solide entre les peuples européens et promouvoir la paix en Europe à l'issue de la Seconde guerre mondiale.",
+                    "page_start": 22,
+                    "page_end": 22
+                },
+                {
+                    "id": "l26_p2_65",
+                    "question": "Que symbolise le drapeau européen ?",
+                    "explanation": "Avec ses 12 étoiles, il symbolise l'unité et l'harmonie entre les Européens.",
+                    "page_start": 22,
+                    "page_end": 22
+                },
+                {
+                    "id": "l26_p2_66",
+                    "question": "Quand et par quel traité l'Union européenne a-t-elle été créée ?",
+                    "explanation": "En 1992, avec la signature du traité de Maastricht, qui renforce la coopération des États membres.",
+                    "page_start": 22,
+                    "page_end": 22
+                },
+                {
+                    "id": "l26_p2_67",
+                    "question": "Combien d'États membres compte l'Union européenne aujourd'hui ?",
+                    "explanation": "27 États membres, qui partagent des principes démocratiques.",
+                    "page_start": 22,
+                    "page_end": 22
+                },
+                {
+                    "id": "l26_p2_68",
+                    "question": "Quel texte garantit les droits des personnes dans l'Union européenne ?",
+                    "explanation": "La Charte des droits fondamentaux de l'Union européenne, adoptée en 2000.",
+                    "page_start": 22,
+                    "page_end": 22
+                }
+            ]
+        },
+        "partie_2.III.A": {
+            "keywords": [
+                "pays fondateurs",
+                "Royaume-Uni",
+                "Brexit",
+                "Croatie",
+                "citoyens européens",
+                "Parlement européen",
+                "Strasbourg",
+                "Ode à la joie",
+                "Beethoven",
+                "Robert Schuman",
+                "9 mai",
+                "Unie dans la diversité",
+                "euros"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p2_69",
+                    "question": "Quels sont les six pays fondateurs de la construction européenne ?",
+                    "explanation": "La France, l'Allemagne, l'Italie, la Belgique, les Pays-Bas et le Luxembourg (1957).",
+                    "page_start": 22,
+                    "page_end": 22
+                },
+                {
+                    "id": "l26_p2_70",
+                    "question": "Quand le Royaume-Uni est-il entré dans l'Union européenne, et quand l'a-t-il quittée ?",
+                    "explanation": "Il est entré en 1973, avec l'Irlande et le Danemark, et a quitté l'Union européenne en 2020 (Brexit).",
+                    "page_start": 22,
+                    "page_end": 22
+                },
+                {
+                    "id": "l26_p2_71",
+                    "question": "Quel est le dernier pays à avoir rejoint l'Union européenne ?",
+                    "explanation": "La Croatie, en 2013 (28 membres à l'époque).",
+                    "page_start": 22,
+                    "page_end": 22
+                },
+                {
+                    "id": "l26_p2_72",
+                    "question": "Depuis quand les citoyens français sont-ils aussi citoyens européens ?",
+                    "explanation": "Depuis 1992.",
+                    "page_start": 23,
+                    "page_end": 23
+                },
+                {
+                    "id": "l26_p2_73",
+                    "question": "Tous les combien les citoyens européens élisent-ils les députés du Parlement européen ?",
+                    "explanation": "Tous les cinq ans.",
+                    "page_start": 23,
+                    "page_end": 23
+                },
+                {
+                    "id": "l26_p2_74",
+                    "question": "Où siège le Parlement européen ?",
+                    "explanation": "À Strasbourg, en France.",
+                    "page_start": 23,
+                    "page_end": 23
+                },
+                {
+                    "id": "l26_p2_75",
+                    "question": "Quels droits les citoyens européens ont-ils dans les autres pays de l'Union européenne ?",
+                    "explanation": "Ils sont libres de circuler, de travailler, d'étudier et de s'installer dans les autres pays de l'Union. Ils peuvent alors voter aux élections locales du pays dans lequel ils sont installés.",
+                    "page_start": 23,
+                    "page_end": 23
+                },
+                {
+                    "id": "l26_p2_76",
+                    "question": "Quel est l'hymne de l'Union européenne ?",
+                    "explanation": "L'Ode à la joie, adopté en 1985, extrait de la Neuvième symphonie de Ludwig van Beethoven. Il symbolise les valeurs de liberté, paix et solidarité.",
+                    "page_start": 23,
+                    "page_end": 23
+                },
+                {
+                    "id": "l26_p2_77",
+                    "question": "Que s'est-il passé le 9 mai 1950 ?",
+                    "explanation": "Robert Schuman, alors ministre français des affaires étrangères, a présenté dans une déclaration les bases de la coopération européenne. Cette déclaration est considérée comme l'acte de naissance de ce qu'est aujourd'hui l'Union européenne.",
+                    "page_start": 23,
+                    "page_end": 23
+                },
+                {
+                    "id": "l26_p2_78",
+                    "question": "Quelle est la devise de l'Union européenne ?",
+                    "explanation": "« Unie dans la diversité ».",
+                    "page_start": 23,
+                    "page_end": 23
+                },
+                {
+                    "id": "l26_p2_79",
+                    "question": "Depuis quand les pièces et billets en euros sont-ils en circulation ?",
+                    "explanation": "Depuis le 1er janvier 2002. La France partage cette monnaie unique avec 20 autres pays membres de l'Union européenne.",
+                    "page_start": 23,
+                    "page_end": 23
+                },
+                {
+                    "id": "l26_p2_80",
+                    "question": "Quand célèbre-t-on la journée de l'Europe ?",
+                    "explanation": "Le 9 mai, afin de commémorer la paix et l'unité en Europe.",
+                    "page_start": 23,
+                    "page_end": 23
+                }
+            ]
+        },
+        "partie_2.III.B": {
+            "keywords": [
+                "CECA",
+                "CEE",
+                "Marché commun",
+                "Commission européenne",
+                "Bruxelles",
+                "citoyenneté européenne",
+                "Banque centrale européenne",
+                "Francfort"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p2_81",
+                    "question": "Qu'est-ce qui a été créé en 1957 dans la construction européenne ?",
+                    "explanation": "La Communauté économique européenne (CEE) et le Marché commun.",
+                    "page_start": 23,
+                    "page_end": 23
+                },
+                {
+                    "id": "l26_p2_82",
+                    "question": "Qu'est-ce que la Commission européenne et où est-elle située ?",
+                    "explanation": "Créée en 1958, c'est l'organe exécutif de l'Union européenne. Elle est située à Bruxelles (Belgique).",
+                    "page_start": 23,
+                    "page_end": 23
+                },
+                {
+                    "id": "l26_p2_83",
+                    "question": "Qu'est-ce qui a été créé en 1992 dans la construction européenne ?",
+                    "explanation": "L'Union européenne, la citoyenneté européenne et la Banque centrale européenne (BCE), avec la préparation de la monnaie unique.",
+                    "page_start": 23,
+                    "page_end": 23
+                },
+                {
+                    "id": "l26_p2_84",
+                    "question": "Où se trouve la Banque centrale européenne et quand a-t-elle été mise en place ?",
+                    "explanation": "À Francfort (Allemagne). Elle a été mise en place le 1er juin 1998.",
+                    "page_start": 23,
+                    "page_end": 23
+                },
+                {
+                    "id": "l26_p2_85",
+                    "question": "Dans combien de pays les pièces et billets en euros ont-ils été mis en circulation en 2002 ?",
+                    "explanation": "Dans 12 pays de l'Union européenne ; ils sont 21 aujourd'hui.",
+                    "page_start": 23,
+                    "page_end": 23
+                }
+            ]
+        }
+    }
+}
