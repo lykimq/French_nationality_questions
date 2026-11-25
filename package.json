@@ -16,7 +16,8 @@
     "test:coverage": "jest --coverage",
     "test:unit": "jest --testPathPattern=__tests__.*\\.test\\.(ts|tsx)$ --testPathIgnorePatterns=e2e",
     "test:integration": "jest --testPathPattern=__tests__.*\\.test\\.(ts|tsx)$ --testPathIgnorePatterns=e2e",
-    "test:e2e": "jest --testPathPattern=e2e"
+    "test:e2e": "jest --testPathPattern=e2e",
+    "seed:db": "tsx scripts/seedDatabase.ts"
   },
   "dependencies": {
     "@expo/metro-runtime": "~6.1.2",

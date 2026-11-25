@@ -3,14 +3,8 @@
  */
 
 import Database from "better-sqlite3";
-import {
-    CREATE_META_TABLE_SQL,
-    LIVRET_LAST_PAGE,
-    SCHEMA_VERSION,
-    SELECT_SCHEMA_VERSION_SQL,
-    schemaUpgradeSql,
-    storedSchemaVersion,
-} from "../../database/schema";
+import { LIVRET_LAST_PAGE, SCHEMA_VERSION } from "../../database/schema";
+import { applySchemaSync as applySchema } from "../../database/seed/nodeDatabase";
 
 // Questions table as shipped in schema v1 (commit 589649f).
 const V1_SQL = `
@@ -29,16 +23,6 @@ const V1_SQL = `
     INSERT INTO categories VALUES ('c','C',NULL,NULL,0);
     INSERT INTO questions VALUES ('old','c',NULL,'Q','E',NULL,'formation',NULL,0,'fp-old');
 `;
-
-// Same steps as applySchema in db.ts, which uses the async expo-sqlite API.
-const applySchema = (db: Database.Database): void => {
-    db.exec(CREATE_META_TABLE_SQL);
-    const row = db.prepare(SELECT_SCHEMA_VERSION_SQL).get() as
-        { value: string } | undefined;
-    for (const sql of schemaUpgradeSql(storedSchemaVersion(row))) {
-        db.exec(sql);
-    }
-};
 
 const insertQuestion = (
     db: Database.Database,

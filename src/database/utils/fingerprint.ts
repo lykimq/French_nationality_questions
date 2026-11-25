@@ -13,8 +13,7 @@
  * This intentionally avoids normalising accented characters so that
  * genuinely different French words are not conflated.
  *
- * NOTE: computeFingerprint (async SHA-256) lives in fingerprintAsync.ts
- * so that this file remains importable in Jest without expo-crypto mocks.
+ * The seed hashes with SHA-256 through fingerprintQuestions in seed/plan.ts.
  */
 
 /**
@@ -31,9 +30,8 @@ export const normalizeQuestionText = (question: string): string => {
 };
 
 /**
- * Synchronous fallback fingerprint using a fast djb2-style hash.
- * Safe to use in tests and in synchronous seeding contexts.
- * Prefer the async SHA-256 version (fingerprintAsync.ts) in production seeding.
+ * Fast djb2-style fingerprint, used only by tests; the seed uses SHA-256
+ * through fingerprintQuestions in seed/plan.ts.
  */
 export const computeFingerprintSync = (questionText: string): string => {
     const normalized = normalizeQuestionText(questionText);

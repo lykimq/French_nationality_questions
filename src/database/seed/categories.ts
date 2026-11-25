@@ -1,22 +1,15 @@
 /**
- * Category & sub-category seeder.
- *
- * Inserts the five canonical categories and the sub-categories that the
- * New Livret files map to.
- *
- * All inserts are INSERT OR IGNORE — safe to call multiple times.
+ * Canonical categories and the maps from source files and chapters to them.
+ * No app imports, so scripts/seedDatabase.ts can load it under tsx.
  */
 
-import type { SQLiteDatabase } from "expo-sqlite";
-import { createLogger } from "../../shared/utils/logger";
-
-const logger = createLogger("CategorySeeder");
+import type { CategoryRow, SubCategoryRow } from "../types";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Canonical category definitions (the five themes)
 // ─────────────────────────────────────────────────────────────────────────────
 
-export const CANONICAL_CATEGORIES = [
+export const CANONICAL_CATEGORIES: readonly CategoryRow[] = [
     {
         id: "principes_et_valeurs",
         title: "Principes et valeurs de la République",
@@ -57,13 +50,13 @@ export const CANONICAL_CATEGORIES = [
             "La vie quotidienne, l'intégration, la santé, le travail et l'autorité parentale.",
         sort_order: 5,
     },
-] as const;
+];
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Sub-category definitions (New Livret granularity)
 // ─────────────────────────────────────────────────────────────────────────────
 
-export const CANONICAL_SUB_CATEGORIES = [
+export const CANONICAL_SUB_CATEGORIES: readonly SubCategoryRow[] = [
     // ── principes_et_valeurs ──────────────────────────────────────────────
     {
         id: "valeurs_republicaines",
@@ -133,10 +126,10 @@ export const CANONICAL_SUB_CATEGORIES = [
         title: "Vie personnelle et intégration",
         sort_order: 1,
     },
-] as const;
+];
 
 // ─────────────────────────────────────────────────────────────────────────────
-// File → category mapping (used by question seeders)
+// Source → category mapping
 // ─────────────────────────────────────────────────────────────────────────────
 
 /**
@@ -178,34 +171,16 @@ export const FILE_TO_SUBCATEGORY_MAP: Record<string, string> = {
     "new_livret/vie_personnelle_integration": "vie_personnelle",
 };
 
-// ─────────────────────────────────────────────────────────────────────────────
-// Seeder function
-// ─────────────────────────────────────────────────────────────────────────────
-
-export const seedCategories = async (
-    db: SQLiteDatabase
-): Promise<void> => {
-    logger.info("Seeding categories...");
-
-    await db.withTransactionAsync(async () => {
-        for (const cat of CANONICAL_CATEGORIES) {
-            await db.runAsync(
-                `INSERT OR IGNORE INTO categories (id, title, icon, description, sort_order)
-                 VALUES (?, ?, ?, ?, ?)`,
-                [cat.id, cat.title, cat.icon, cat.description, cat.sort_order]
-            );
-        }
-
-        for (const sub of CANONICAL_SUB_CATEGORIES) {
-            await db.runAsync(
-                `INSERT OR IGNORE INTO sub_categories (id, category_id, title, sort_order)
-                 VALUES (?, ?, ?, ?)`,
-                [sub.id, sub.category_id, sub.title, sub.sort_order]
-            );
-        }
-    });
-
-    logger.info(
-        `Seeded ${CANONICAL_CATEGORIES.length} categories, ${CANONICAL_SUB_CATEGORIES.length} sub-categories`
-    );
+/**
+ * Category of each chapter's livret_2026 questions, kept while
+ * questions.category_id is NOT NULL (annexes: DDHC and citizen's charter).
+ */
+export const CHAPTER_TO_CATEGORY_MAP: Record<string, string> = {
+    avant_propos: "principes_et_valeurs",
+    partie_1: "principes_et_valeurs",
+    partie_2: "system_et_politique",
+    partie_3: "droits_et_devoirs",
+    partie_4: "histoire_geographie_culture",
+    partie_5: "vivre_en_france",
+    annexes: "droits_et_devoirs",
 };

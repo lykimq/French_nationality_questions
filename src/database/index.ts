@@ -46,4 +46,4 @@ export {
 } from "./repositories/questionRepository";
 
 // Seed version (for display in settings/debug)
-export { SEED_VERSION } from "./seed";
+export { SEED_VERSION } from "./seed/statements";
