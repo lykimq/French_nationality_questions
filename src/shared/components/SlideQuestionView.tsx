@@ -14,7 +14,6 @@ import {
     TouchableOpacity,
 } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
-import { Ionicons } from "@expo/vector-icons";
 import { useTheme } from "../contexts/ThemeContext";
 import { useStopSpeechOnChange } from "../contexts/SpeechContext";
 import { useIcon3D } from "../hooks";
@@ -23,7 +22,6 @@ import FormattedText from "./FormattedText";
 import Icon3D from "./Icon3D";
 import QuestionListModal, { type QuestionListItem } from "./QuestionListModal";
 import type { Question } from "../../welcome/types";
-import { MasteryLevel } from "../utils/MasteryUtils";
 const { width: SCREEN_WIDTH } = Dimensions.get("window");
 const SWIPE_THRESHOLD = SCREEN_WIDTH * 0.25;
 const VELOCITY_THRESHOLD = 400;
@@ -39,7 +37,6 @@ export interface SlideQuestionViewProps {
     onGoToIndex?: (index: number) => void;
     hasNext: boolean;
     hasPrevious: boolean;
-    masteryLevel?: MasteryLevel;
 }
 
 const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
@@ -53,7 +50,6 @@ const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
     onGoToIndex,
     hasNext,
     hasPrevious,
-    masteryLevel,
 }) => {
     const { theme } = useTheme();
     const { getIcon } = useIcon3D();
@@ -262,14 +258,6 @@ const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
                         >
                             {currentIndex + 1} / {totalCount}
                         </FormattedText>
-                        {masteryLevel === MasteryLevel.MASTERED && (
-                            <Ionicons
-                                name="checkmark-circle"
-                                size={16}
-                                color="#4CAF50"
-                                style={styles.masteryIcon}
-                            />
-                        )}
                     </View>
                     {totalCount > 1 && (
                         <TouchableOpacity
@@ -418,9 +406,6 @@ const styles = StyleSheet.create({
         alignItems: "center",
         justifyContent: "center",
         gap: 6,
-    },
-    masteryIcon: {
-        marginTop: 1,
     },
     content: {
         flex: 1,

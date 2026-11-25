@@ -1,11 +1,6 @@
 import React, { useState, useCallback, useMemo, useLayoutEffect } from "react";
 import { View, StyleSheet } from "react-native";
 import { useTheme } from "../shared/contexts/ThemeContext";
-import { useMastery } from "../shared/contexts/MasteryContext";
-import {
-    getMasteryForQuestionId,
-    MasteryLevel,
-} from "../shared/utils/MasteryUtils";
 import { resolveQuestionIndex } from "../shared/utils/questionUtils";
 import { QuestionSlideViewProps } from "../types";
 import { SlideQuestionView } from "../shared/components";
@@ -17,7 +12,6 @@ const QuestionSlideView: React.FC<QuestionSlideViewProps> = ({
     focusQuestionId = null,
 }) => {
     const { theme } = useTheme();
-    const { masteryMap } = useMastery();
 
     const resolvedIndex = useMemo(
         () =>
@@ -71,10 +65,6 @@ const QuestionSlideView: React.FC<QuestionSlideViewProps> = ({
     }
 
     const currentQuestion = questions[currentIndex];
-    const mastery = currentQuestion
-        ? getMasteryForQuestionId(masteryMap, currentQuestion.id)
-        : undefined;
-    const masteryLevel: MasteryLevel | undefined = mastery?.level;
 
     return (
         <SlideQuestionView
@@ -88,7 +78,6 @@ const QuestionSlideView: React.FC<QuestionSlideViewProps> = ({
             onGoToIndex={handleGoToIndex}
             hasNext={currentIndex < questions.length - 1}
             hasPrevious={currentIndex > 0}
-            masteryLevel={masteryLevel}
         />
     );
 };

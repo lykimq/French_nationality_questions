@@ -1,18 +1,12 @@
 import React, { useCallback } from "react";
 import { StyleSheet, View, FlatList, ListRenderItem } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
 import {
     FormattedText,
     Icon3D,
     QuestionCard,
 } from "../../shared/components";
 import { useTheme } from "../../shared/contexts/ThemeContext";
-import { useMastery } from "../../shared/contexts/MasteryContext";
 import { useIcon3D } from "../../shared/hooks";
-import {
-    getMasteryForQuestionId,
-    MasteryLevel,
-} from "../../shared/utils/MasteryUtils";
 import type { SearchResultQuestion } from "../../shared/utils/searchQuestions";
 
 interface SearchResultsProps {
@@ -26,7 +20,6 @@ export const SearchResults: React.FC<SearchResultsProps> = ({
     searchQuery,
     totalMatchCount = 0,
 }) => {
-    const { masteryMap } = useMastery();
     const { theme } = useTheme();
     const { getIcon } = useIcon3D();
 
@@ -37,12 +30,6 @@ export const SearchResults: React.FC<SearchResultsProps> = ({
 
     const renderResult: ListRenderItem<SearchResultQuestion> = useCallback(
         ({ item: result }) => {
-            const mastery = getMasteryForQuestionId(
-                masteryMap,
-                result.rawQuestionId
-            );
-            const isMastered = mastery?.level === MasteryLevel.MASTERED;
-
             return (
                 <View style={styles.resultItem}>
                     <View style={styles.categoryLabel}>
@@ -56,13 +43,6 @@ export const SearchResults: React.FC<SearchResultsProps> = ({
                                 result.categoryId ||
                                 "Sans catégorie"}
                         </FormattedText>
-                        {isMastered && (
-                            <Ionicons
-                                name="checkmark-circle"
-                                size={16}
-                                color="#4CAF50"
-                            />
-                        )}
                     </View>
                     <QuestionCard
                         id={result.rawQuestionId}
@@ -72,7 +52,7 @@ export const SearchResults: React.FC<SearchResultsProps> = ({
                 </View>
             );
         },
-        [theme.colors.primary, masteryMap]
+        [theme.colors.primary]
     );
 
     const keyExtractor = useCallback(

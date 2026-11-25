@@ -1,7 +1,5 @@
 import React from "react";
-import { View } from "react-native";
 import { useTheme } from "../../shared/contexts/ThemeContext";
-import { useMastery } from "../../shared/contexts/MasteryContext";
 import SettingItem from "./SettingItem";
 import CollapsibleSection from "./CollapsibleSection";
 import { showConfirmationAlert, showSimpleAlert } from "../../shared/utils";
@@ -9,30 +7,6 @@ import { clearCloudSpeechCache } from "../../shared/services/cloudSpeechService"
 
 const ProgressSettings: React.FC = () => {
     const { theme } = useTheme();
-    const { resetProgress: resetLearningProgress } = useMastery();
-
-    const handleResetLearning = () => {
-        showConfirmationAlert({
-            title: "Réinitialiser la session",
-            message:
-                "Voulez-vous supprimer votre progression de lecture ? Vos réglages d'apparence seront conservés.",
-            confirmText: "Réinitialiser",
-            onConfirm: async () => {
-                try {
-                    await resetLearningProgress();
-                    showSimpleAlert({
-                        title: "Réinitialisé",
-                        message: "Votre progression a été remise à zéro.",
-                    });
-                } catch (error) {
-                    showSimpleAlert({
-                        title: "Erreur",
-                        message: "Impossible de réinitialiser la progression.",
-                    });
-                }
-            },
-        });
-    };
 
     const handleClearCache = () => {
         showConfirmationAlert({
@@ -57,30 +31,6 @@ const ProgressSettings: React.FC = () => {
         });
     };
 
-    const handleResetEverything = () => {
-        showConfirmationAlert({
-            title: "TOUT RÉINITIALISER",
-            message:
-                "ATTENTION : Cette action va supprimer TOUTE votre progression de lecture et vider le cache. C'est un nouveau départ complet.",
-            confirmText: "Tout supprimer",
-            onConfirm: async () => {
-                try {
-                    await resetLearningProgress();
-                    await clearCloudSpeechCache();
-                    showSimpleAlert({
-                        title: "Nouveau départ !",
-                        message: "Toutes vos données ont été supprimées.",
-                    });
-                } catch (error) {
-                    showSimpleAlert({
-                        title: "Erreur",
-                        message: "Une erreur est survenue lors de la réinitialisation complète.",
-                    });
-                }
-            },
-        });
-    };
-
     return (
         <CollapsibleSection
             title="Données et Cache"
@@ -93,21 +43,6 @@ const ProgressSettings: React.FC = () => {
                 icon="refresh-outline"
                 iconColor={theme.colors.info}
                 onPress={handleClearCache}
-            />
-            <SettingItem
-                title="Réinitialiser la lecture"
-                subtitle="Remettre à zéro l'historique de lecture"
-                icon={theme.icons.refresh}
-                iconColor={theme.colors.warning}
-                onPress={handleResetLearning}
-            />
-            <View style={{ height: 1, backgroundColor: theme.colors.divider, marginVertical: 8, opacity: 0.5 }} />
-            <SettingItem
-                title="Tout réinitialiser"
-                subtitle="Remise à zéro complète de l'application"
-                icon="trash-outline"
-                iconColor={theme.colors.error}
-                onPress={handleResetEverything}
             />
         </CollapsibleSection>
     );

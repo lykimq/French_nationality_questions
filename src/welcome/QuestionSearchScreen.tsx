@@ -11,22 +11,16 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { Ionicons } from "@expo/vector-icons";
 import { useNavigation } from "@react-navigation/native";
 import { useTheme } from "../shared/contexts/ThemeContext";
-import { useMastery } from "../shared/contexts/MasteryContext";
 import {
     useQuestionSearch,
     SEARCH_LIVE_OPTIONS,
 } from "../shared/hooks";
-import {
-    getMasteryForQuestionId,
-    MasteryLevel,
-} from "../shared/utils/MasteryUtils";
 import type { SearchResultQuestion } from "../shared/utils/searchQuestions";
 import { FormattedText, QuestionCard } from "../shared/components";
 
 const QuestionSearchScreen = () => {
     const navigation = useNavigation();
     const { theme } = useTheme();
-    const { masteryMap } = useMastery();
     const {
         searchQuery,
         setSearchQuery,
@@ -35,9 +29,6 @@ const QuestionSearchScreen = () => {
     } = useQuestionSearch(SEARCH_LIVE_OPTIONS);
 
     const renderItem = ({ item }: { item: SearchResultQuestion }) => {
-        const mastery = getMasteryForQuestionId(masteryMap, item.rawQuestionId);
-        const isMastered = mastery?.level === MasteryLevel.MASTERED;
-
         return (
             <View style={styles.resultItem}>
                 <View style={styles.resultHeader}>
@@ -52,13 +43,6 @@ const QuestionSearchScreen = () => {
                     >
                         {item.categoryTitle}
                     </FormattedText>
-                    {isMastered && (
-                        <Ionicons
-                            name="checkmark-circle"
-                            size={16}
-                            color="#4CAF50"
-                        />
-                    )}
                 </View>
                 <QuestionCard
                     id={item.rawQuestionId}

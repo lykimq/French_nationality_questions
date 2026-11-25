@@ -6,7 +6,6 @@ import { IconProvider } from "../contexts/IconContext";
 import { ThemeProvider } from "../contexts/ThemeContext";
 import { TextFormattingProvider } from "../contexts/TextFormattingContext";
 import { SpeechProvider } from "../contexts/SpeechContext";
-import { MasteryProvider } from "../contexts/MasteryContext";
 
 interface AppProvidersProps {
     children: React.ReactNode;
@@ -19,9 +18,7 @@ const AppProviders: React.FC<AppProvidersProps> = ({ children }) => {
                 <IconProvider>
                     <ThemeProvider>
                         <TextFormattingProvider>
-                            <SpeechProvider>
-                                <MasteryProvider>{children}</MasteryProvider>
-                            </SpeechProvider>
+                            <SpeechProvider>{children}</SpeechProvider>
                         </TextFormattingProvider>
                     </ThemeProvider>
                 </IconProvider>
