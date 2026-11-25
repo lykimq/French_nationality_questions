@@ -6,7 +6,7 @@
 import type { SeedRows } from "./plan";
 
 /** Bump when the seeded content changes, so installed apps re-seed. */
-export const SEED_VERSION = 5;
+export const SEED_VERSION = 6;
 
 export type SeedValue = string | number | null;
 

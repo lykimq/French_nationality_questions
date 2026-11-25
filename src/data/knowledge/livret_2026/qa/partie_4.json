@@ -33,14 +33,14 @@
                 {
                     "id": "l26_p4_2",
                     "question": "Quelles sont les principales périodes de l'histoire de France depuis le Moyen-Âge ?",
-                    "explanation": "Le Moyen-Âge (476-1492), l'Ancien Régime (1492-1789), la Révolution française (1789-1792), la Première République (1792-1804), le Premier Empire (1804-1814), la Restauration (1814-1830), la Monarchie de Juillet (1830-1848), la Deuxième République (1848-1852), le Second Empire (1852-1870), la Troisième République (1870-1940), le régime de Vichy (1940-1944), le Gouvernement provisoire de la République française (1944-1946), la Quatrième République (1946-1958) et la Cinquième République (depuis 1958).",
+                    "explanation": "- 476-1492 : le Moyen-Âge\n- 1492-1789 : l'Ancien Régime\n- 1789-1792 : la Révolution française\n- 1792-1804 : la Première République\n- 1804-1814 : le Premier Empire\n- 1814-1830 : la Restauration\n- 1830-1848 : la Monarchie de Juillet\n- 1848-1852 : la Deuxième République\n- 1852-1870 : le Second Empire\n- 1870-1940 : la Troisième République\n- 1940-1944 : le régime de Vichy\n- 1944-1946 : le Gouvernement provisoire de la République française\n- 1946-1958 : la Quatrième République\n- depuis 1958 : la Cinquième République",
                     "page_start": 38,
                     "page_end": 38
                 },
                 {
                     "id": "l26_p4_3",
                     "question": "Combien de républiques la France a-t-elle connues, et à quelles dates ?",
-                    "explanation": "Cinq : la Première République (1792-1804), la Deuxième (1848-1852), la Troisième (1870-1940), la Quatrième (1946-1958) et la Cinquième, depuis 1958.",
+                    "explanation": "Cinq :\n- 1792-1804 : la Première République\n- 1848-1852 : la Deuxième\n- 1870-1940 : la Troisième\n- 1946-1958 : la Quatrième\n- depuis 1958 : la Cinquième",
                     "page_start": 38,
                     "page_end": 38
                 },
@@ -54,7 +54,7 @@
                 {
                     "id": "l26_p4_5",
                     "question": "Quels grands repères la frise chronologique place-t-elle en 1789, 1804 et 1958 ?",
-                    "explanation": "1789 : la Déclaration des droits de l'homme et du citoyen (DDHC) ; 1804 : le Code civil ; 1958 : la Constitution. La Sécurité sociale est placée vers 1944, entre 1940 et 1946.",
+                    "explanation": "- 1789 : la Déclaration des droits de l'homme et du citoyen (DDHC)\n- 1804 : le Code civil\n- 1958 : la Constitution\n\nLa Sécurité sociale est placée vers 1944, entre 1940 et 1946.",
                     "page_start": 38,
                     "page_end": 38
                 }
@@ -258,7 +258,7 @@
                 {
                     "id": "l26_p4_27",
                     "question": "Que devient le roi Louis XVI pendant la Révolution ?",
-                    "explanation": "Sa tentative de fuite vers l'étranger et les tensions sociales dressent le peuple contre lui. Le 10 août 1792, il est renversé puis jugé. Il est guillotiné sur la place de la Concorde en 1793.",
+                    "explanation": "Sa tentative de fuite vers l'étranger et les tensions sociales dressent le peuple contre lui.\n- 10 août 1792 : il est renversé puis jugé\n- 1793 : il est guillotiné sur la place de la Concorde",
                     "page_start": 40,
                     "page_end": 40
                 }
@@ -298,7 +298,7 @@
                 {
                     "id": "l26_p4_31",
                     "question": "Comment se termine la Première République ?",
-                    "explanation": "Napoléon Bonaparte prend le pouvoir en 1799. Il met fin à la Ière République en 1804 et proclame le Premier Empire.",
+                    "explanation": "- 1799 : Napoléon Bonaparte prend le pouvoir\n- 1804 : il met fin à la Ière République et proclame le Premier Empire",
                     "page_start": 40,
                     "page_end": 40
                 }
@@ -339,7 +339,7 @@
                 {
                     "id": "l26_p4_35",
                     "question": "Qu'a fait Napoléon au sujet de l'esclavage ?",
-                    "explanation": "Il rétablit l'esclavage en 1802, puis abolit la traite des Noirs en 1815.",
+                    "explanation": "- 1802 : il rétablit l'esclavage\n- 1815 : il abolit la traite des Noirs",
                     "page_start": 41,
                     "page_end": 41
                 },
@@ -426,7 +426,7 @@
                 {
                     "id": "l26_p4_43",
                     "question": "Quand débute la Deuxième République ?",
-                    "explanation": "En 1848, après deux périodes de monarchie : la Restauration (1815-1830) et la Monarchie de Juillet (1830-1848).",
+                    "explanation": "En 1848, après deux périodes de monarchie :\n- 1815-1830 : la Restauration\n- 1830-1848 : la Monarchie de Juillet",
                     "page_start": 42,
                     "page_end": 42
                 },
@@ -500,7 +500,7 @@
                 {
                     "id": "l26_p4_52",
                     "question": "Comment Louis-Napoléon Bonaparte devient-il empereur ?",
-                    "explanation": "Neveu de Napoléon 1er et élu président de la République, il organise un coup d'État en décembre 1851 et devient empereur sous le nom de Napoléon III en 1852.",
+                    "explanation": "Neveu de Napoléon 1er et élu président de la République :\n- décembre 1851 : il organise un coup d'État\n- 1852 : il devient empereur sous le nom de Napoléon III",
                     "page_start": 42,
                     "page_end": 42
                 },
@@ -551,21 +551,21 @@
                 {
                     "id": "l26_p4_56",
                     "question": "Que doit-on aux lois de Jules Ferry ?",
-                    "explanation": "La généralisation de l'école publique gratuite en 1881 et de l'école laïque et obligatoire en 1882. Jules Ferry était alors ministre de l'Instruction publique.",
+                    "explanation": "- 1881 : la généralisation de l'école publique gratuite\n- 1882 : la généralisation de l'école laïque et obligatoire\n\nJules Ferry était alors ministre de l'Instruction publique.",
                     "page_start": 43,
                     "page_end": 43
                 },
                 {
                     "id": "l26_p4_57",
                     "question": "Quelles grandes lois garantissant les libertés sont adoptées sous la Troisième République ?",
-                    "explanation": "Notamment la loi du 29 juillet 1881 sur la liberté de la presse, la loi du 21 mars 1884 autorisant la création des syndicats, la loi du 1er juillet 1901 sur la liberté d'association et la loi du 9 décembre 1905 sur la séparation des Églises et de l'État (loi sur la laïcité).",
+                    "explanation": "Notamment :\n- 29 juillet 1881 : la loi sur la liberté de la presse\n- 21 mars 1884 : la loi autorisant la création des syndicats\n- 1er juillet 1901 : la loi sur la liberté d'association\n- 9 décembre 1905 : la loi sur la séparation des Églises et de l'État (loi sur la laïcité)",
                     "page_start": 43,
                     "page_end": 43
                 },
                 {
                     "id": "l26_p4_58",
                     "question": "Quand a lieu la Première Guerre mondiale ?",
-                    "explanation": "De 1914 à 1918 : elle débute en juillet 1914 et s'achève avec l'armistice du 11 novembre 1918. On l'appelle aussi « la grande guerre ».",
+                    "explanation": "De 1914 à 1918 :\n- juillet 1914 : elle débute\n- 11 novembre 1918 : elle s'achève avec l'armistice\n\nOn l'appelle aussi « la grande guerre ».",
                     "page_start": 43,
                     "page_end": 43
                 },
@@ -621,7 +621,7 @@
                 {
                     "id": "l26_p4_66",
                     "question": "Comment la France est-elle occupée pendant la Seconde Guerre mondiale ?",
-                    "explanation": "L'Allemagne envahit la France en 1940. Le pays est occupé d'abord partiellement, puis totalement à partir de 1942.",
+                    "explanation": "- 1940 : l'Allemagne envahit la France ; le pays est occupé d'abord partiellement\n- à partir de 1942 : le pays est occupé totalement",
                     "page_start": 43,
                     "page_end": 43
                 },
@@ -797,7 +797,7 @@
                 {
                     "id": "l26_p4_82",
                     "question": "Quand la Constitution de la Vème République est-elle adoptée puis promulguée ?",
-                    "explanation": "Elle est adoptée par référendum le 28 septembre 1958 et promulguée le 4 octobre 1958.",
+                    "explanation": "- 28 septembre 1958 : elle est adoptée par référendum\n- 4 octobre 1958 : elle est promulguée",
                     "page_start": 45,
                     "page_end": 45
                 },
@@ -832,7 +832,7 @@
                 {
                     "id": "l26_p4_87",
                     "question": "Comment se déroule la décolonisation française ?",
-                    "explanation": "La plupart des colonies obtiennent leur indépendance dans les années 1950 et 1960, dans le cadre de processus négociés. Deux conflits meurtriers éclatent toutefois : en Indochine (1946-1954) et en Algérie (1954-1962). Ces pays obtiennent leur indépendance à l'issue de ces conflits.",
+                    "explanation": "La plupart des colonies obtiennent leur indépendance dans les années 1950 et 1960, dans le cadre de processus négociés. Deux conflits meurtriers éclatent toutefois :\n- 1946-1954 : en Indochine\n- 1954-1962 : en Algérie\n\nCes pays obtiennent leur indépendance à l'issue de ces conflits.",
                     "page_start": 45,
                     "page_end": 45
                 },
@@ -925,14 +925,14 @@
                 {
                     "id": "l26_p4_98",
                     "question": "Qui sont les présidents de la Vème République ?",
-                    "explanation": "Charles de Gaulle (1959-1969), Georges Pompidou (1969-1974), Valéry Giscard d'Estaing (1974-1981), François Mitterrand (1981-1995), Jacques Chirac (1995-2007), Nicolas Sarkozy (2007-2012), François Hollande (2012-2017) et Emmanuel Macron (depuis 2017).",
+                    "explanation": "- 1959-1969 : Charles de Gaulle\n- 1969-1974 : Georges Pompidou\n- 1974-1981 : Valéry Giscard d'Estaing\n- 1981-1995 : François Mitterrand\n- 1995-2007 : Jacques Chirac\n- 2007-2012 : Nicolas Sarkozy\n- 2012-2017 : François Hollande\n- depuis 2017 : Emmanuel Macron",
                     "page_start": 47,
                     "page_end": 47
                 },
                 {
                     "id": "l26_p4_99",
                     "question": "Quels présidents de la Vème République ont été réélus ?",
-                    "explanation": "François Mitterrand (en 1988), Jacques Chirac (en 2002) et Emmanuel Macron (en 2022).",
+                    "explanation": "- 1988 : François Mitterrand\n- 2002 : Jacques Chirac\n- 2022 : Emmanuel Macron",
                     "page_start": 47,
                     "page_end": 47
                 },
@@ -1006,7 +1006,7 @@
                 {
                     "id": "l26_p4_106",
                     "question": "Qui est Marie Curie ?",
-                    "explanation": "Une physicienne née en Pologne (1867-1934). Elle reçoit le prix Nobel de physique en 1903 pour la découverte de la radioactivité, partagé avec Pierre Curie et Henri Becquerel, puis le prix Nobel de chimie en 1911 pour l'isolement du radium. Elle est inhumée au Panthéon.",
+                    "explanation": "Une physicienne née en Pologne (1867-1934). Elle reçoit :\n- 1903 : le prix Nobel de physique pour la découverte de la radioactivité, partagé avec Pierre Curie et Henri Becquerel\n- 1911 : le prix Nobel de chimie pour l'isolement du radium\n\nElle est inhumée au Panthéon.",
                     "page_start": 48,
                     "page_end": 48
                 },
@@ -1062,7 +1062,7 @@
                 {
                     "id": "l26_p4_114",
                     "question": "Quel écrivain a reçu deux fois le prix Goncourt ?",
-                    "explanation": "Romain Gary (1914-1980), d'origine russe : en 1956 sous son vrai nom pour « Les Racines du ciel », puis en 1975 sous le pseudonyme d'Émile Ajar pour « La Vie devant soi ».",
+                    "explanation": "Romain Gary (1914-1980), d'origine russe :\n- 1956 : « Les Racines du ciel », sous son vrai nom\n- 1975 : « La Vie devant soi », sous le pseudonyme d'Émile Ajar",
                     "page_start": 48,
                     "page_end": 48
                 },
@@ -1958,7 +1958,7 @@
                 {
                     "id": "l26_p4_206",
                     "question": "Quels événements la fête nationale du 14 juillet commémore-t-elle ?",
-                    "explanation": "La prise de la Bastille (14 juillet 1789), qui marque le début de la Révolution française et symbolise la lutte pour la liberté, et la fête de la Fédération (14 juillet 1790), qui affirme l'attachement de la France à la Constitution.",
+                    "explanation": "- 14 juillet 1789 : la prise de la Bastille, qui marque le début de la Révolution française et symbolise la lutte pour la liberté\n- 14 juillet 1790 : la fête de la Fédération, qui affirme l'attachement de la France à la Constitution",
                     "page_start": 57,
                     "page_end": 57
                 },

@@ -216,7 +216,7 @@
                 {
                     "id": "l26_p1_22",
                     "question": "Quelle est la date de la fête nationale et que commémore-t-elle ?",
-                    "explanation": "Le 14 juillet, jour de fête nationale depuis 1880. Il commémore la prise de la Bastille le 14 juillet 1789 et la Fête de la Fédération le 14 juillet 1790.",
+                    "explanation": "Le 14 juillet, jour de fête nationale depuis 1880. Il commémore :\n- 14 juillet 1789 : la prise de la Bastille\n- 14 juillet 1790 : la Fête de la Fédération",
                     "page_start": 8,
                     "page_end": 8
                 },
