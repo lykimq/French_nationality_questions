@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from "react";
+import React, { useState } from "react";
 import { StyleSheet, View, Pressable } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import ExplanationView from "./ExplanationView";
@@ -7,28 +7,22 @@ import SpeakButton from "./SpeakButton";
 import QuestionNumberBadge from "./QuestionNumberBadge";
 import { Card } from "./ui";
 import { useTheme } from "../contexts/ThemeContext";
+import { useAccent } from "../../theme/AccentContext";
 import { QuestionCardProps } from "../../types";
 
 const QUESTION_SCALE = 1.1;
 const LABEL_SCALE = 0.85;
 
 const QuestionCard: React.FC<QuestionCardProps> = ({
-    id,
+    number,
     question,
     explanation,
     alwaysExpanded = false,
 }) => {
     const [expanded, setExpanded] = useState(false);
     const { theme } = useTheme();
+    const { tint } = useAccent();
     const isExpanded = alwaysExpanded || expanded;
-
-    const displayId = useMemo(() => {
-        if (typeof id === "string") {
-            const numeric = id.match(/\d+/);
-            return numeric ? numeric[0] : id;
-        }
-        return String(id);
-    }, [id]);
 
     const questionText = question ?? "";
     const explanationText = explanation ?? "";
@@ -42,7 +36,7 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
                     disabled={alwaysExpanded}
                     accessibilityRole={alwaysExpanded ? undefined : "button"}
                 >
-                    <QuestionNumberBadge value={displayId} />
+                    <QuestionNumberBadge value={number} />
                     <FormattedText
                         scale={QUESTION_SCALE}
                         style={[styles.question, { color: theme.colors.text }]}
@@ -76,10 +70,7 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
                     <View style={styles.answerHeader}>
                         <FormattedText
                             scale={LABEL_SCALE}
-                            style={[
-                                styles.label,
-                                { color: theme.colors.textMuted },
-                            ]}
+                            style={[styles.label, { color: tint }]}
                         >
                             Réponse
                         </FormattedText>

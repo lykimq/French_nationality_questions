@@ -14,6 +14,7 @@ import {
 } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
 import { useTheme } from "../contexts/ThemeContext";
+import { useAccent } from "../../theme/AccentContext";
 import { useStopSpeechOnChange } from "../contexts/SpeechContext";
 import QuestionCard from "./QuestionCard";
 import FormattedText from "./FormattedText";
@@ -50,6 +51,7 @@ const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
     hasPrevious,
 }) => {
     const { theme } = useTheme();
+    const accent = useAccent();
     const translateX = useRef(new Animated.Value(0)).current;
     const opacity = useRef(new Animated.Value(1)).current;
     const scrollViewRef = useRef<ScrollView>(null);
@@ -245,6 +247,7 @@ const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
                         <Button
                             variant="ghost"
                             label="Liste des questions"
+                            color={accent.tint}
                             accessibilityLabel="Ouvrir la liste des questions"
                             onPress={() => setIsQuestionListVisible(true)}
                         />
@@ -278,7 +281,7 @@ const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
                                 styles.progressBarFill,
                                 {
                                     width: `${progress * 100}%`,
-                                    backgroundColor: theme.colors.primary,
+                                    backgroundColor: accent.fill,
                                 },
                             ]}
                         />
@@ -306,7 +309,7 @@ const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
                     >
                         <QuestionCard
                             key={question.id}
-                            id={question.id}
+                            number={currentIndex + 1}
                             question={question.question}
                             explanation={question.explanation || ""}
                             alwaysExpanded={true}

@@ -7,6 +7,7 @@ import {
     TouchableOpacity,
 } from "react-native";
 import { useTheme } from "../contexts/ThemeContext";
+import { useAccent } from "../../theme/AccentContext";
 import FormattedText from "./FormattedText";
 import { Button } from "./ui";
 import QuestionNumberBadge from "./QuestionNumberBadge";
@@ -37,6 +38,7 @@ const QuestionListModal: React.FC<QuestionListModalProps> = ({
     title = "Liste des questions",
 }) => {
     const { theme } = useTheme();
+    const accent = useAccent();
     const questionListRef = useRef<FlatList>(null);
 
     useEffect(() => {
@@ -83,10 +85,10 @@ const QuestionListModal: React.FC<QuestionListModalProps> = ({
                         styles.questionListItem,
                         {
                             backgroundColor: isSelected
-                                ? theme.colors.primary + "20"
+                                ? accent.tint + "20"
                                 : theme.colors.background,
                             borderLeftColor: isSelected
-                                ? theme.colors.primary
+                                ? accent.fill
                                 : "transparent",
                         },
                     ]}

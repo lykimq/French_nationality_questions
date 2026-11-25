@@ -7,7 +7,9 @@ import { useData } from "../shared/contexts/DataContext";
 import { useTheme } from "../shared/contexts/ThemeContext";
 import { resolveQuestionIndex } from "../shared/utils/questionUtils";
 import QuestionSlideView from "./QuestionSlideView";
-import { FormattedText, ScreenHeader } from "../shared/components";
+import { FormattedText } from "../shared/components";
+import { AccentProvider } from "../theme/AccentContext";
+import ChapterHeader from "./ChapterHeader";
 
 type GroupQuestionsRouteProp = RouteProp<HomeStackParamList, "GroupQuestions">;
 type GroupQuestionsNavigationProp = NativeStackNavigationProp<
@@ -54,25 +56,27 @@ const GroupQuestionsScreen = () => {
     const questionsCount = `${questions.length} questions`;
 
     return (
-        <View
-            style={[
-                styles.container,
-                { backgroundColor: theme.colors.background },
-            ]}
-        >
-            <ScreenHeader
-                title={group.title}
-                subtitle={questionsCount}
-                onBack={() => navigation.goBack()}
-            />
+        <AccentProvider groupId={groupId}>
+            <View
+                style={[
+                    styles.container,
+                    { backgroundColor: theme.colors.background },
+                ]}
+            >
+                <ChapterHeader
+                    title={group.title}
+                    subtitle={questionsCount}
+                    onBack={() => navigation.goBack()}
+                />
 
-            <QuestionSlideView
-                key={slideViewKey}
-                questions={questions}
-                initialIndex={activeIndex}
-                focusQuestionId={questionId}
-            />
-        </View>
+                <QuestionSlideView
+                    key={slideViewKey}
+                    questions={questions}
+                    initialIndex={activeIndex}
+                    focusQuestionId={questionId}
+                />
+            </View>
+        </AccentProvider>
     );
 };
 

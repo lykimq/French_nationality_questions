@@ -1,6 +1,7 @@
 import React, { useMemo } from "react";
 import { StyleSheet, View } from "react-native";
 import { useTheme } from "../contexts/ThemeContext";
+import { useAccent } from "../../theme/AccentContext";
 import { parseExplanation } from "../utils/questionUtils";
 import FormattedText from "./FormattedText";
 
@@ -14,6 +15,7 @@ const MARKER_WIDTH = 18;
 
 const ExplanationView: React.FC<ExplanationViewProps> = ({ text }) => {
     const { theme } = useTheme();
+    const { tint } = useAccent();
     const blocks = useMemo(() => parseExplanation(text), [text]);
 
     return (
@@ -31,10 +33,7 @@ const ExplanationView: React.FC<ExplanationViewProps> = ({ text }) => {
                         {block.items.map((item, itemIndex) => (
                             <View key={itemIndex} style={styles.bullet}>
                                 <FormattedText
-                                    style={[
-                                        styles.marker,
-                                        { color: theme.colors.primary },
-                                    ]}
+                                    style={[styles.marker, { color: tint }]}
                                 >
                                     •
                                 </FormattedText>
@@ -47,7 +46,7 @@ const ExplanationView: React.FC<ExplanationViewProps> = ({ text }) => {
                                     {item.lead ? (
                                         <FormattedText
                                             style={{
-                                                color: theme.colors.primary,
+                                                color: tint,
                                                 fontWeight: "700",
                                             }}
                                         >
