@@ -25,7 +25,7 @@ const loadSearchCatalog = (db: SQLiteDatabase): Promise<SearchCatalog> => {
     return catalog;
 };
 
-export const useSearchCatalog = (): { catalog: SearchCatalog } => {
+export const useSearchCatalog = (): SearchCatalog => {
     const { db, isDbReady } = useDatabase();
     const [catalog, setCatalog] = useState<SearchCatalog>(EMPTY_CATALOG);
 
@@ -46,5 +46,5 @@ export const useSearchCatalog = (): { catalog: SearchCatalog } => {
         };
     }, [db, isDbReady]);
 
-    return { catalog };
+    return catalog;
 };

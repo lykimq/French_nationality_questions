@@ -14,6 +14,7 @@ import {
     GlobalSearchBar,
 } from "../shared/components";
 import { sharedStyles } from "../shared/utils";
+import { PERSONAL_GROUP } from "../shared/utils/questionGroups";
 
 type HomeScreenNavigationProp = NativeStackNavigationProp<HomeStackParamList>;
 
@@ -25,6 +26,9 @@ const HomeScreen = () => {
     const groupsSectionOffsetY = React.useRef(0);
 
     const groups = questionsData.groups;
+    const chapterCount = groups.filter(
+        (g) => g.id !== PERSONAL_GROUP.id
+    ).length;
     const questionCount = groups.reduce(
         (sum, g) => sum + g.questions.length,
         0
@@ -104,7 +108,7 @@ const HomeScreen = () => {
                                     { color: theme.colors.text },
                                 ]}
                             >
-                                {groups.length}
+                                {chapterCount}
                             </FormattedText>
                             <FormattedText
                                 style={[
@@ -162,8 +166,7 @@ const HomeScreen = () => {
                         { marginTop: 25, marginBottom: 15 },
                     ]}
                     onLayout={(e) => {
-                        groupsSectionOffsetY.current =
-                            e.nativeEvent.layout.y;
+                        groupsSectionOffsetY.current = e.nativeEvent.layout.y;
                     }}
                 >
                     <FormattedText

@@ -53,7 +53,6 @@ const GroupQuestionsScreen = () => {
         );
     }
 
-    const displayTitle = group.title;
     const questionsCount = `${questions.length} questions`;
 
     return (
@@ -93,7 +92,7 @@ const GroupQuestionsScreen = () => {
                                 { color: theme.colors.headerText },
                             ]}
                         >
-                            {displayTitle}
+                            {group.title}
                         </FormattedText>
                         <FormattedText
                             style={[

@@ -22,6 +22,13 @@ export interface SearchResultQuestion {
     contentSource: QuestionSource;
 }
 
+/** A group offered as a search filter, with its number of questions. */
+export interface GroupCount {
+    id: string;
+    title: string;
+    count: number;
+}
+
 export interface SearchFilters {
     groups: string[];
     searchIn: ("question" | "explanation" | "both")[];
@@ -270,39 +277,25 @@ const scoreSuggestionMatch = (text: string, normalizedQuery: string): number => 
 export const generateSearchSuggestions = (
     catalog: SearchCatalog,
     query: string,
-    availableGroups: Array<{ id: string; title: string; count: number }>
+    availableGroups: readonly GroupCount[]
 ): SearchSuggestion[] => {
     if (query.length < 2) return [];
 
     const suggestions: SearchSuggestion[] = [];
     const normalizedQuery = normalizeForSearch(query);
 
-    const groupSuggestions: Array<{
-        text: string;
-        type: "group";
-        count: number;
-        score: number;
-    }> = [];
-
-    for (const group of availableGroups) {
-        const score = scoreSuggestionMatch(group.title, normalizedQuery);
-        if (score > 0) {
-            groupSuggestions.push({
-                text: group.title,
-                type: "group",
-                count: group.count,
-                score,
-            });
-        }
-    }
-
-    groupSuggestions
+    availableGroups
+        .map((group) => ({
+            group,
+            score: scoreSuggestionMatch(group.title, normalizedQuery),
+        }))
+        .filter(({ score }) => score > 0)
         .sort((a, b) => b.score - a.score)
         .slice(0, 3)
-        .forEach((group) => {
+        .forEach(({ group }) => {
             suggestions.push({
-                text: group.text,
-                type: group.type,
+                text: group.title,
+                type: "group",
                 count: group.count,
             });
         });

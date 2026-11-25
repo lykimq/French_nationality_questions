@@ -23,36 +23,20 @@ const toQuestion = (row: OrderedQuestionRow): Question => ({
     sectionTitle: row.section_title ?? undefined,
 });
 
-const countBy = <T>(items: readonly T[], keyOf: (item: T) => string) => {
-    const counts = new Map<string, number>();
-    for (const item of items) {
-        counts.set(keyOf(item), (counts.get(keyOf(item)) ?? 0) + 1);
-    }
-    return counts;
-};
-
 const chapterGroup = (
     chapter: ChapterRow,
     sections: readonly SectionHeadingRow[],
     questions: readonly Question[]
-): QuestionGroup => {
-    const perSection = countBy(questions, (q) => q.sectionId ?? "");
-    return {
-        id: chapter.id,
-        title: chapter.title,
-        description: `Livret, pages ${chapter.page_start} à ${chapter.page_end}`,
-        icon: "book",
-        sections: sections
-            .filter((s) => s.chapter_id === chapter.id)
-            .map((s) => ({
-                id: s.id,
-                title: s.title,
-                level: s.level,
-                questionCount: perSection.get(s.id) ?? 0,
-            })),
-        questions,
-    };
-};
+): QuestionGroup => ({
+    id: chapter.id,
+    title: chapter.title,
+    description: `Livret, pages ${chapter.page_start} à ${chapter.page_end}`,
+    icon: "book",
+    sections: sections
+        .filter((s) => s.chapter_id === chapter.id)
+        .map((s) => ({ id: s.id, title: s.title, level: s.level })),
+    questions,
+});
 
 /** Returns one group per chapter in livret order, then the personal group. */
 export const buildQuestionsData = (

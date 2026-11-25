@@ -2,17 +2,14 @@ import React from "react";
 import { StyleSheet, View, ScrollView, TouchableOpacity } from "react-native";
 import { FormattedText } from "../../shared/components";
 import { useTheme } from "../../shared/contexts/ThemeContext";
-import type { SearchFilters } from "../../shared/utils/searchQuestions";
-
-interface FilterGroup {
-    id: string;
-    title: string;
-    count: number;
-}
+import type {
+    GroupCount,
+    SearchFilters,
+} from "../../shared/utils/searchQuestions";
 
 interface AdvancedSearchPanelProps {
     filters: SearchFilters;
-    availableGroups: FilterGroup[];
+    availableGroups: readonly GroupCount[];
     onFilterChange: (filters: SearchFilters) => void;
     onResetFilters: () => void;
 }
@@ -86,7 +83,7 @@ export const AdvancedSearchPanel: React.FC<AdvancedSearchPanelProps> = ({
                 <FormattedText
                     style={[styles.filterLabel, { color: theme.colors.text }]}
                 >
-                    Chapitres :
+                    Chapitres et vie personnelle :
                 </FormattedText>
                 <ScrollView
                     horizontal

@@ -1,11 +1,10 @@
 import type { Question } from "../welcome/types";
 
-/** A section heading of a chapter and the number of questions written from it. */
+/** A section heading of a chapter; grouping headings have no questions of their own. */
 export interface GroupSection {
     readonly id: string;
     readonly title: string;
     readonly level: number;
-    readonly questionCount: number;
 }
 
 /** A livret chapter, or the personal interview questions. */

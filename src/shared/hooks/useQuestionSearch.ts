@@ -1,5 +1,6 @@
 import { useState, useMemo, useEffect, useCallback, useRef } from "react";
 import { useSearchCatalog } from "./useSearchCatalog";
+import { useData } from "../contexts/DataContext";
 import { useDebouncedValue } from "./useDebouncedValue";
 import {
     loadSearchHistory,
@@ -9,6 +10,7 @@ import {
     DEFAULT_SEARCH_FILTERS,
     generateSearchSuggestions,
     searchQuestions,
+    type GroupCount,
     type SearchFilters,
     type SearchResultQuestion,
     type SearchSuggestion,
@@ -45,7 +47,8 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
     const suggestionsDebounceMs =
         options.suggestionsDebounceMs ?? SUGGESTIONS_DEBOUNCE_MS;
 
-    const { catalog } = useSearchCatalog();
+    const catalog = useSearchCatalog();
+    const { questionsData } = useData();
     const [searchQuery, setSearchQuery] = useState("");
     const [searchHistory, setSearchHistory] = useState<string[]>([]);
     const [searchSuggestions, setSearchSuggestions] = useState<
@@ -104,32 +107,15 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
         return { searchResults: results, totalMatchCount: totalCount };
     }, [catalog, debouncedQuery, effectiveFilters]);
 
-    // Groups keep the catalog's reading order: chapters, then personal questions.
-    const availableGroups = useMemo(() => {
-        if (!features.filters && !features.suggestions) {
-            return [];
-        }
-
-        const groups = new Map<
-            string,
-            { id: string; title: string; count: number }
-        >();
-
-        catalog.allQuestions.forEach((q) => {
-            const existing = groups.get(q.groupId);
-            if (existing) {
-                existing.count++;
-            } else {
-                groups.set(q.groupId, {
-                    id: q.groupId,
-                    title: q.groupTitle,
-                    count: 1,
-                });
-            }
-        });
-
-        return Array.from(groups.values());
-    }, [catalog.allQuestions, features.filters, features.suggestions]);
+    const availableGroups: GroupCount[] = useMemo(
+        () =>
+            questionsData.groups.map((g) => ({
+                id: g.id,
+                title: g.title,
+                count: g.questions.length,
+            })),
+        [questionsData.groups]
+    );
 
     const recordSearchHistory = useCallback((query: string) => {
         const trimmedQuery = query.trim();

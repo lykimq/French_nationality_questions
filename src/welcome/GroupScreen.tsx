@@ -39,10 +39,17 @@ const listSections = (group: QuestionGroup): ListSection[] => {
     if (group.sections.length === 0) {
         return [{ title: null, level: TOP_HEADING_LEVEL, data: numbered }];
     }
+    const bySection = new Map<string, NumberedQuestion[]>();
+    for (const n of numbered) {
+        const key = n.question.sectionId ?? "";
+        const list = bySection.get(key);
+        if (list) list.push(n);
+        else bySection.set(key, [n]);
+    }
     return group.sections.map((s) => ({
         title: s.title,
         level: s.level,
-        data: numbered.filter((n) => n.question.sectionId === s.id),
+        data: bySection.get(s.id) ?? [],
     }));
 };
 
