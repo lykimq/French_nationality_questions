@@ -1,0 +1,2222 @@
+{
+    "sections": {
+        "partie_4.I": {
+            "keywords": ["histoire", "valeurs", "mémoire nationale"],
+            "questions": [
+                {
+                    "id": "l26_p4_1",
+                    "question": "Pourquoi l'histoire de France aide-t-elle à comprendre la société française ?",
+                    "explanation": "Le fonctionnement et les valeurs de la société française trouvent leurs origines dans son histoire. Le livret présente quelques étapes majeures de sa construction et des événements qui font partie de la mémoire nationale.",
+                    "page_start": 38,
+                    "page_end": 38
+                }
+            ]
+        },
+        "partie_4.I.A": {
+            "keywords": [
+                "frise chronologique",
+                "Moyen-Âge",
+                "Ancien Régime",
+                "Première République",
+                "Premier Empire",
+                "Restauration",
+                "Monarchie de Juillet",
+                "Second Empire",
+                "Régime de Vichy",
+                "Gouvernement provisoire de la République française",
+                "Cinquième République",
+                "DDHC",
+                "Code civil",
+                "Sécurité sociale"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_2",
+                    "question": "Quelles sont les principales périodes de l'histoire de France depuis le Moyen-Âge ?",
+                    "explanation": "Le Moyen-Âge (476-1492), l'Ancien Régime (1492-1789), la Révolution française (1789-1792), la Première République (1792-1804), le Premier Empire (1804-1814), la Restauration (1814-1830), la Monarchie de Juillet (1830-1848), la Deuxième République (1848-1852), le Second Empire (1852-1870), la Troisième République (1870-1940), le régime de Vichy (1940-1944), le Gouvernement provisoire de la République française (1944-1946), la Quatrième République (1946-1958) et la Cinquième République (depuis 1958).",
+                    "page_start": 38,
+                    "page_end": 38
+                },
+                {
+                    "id": "l26_p4_3",
+                    "question": "Combien de républiques la France a-t-elle connues, et à quelles dates ?",
+                    "explanation": "Cinq : la Première République (1792-1804), la Deuxième (1848-1852), la Troisième (1870-1940), la Quatrième (1946-1958) et la Cinquième, depuis 1958.",
+                    "page_start": 38,
+                    "page_end": 38
+                },
+                {
+                    "id": "l26_p4_4",
+                    "question": "Quel régime gouverne la France entre 1944 et 1946 ?",
+                    "explanation": "Le Gouvernement provisoire de la République française, entre le régime de Vichy (1940-1944) et la Quatrième République (1946-1958).",
+                    "page_start": 38,
+                    "page_end": 38
+                },
+                {
+                    "id": "l26_p4_5",
+                    "question": "Quels grands repères la frise chronologique place-t-elle en 1789, 1804 et 1958 ?",
+                    "explanation": "1789 : la Déclaration des droits de l'homme et du citoyen (DDHC) ; 1804 : le Code civil ; 1958 : la Constitution. La Sécurité sociale est placée vers 1944, entre 1940 et 1946.",
+                    "page_start": 38,
+                    "page_end": 38
+                }
+            ]
+        },
+        "partie_4.I.A.moyen_age_ve_xve_siecle": {
+            "keywords": [
+                "Clovis",
+                "peuples francs",
+                "unité du territoire",
+                "religion chrétienne",
+                "Jeanne d'Arc",
+                "guerre de Cent Ans",
+                "héroïne nationale",
+                "patriotisme"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_6",
+                    "question": "Qui est Clovis ?",
+                    "explanation": "Clovis (466-511) unifie plusieurs royaumes habités par des peuples francs, une étape importante dans la construction de l'unité du territoire français. Il adopte la religion chrétienne.",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_7",
+                    "question": "Quelle religion Clovis adopte-t-il ?",
+                    "explanation": "La religion chrétienne.",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_8",
+                    "question": "Qui est Jeanne d'Arc ?",
+                    "explanation": "Une jeune paysanne (1412-1431) qui a joué un rôle important pendant la guerre de Cent Ans. Elle conduit les troupes françaises à la libération d'une partie du territoire. Elle est devenue une héroïne nationale, symbole du patriotisme et du courage.",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_9",
+                    "question": "Qu'est-ce que la guerre de Cent Ans ?",
+                    "explanation": "Un conflit entre la France et l'Angleterre, pendant lequel Jeanne d'Arc a joué un rôle important.",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_10",
+                    "question": "De quoi Jeanne d'Arc est-elle devenue le symbole ?",
+                    "explanation": "Du patriotisme et du courage. C'est une héroïne nationale.",
+                    "page_start": 39,
+                    "page_end": 39
+                }
+            ]
+        },
+        "partie_4.I.A.ancien_regime_1492_1789": {
+            "keywords": [
+                "monarchie absolue",
+                "cathédrale de Reims",
+                "Henri IV",
+                "édit de Nantes",
+                "guerres de religion",
+                "Molière",
+                "L'Avare",
+                "Le Bourgeois gentilhomme",
+                "Louis XIV",
+                "Roi-Soleil",
+                "château de Versailles",
+                "philosophes des Lumières",
+                "Voltaire",
+                "Rousseau",
+                "Montesquieu",
+                "tolérance"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_11",
+                    "question": "Qu'est-ce qui caractérise l'Ancien Régime ?",
+                    "explanation": "La monarchie absolue : le roi concentre tous les pouvoirs. À cette époque, un État puissant et centralisé se met en place.",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_12",
+                    "question": "Où les rois de France sont-ils couronnés sous l'Ancien Régime ?",
+                    "explanation": "À la cathédrale de Reims.",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_13",
+                    "question": "Qu'est-ce que l'édit de Nantes ?",
+                    "explanation": "Un décret promulgué en 1598 par le roi Henri IV. Il met fin aux guerres de religion entre catholiques et protestants.",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_14",
+                    "question": "Quel roi met fin aux guerres de religion entre catholiques et protestants ?",
+                    "explanation": "Henri IV (1553-1610), par l'édit de Nantes de 1598.",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_15",
+                    "question": "Qui est Molière ?",
+                    "explanation": "Un auteur de pièces de théâtre (dramaturge) et un comédien français du XVIIe siècle, qui a vécu pendant le règne de Louis XIV. Il est très connu pour ses comédies.",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_16",
+                    "question": "Citez deux comédies de Molière.",
+                    "explanation": "« L'Avare » et « Le Bourgeois gentilhomme ».",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_17",
+                    "question": "Quel roi est appelé le « Roi-Soleil » ?",
+                    "explanation": "Louis XIV, roi emblématique de France, qui règne de 1643 à 1715.",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_18",
+                    "question": "Quel château Louis XIV a-t-il fait construire ?",
+                    "explanation": "Le château de Versailles, joyau de l'architecture classique, situé près de Paris.",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_19",
+                    "question": "Citez des philosophes des Lumières.",
+                    "explanation": "Rousseau, Voltaire, Diderot, Montesquieu, Condorcet, d'Alembert…",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_20",
+                    "question": "Pour quelles idées les philosophes des Lumières combattent-ils ?",
+                    "explanation": "Pour la tolérance, la liberté de pensée et le refus de l'arbitraire. Leur pensée a influencé les idéaux de la Révolution française : liberté, égalité et fraternité.",
+                    "page_start": 39,
+                    "page_end": 39
+                },
+                {
+                    "id": "l26_p4_21",
+                    "question": "Quel philosophe des Lumières dénonce l'esclavage ?",
+                    "explanation": "Montesquieu.",
+                    "page_start": 39,
+                    "page_end": 39
+                }
+            ]
+        },
+        "partie_4.I.A.revolution_francaise_1789_1792": {
+            "keywords": [
+                "14 juillet 1789",
+                "Bastille",
+                "Révolution française",
+                "Déclaration des droits de l'homme et du citoyen",
+                "La Fayette",
+                "monarchie constitutionnelle",
+                "Louis XVI",
+                "place de la Concorde"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_22",
+                    "question": "Que se passe-t-il le 14 juillet 1789 ?",
+                    "explanation": "Les Parisiens s'emparent de la Bastille. Cet événement marque le début de la Révolution française et conduit à la fin de la monarchie absolue.",
+                    "page_start": 40,
+                    "page_end": 40
+                },
+                {
+                    "id": "l26_p4_23",
+                    "question": "Que symbolise la Bastille en 1789 ?",
+                    "explanation": "Cette prison royale est le symbole du pouvoir monarchique arbitraire.",
+                    "page_start": 40,
+                    "page_end": 40
+                },
+                {
+                    "id": "l26_p4_24",
+                    "question": "Quel texte adopté pendant la Révolution française est à l'origine de nos valeurs républicaines ?",
+                    "explanation": "La Déclaration des droits de l'homme et du citoyen de 1789.",
+                    "page_start": 40,
+                    "page_end": 40
+                },
+                {
+                    "id": "l26_p4_25",
+                    "question": "Qui a notamment contribué à l'écriture de la Déclaration des droits de l'homme et du citoyen ?",
+                    "explanation": "Le marquis de La Fayette.",
+                    "page_start": 40,
+                    "page_end": 40
+                },
+                {
+                    "id": "l26_p4_26",
+                    "question": "Quel régime est mis en place en 1791 ?",
+                    "explanation": "Une monarchie constitutionnelle : les pouvoirs du roi Louis XVI sont limités.",
+                    "page_start": 40,
+                    "page_end": 40
+                },
+                {
+                    "id": "l26_p4_27",
+                    "question": "Que devient le roi Louis XVI pendant la Révolution ?",
+                    "explanation": "Sa tentative de fuite vers l'étranger et les tensions sociales dressent le peuple contre lui. Le 10 août 1792, il est renversé puis jugé. Il est guillotiné sur la place de la Concorde en 1793.",
+                    "page_start": 40,
+                    "page_end": 40
+                }
+            ]
+        },
+        "partie_4.I.A.premiere_republique_1792_1804": {
+            "keywords": [
+                "monarchie constitutionnelle",
+                "Terreur",
+                "Robespierre",
+                "guillotinées",
+                "Napoléon Bonaparte",
+                "Premier Empire"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_28",
+                    "question": "Quand débute la Première République ?",
+                    "explanation": "En 1792, à la fin de la monarchie constitutionnelle. Elle est l'héritière de la Révolution française.",
+                    "page_start": 40,
+                    "page_end": 40
+                },
+                {
+                    "id": "l26_p4_29",
+                    "question": "Qu'est-ce que la Terreur ?",
+                    "explanation": "Un régime mis en place par le gouvernement de la Première République, face aux révoltes à l'intérieur du pays et aux guerres avec d'autres pays. Les autorités surveillent strictement les ennemis de la Révolution ; les personnes soupçonnées d'être des traîtres à la Révolution sont guillotinées.",
+                    "page_start": 40,
+                    "page_end": 40
+                },
+                {
+                    "id": "l26_p4_30",
+                    "question": "Qui est Maximilien Robespierre ?",
+                    "explanation": "Un homme important de la Révolution française. Il défend l'égalité et la République, mais il dirige aussi la Terreur.",
+                    "page_start": 40,
+                    "page_end": 40
+                },
+                {
+                    "id": "l26_p4_31",
+                    "question": "Comment se termine la Première République ?",
+                    "explanation": "Napoléon Bonaparte prend le pouvoir en 1799. Il met fin à la Ière République en 1804 et proclame le Premier Empire.",
+                    "page_start": 40,
+                    "page_end": 40
+                }
+            ]
+        },
+        "partie_4.I.A.premier_empire_1804_1815": {
+            "keywords": [
+                "Napoléon Bonaparte",
+                "empereur",
+                "Code civil",
+                "Banque de France",
+                "préfets",
+                "traite des Noirs",
+                "Waterloo"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_32",
+                    "question": "Quand Napoléon Bonaparte devient-il empereur ?",
+                    "explanation": "En 1804. Il gouverne la France pendant environ 15 ans.",
+                    "page_start": 41,
+                    "page_end": 41
+                },
+                {
+                    "id": "l26_p4_33",
+                    "question": "Quelles réformes de Napoléon structurent encore l'État français ?",
+                    "explanation": "Il est notamment à l'origine du Code civil, de la Banque de France et de la création des préfets.",
+                    "page_start": 41,
+                    "page_end": 41
+                },
+                {
+                    "id": "l26_p4_34",
+                    "question": "Comment Napoléon gouverne-t-il pendant le Premier Empire ?",
+                    "explanation": "Il mène de nombreuses guerres en Europe pour étendre son empire et centralise le pouvoir en contrôlant la presse et les opposants.",
+                    "page_start": 41,
+                    "page_end": 41
+                },
+                {
+                    "id": "l26_p4_35",
+                    "question": "Qu'a fait Napoléon au sujet de l'esclavage ?",
+                    "explanation": "Il rétablit l'esclavage en 1802, puis abolit la traite des Noirs en 1815.",
+                    "page_start": 41,
+                    "page_end": 41
+                },
+                {
+                    "id": "l26_p4_36",
+                    "question": "Comment se termine le Premier Empire ?",
+                    "explanation": "Affaibli par ses défaites militaires, Napoléon abdique définitivement en 1815 après la bataille de Waterloo. La monarchie est alors restaurée.",
+                    "page_start": 41,
+                    "page_end": 41
+                }
+            ]
+        },
+        "partie_4.I.A.restauration_monarchie_juillet_1815_1848": {
+            "keywords": [
+                "Louis XVIII",
+                "Charte constitutionnelle",
+                "Charles X",
+                "Monarchie de Juillet",
+                "Louis-Philippe",
+                "bourgeoisie",
+                "droit de vote"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_37",
+                    "question": "Qu'est-ce que la Restauration ?",
+                    "explanation": "Le retour de la monarchie en 1815 avec Louis XVIII. Il conserve la Charte constitutionnelle qui protège des libertés, comme la presse ou l'élection du Parlement, mais adopte des mesures conservatrices : il renforce le rôle de l'Église et surveille les opposants.",
+                    "page_start": 41,
+                    "page_end": 41
+                },
+                {
+                    "id": "l26_p4_38",
+                    "question": "Qui succède à Louis XVIII en 1824 ?",
+                    "explanation": "Charles X.",
+                    "page_start": 41,
+                    "page_end": 41
+                },
+                {
+                    "id": "l26_p4_39",
+                    "question": "Pourquoi la Restauration prend-elle fin en 1830 ?",
+                    "explanation": "La population se révolte à Paris en raison des limitations trop importantes des libertés.",
+                    "page_start": 41,
+                    "page_end": 41
+                },
+                {
+                    "id": "l26_p4_40",
+                    "question": "Qu'est-ce que la Monarchie de Juillet ?",
+                    "explanation": "Une monarchie plus libérale qui commence en 1830 avec l'arrivée au pouvoir du roi Louis-Philippe. Il renforce le rôle du Parlement en lui accordant plus de pouvoirs et garantit davantage de libertés, comme celle de la presse.",
+                    "page_start": 41,
+                    "page_end": 41
+                },
+                {
+                    "id": "l26_p4_41",
+                    "question": "Sur qui s'appuie le pouvoir sous la Monarchie de Juillet ?",
+                    "explanation": "Surtout sur la bourgeoisie. Le droit de vote reste limité aux plus riches.",
+                    "page_start": 41,
+                    "page_end": 41
+                },
+                {
+                    "id": "l26_p4_42",
+                    "question": "Comment se termine la Monarchie de Juillet ?",
+                    "explanation": "Les inégalités sociales augmentent et le refus d'élargir le droit de vote provoque des tensions. En 1848, une révolution éclate et met fin à ce régime.",
+                    "page_start": 41,
+                    "page_end": 41
+                }
+            ]
+        },
+        "partie_4.I.A.deuxieme_republique_1848_1852": {
+            "keywords": [
+                "abolition de l'esclavage",
+                "Victor Schoelcher",
+                "traite transatlantique",
+                "plantations",
+                "Nantes",
+                "loi Taubira",
+                "crime contre l'humanité",
+                "10 mai",
+                "Victor Hugo",
+                "Les Misérables",
+                "Notre-Dame de Paris",
+                "peine de mort"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_43",
+                    "question": "Quand débute la Deuxième République ?",
+                    "explanation": "En 1848, après deux périodes de monarchie : la Restauration (1815-1830) et la Monarchie de Juillet (1830-1848).",
+                    "page_start": 42,
+                    "page_end": 42
+                },
+                {
+                    "id": "l26_p4_44",
+                    "question": "Sous quel régime l'esclavage est-il aboli en 1848 ?",
+                    "explanation": "Sous la Deuxième République. Cette époque est particulièrement marquée par l'abolition de l'esclavage.",
+                    "page_start": 42,
+                    "page_end": 42
+                },
+                {
+                    "id": "l26_p4_45",
+                    "question": "Qui est Victor Schoelcher ?",
+                    "explanation": "Le sous-secrétaire d'État chargé des colonies qui rédige le décret de 1848 mettant fin à l'esclavage.",
+                    "page_start": 42,
+                    "page_end": 42
+                },
+                {
+                    "id": "l26_p4_46",
+                    "question": "Qu'est-ce que la traite transatlantique ?",
+                    "explanation": "À partir du XVIIème siècle, la déportation forcée d'1,2 million d'Africains vers les colonies des Antilles (Saint-Domingue, Martinique, Guadeloupe), de la Réunion et de la Guyane, où l'esclavage a été pratiqué jusqu'en 1848. Ces personnes travaillaient principalement dans les plantations (canne à sucre, café…), dans des conditions extrêmement difficiles.",
+                    "page_start": 42,
+                    "page_end": 42
+                },
+                {
+                    "id": "l26_p4_47",
+                    "question": "Quel était le principal port français impliqué dans la traite transatlantique ?",
+                    "explanation": "Nantes.",
+                    "page_start": 42,
+                    "page_end": 42
+                },
+                {
+                    "id": "l26_p4_48",
+                    "question": "Que reconnaît la loi Taubira de 2001 ?",
+                    "explanation": "La France reconnaît la traite et l'esclavage comme un crime contre l'humanité.",
+                    "page_start": 42,
+                    "page_end": 42
+                },
+                {
+                    "id": "l26_p4_49",
+                    "question": "Que commémore-t-on chaque année le 10 mai ?",
+                    "explanation": "La journée nationale des mémoires de la traite, de l'esclavage et de leurs abolitions.",
+                    "page_start": 42,
+                    "page_end": 42
+                },
+                {
+                    "id": "l26_p4_50",
+                    "question": "Qui est Victor Hugo ?",
+                    "explanation": "L'un des plus grands écrivains français (1802-1885). Il s'est engagé contre les inégalités sociales et la peine de mort.",
+                    "page_start": 42,
+                    "page_end": 42
+                },
+                {
+                    "id": "l26_p4_51",
+                    "question": "Citez deux livres célèbres de Victor Hugo.",
+                    "explanation": "« Les Misérables » et « Notre-Dame de Paris ».",
+                    "page_start": 42,
+                    "page_end": 42
+                }
+            ]
+        },
+        "partie_4.I.A.second_empire_1852_1870": {
+            "keywords": [
+                "Louis-Napoléon Bonaparte",
+                "coup d'État",
+                "Napoléon III",
+                "régime autoritaire",
+                "Prusse"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_52",
+                    "question": "Comment Louis-Napoléon Bonaparte devient-il empereur ?",
+                    "explanation": "Neveu de Napoléon 1er et élu président de la République, il organise un coup d'État en décembre 1851 et devient empereur sous le nom de Napoléon III en 1852.",
+                    "page_start": 42,
+                    "page_end": 42
+                },
+                {
+                    "id": "l26_p4_53",
+                    "question": "Comment le Second Empire évolue-t-il ?",
+                    "explanation": "Il débute par un régime autoritaire, puis évolue dans les années 1860 : la population obtient plus de libertés et le Parlement davantage de pouvoirs. L'économie se modernise et la France s'ouvre à l'Europe.",
+                    "page_start": 42,
+                    "page_end": 42
+                },
+                {
+                    "id": "l26_p4_54",
+                    "question": "Comment se termine le Second Empire ?",
+                    "explanation": "En 1870, après la défaite de l'armée française lors de la guerre contre la Prusse.",
+                    "page_start": 42,
+                    "page_end": 42
+                }
+            ]
+        },
+        "partie_4.I.A.troisieme_republique_1870_1940": {
+            "keywords": [
+                "régime républicain",
+                "école publique",
+                "Jules Ferry",
+                "liberté de la presse",
+                "syndicats",
+                "liberté d'association",
+                "séparation des Églises et de l'État",
+                "Première Guerre mondiale",
+                "grande guerre",
+                "armistice",
+                "11 novembre",
+                "Président du Conseil",
+                "traité de Versailles",
+                "Société des Nations",
+                "Seconde Guerre mondiale",
+                "Adolf Hitler",
+                "Shoah"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_55",
+                    "question": "Qu'apporte la Troisième République au régime républicain ?",
+                    "explanation": "Elle installe dans la durée le régime républicain en France.",
+                    "page_start": 43,
+                    "page_end": 43
+                },
+                {
+                    "id": "l26_p4_56",
+                    "question": "Que doit-on aux lois de Jules Ferry ?",
+                    "explanation": "La généralisation de l'école publique gratuite en 1881 et de l'école laïque et obligatoire en 1882. Jules Ferry était alors ministre de l'Instruction publique.",
+                    "page_start": 43,
+                    "page_end": 43
+                },
+                {
+                    "id": "l26_p4_57",
+                    "question": "Quelles grandes lois garantissant les libertés sont adoptées sous la Troisième République ?",
+                    "explanation": "Notamment la loi du 29 juillet 1881 sur la liberté de la presse, la loi du 21 mars 1884 autorisant la création des syndicats, la loi du 1er juillet 1901 sur la liberté d'association et la loi du 9 décembre 1905 sur la séparation des Églises et de l'État (loi sur la laïcité).",
+                    "page_start": 43,
+                    "page_end": 43
+                },
+                {
+                    "id": "l26_p4_58",
+                    "question": "Quand a lieu la Première Guerre mondiale ?",
+                    "explanation": "De 1914 à 1918 : elle débute en juillet 1914 et s'achève avec l'armistice du 11 novembre 1918. On l'appelle aussi « la grande guerre ».",
+                    "page_start": 43,
+                    "page_end": 43
+                },
+                {
+                    "id": "l26_p4_59",
+                    "question": "Qui dirige la France à la fin de la Première Guerre mondiale ?",
+                    "explanation": "Georges Clemenceau, Président du Conseil.",
+                    "page_start": 43,
+                    "page_end": 43
+                },
+                {
+                    "id": "l26_p4_60",
+                    "question": "Qui sont les vainqueurs et les vaincus de la Première Guerre mondiale ?",
+                    "explanation": "La France et ses alliés (Grande-Bretagne, Italie et États-Unis) l'emportent sur l'empire allemand et ses alliés (empire austro-hongrois et empire ottoman).",
+                    "page_start": 43,
+                    "page_end": 43
+                },
+                {
+                    "id": "l26_p4_61",
+                    "question": "Pourquoi le 11 novembre est-il un jour férié ?",
+                    "explanation": "Pour commémorer l'Armistice de 1918, la victoire, la paix et rendre hommage à tous les morts pour la France.",
+                    "page_start": 43,
+                    "page_end": 43
+                },
+                {
+                    "id": "l26_p4_62",
+                    "question": "Combien de morts la Première Guerre mondiale a-t-elle causés ?",
+                    "explanation": "10 millions de personnes, dont 1,45 million pour la France.",
+                    "page_start": 43,
+                    "page_end": 43
+                },
+                {
+                    "id": "l26_p4_63",
+                    "question": "Quelles sont les conséquences de la Première Guerre mondiale pour l'Europe ?",
+                    "explanation": "L'Europe sort durablement affaiblie : modification de nombreuses frontières, création de nouveaux pays issus de la disparition des anciens empires, révolution bolchévique en Russie (qui devient l'URSS) et montée en puissance des États-Unis d'Amérique.",
+                    "page_start": 43,
+                    "page_end": 43
+                },
+                {
+                    "id": "l26_p4_64",
+                    "question": "Qu'est-ce que le traité de Versailles ?",
+                    "explanation": "Le traité du 28 juin 1919 qui met fin à la Première Guerre mondiale. Il prévoit la création de la Société des Nations, qui a inspiré plus tard l'Organisation des Nations Unies.",
+                    "page_start": 43,
+                    "page_end": 43
+                },
+                {
+                    "id": "l26_p4_65",
+                    "question": "Qui déclenche la Seconde Guerre mondiale ?",
+                    "explanation": "Adolf Hitler, dictateur nazi au pouvoir en Allemagne. La guerre dure de 1939 à 1945.",
+                    "page_start": 43,
+                    "page_end": 43
+                },
+                {
+                    "id": "l26_p4_66",
+                    "question": "Comment la France est-elle occupée pendant la Seconde Guerre mondiale ?",
+                    "explanation": "L'Allemagne envahit la France en 1940. Le pays est occupé d'abord partiellement, puis totalement à partir de 1942.",
+                    "page_start": 43,
+                    "page_end": 43
+                },
+                {
+                    "id": "l26_p4_67",
+                    "question": "Qu'est-ce que la Shoah ?",
+                    "explanation": "L'extermination de millions de Juifs par les nazis dans les territoires qu'ils contrôlent pendant la Seconde Guerre mondiale. Les nazis exterminent aussi des milliers de Tsiganes, d'homosexuels et d'handicapés, et persécutent les opposants politiques.",
+                    "page_start": 43,
+                    "page_end": 43
+                },
+                {
+                    "id": "l26_p4_68",
+                    "question": "Combien de morts la Seconde Guerre mondiale a-t-elle faits ?",
+                    "explanation": "Plus de 50 millions selon les historiens, dont une majorité de civils.",
+                    "page_start": 43,
+                    "page_end": 43
+                }
+            ]
+        },
+        "partie_4.I.A.regime_vichy_1940_1944": {
+            "keywords": [
+                "maréchal Pétain",
+                "Vichy",
+                "collabore",
+                "déportation des Juifs",
+                "Résistance",
+                "Jean Moulin",
+                "France libre",
+                "Général de Gaulle"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_69",
+                    "question": "Qu'est-ce que le régime de Vichy ?",
+                    "explanation": "Un régime autoritaire non démocratique mis en place par le maréchal Pétain après la défaite de la France face à l'Allemagne, avec Vichy pour capitale (1940-1944). Il collabore avec l'Allemagne nazie et porte une part de responsabilité dans la déportation des Juifs.",
+                    "page_start": 44,
+                    "page_end": 44
+                },
+                {
+                    "id": "l26_p4_70",
+                    "question": "Qui dirige le régime de Vichy ?",
+                    "explanation": "Le maréchal Pétain.",
+                    "page_start": 44,
+                    "page_end": 44
+                },
+                {
+                    "id": "l26_p4_71",
+                    "question": "Qu'est-ce que la Résistance pendant la Seconde Guerre mondiale ?",
+                    "explanation": "La partie de la population qui n'accepte pas la collaboration du régime de Vichy avec l'occupant allemand et qui résiste à l'occupation.",
+                    "page_start": 44,
+                    "page_end": 44
+                },
+                {
+                    "id": "l26_p4_72",
+                    "question": "Qui a unifié la Résistance ?",
+                    "explanation": "Jean Moulin, missionné en ce sens par le Général de Gaulle, chef de la France libre. Il sera arrêté et torturé à mort par les nazis.",
+                    "page_start": 44,
+                    "page_end": 44
+                }
+            ]
+        },
+        "partie_4.I.A.gouvernement_provisoire_republique": {
+            "keywords": [
+                "débarquement",
+                "Normandie",
+                "6 juin 1944",
+                "25 août 1944",
+                "8 mai",
+                "Charles de Gaulle",
+                "18 juin 1940",
+                "BBC",
+                "Libération"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_73",
+                    "question": "Que se passe-t-il le 6 juin 1944 ?",
+                    "explanation": "Le débarquement des Alliés en Normandie, appuyés par les forces de la Résistance française. La libération de la France débute.",
+                    "page_start": 44,
+                    "page_end": 44
+                },
+                {
+                    "id": "l26_p4_74",
+                    "question": "Quand Paris est-il libéré ?",
+                    "explanation": "Le 25 août 1944.",
+                    "page_start": 44,
+                    "page_end": 44
+                },
+                {
+                    "id": "l26_p4_75",
+                    "question": "Pourquoi le 8 mai est-il un jour férié ?",
+                    "explanation": "Pour commémorer la fin de la Seconde Guerre mondiale : l'Allemagne capitule face aux Alliés le 8 mai 1945.",
+                    "page_start": 44,
+                    "page_end": 44
+                },
+                {
+                    "id": "l26_p4_76",
+                    "question": "Que représente l'appel du 18 juin 1940 ?",
+                    "explanation": "L'appel de Charles de Gaulle via la radio britannique (BBC). Il marque le début de la Résistance.",
+                    "page_start": 44,
+                    "page_end": 44
+                },
+                {
+                    "id": "l26_p4_77",
+                    "question": "Quel rôle Charles de Gaulle joue-t-il à la Libération ?",
+                    "explanation": "Chef de la résistance française contre les armées allemandes qui occupent la France, il est l'artisan, avec les Alliés, de la libération de la France. Il prend la tête du gouvernement de la République française jusqu'au 20 janvier 1946.",
+                    "page_start": 44,
+                    "page_end": 44
+                },
+                {
+                    "id": "l26_p4_78",
+                    "question": "Que fait Charles de Gaulle en 1958 ?",
+                    "explanation": "Il revient au pouvoir et est à l'origine de nos institutions actuelles : la Vème République, dont il devient le premier Président.",
+                    "page_start": 44,
+                    "page_end": 44
+                }
+            ]
+        },
+        "partie_4.I.A.quatrieme_republique_1946_1958": {
+            "keywords": [
+                "pouvoir législatif",
+                "pouvoir exécutif",
+                "président du Conseil",
+                "instabilité du gouvernement"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_79",
+                    "question": "Sur quoi repose la Constitution de la Quatrième République ?",
+                    "explanation": "Sur l'importance du pouvoir législatif (détenu par le Parlement) par rapport au pouvoir exécutif (incarné par le président du Conseil).",
+                    "page_start": 44,
+                    "page_end": 44
+                },
+                {
+                    "id": "l26_p4_80",
+                    "question": "Pourquoi la Quatrième République s'effondre-t-elle en 1958 ?",
+                    "explanation": "Le déséquilibre entre les pouvoirs et l'absence de majorité au Parlement entraînent une instabilité du gouvernement qui affaiblit le régime.",
+                    "page_start": 44,
+                    "page_end": 44
+                }
+            ]
+        },
+        "partie_4.I.A.cinquieme_republique_1958": {
+            "keywords": [
+                "guerre d'Algérie",
+                "référendum",
+                "4 octobre 1958",
+                "pouvoir exécutif fort",
+                "décolonisation",
+                "empire colonial",
+                "Indochine",
+                "Mai 1968",
+                "salaire minimum",
+                "majorité à 18 ans",
+                "Valéry Giscard d'Estaing",
+                "Simone Veil",
+                "avortement",
+                "loi Neuwirth",
+                "peine de mort",
+                "Robert Badinter",
+                "mariage pour tous",
+                "Christiane Taubira",
+                "Montpellier"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_81",
+                    "question": "Pourquoi le Général de Gaulle est-il appelé au pouvoir en 1958 ?",
+                    "explanation": "Face à la crise politique majeure liée à la guerre d'Algérie et à l'instabilité gouvernementale de la IVème République. Il est appelé à l'été 1958 comme président du Conseil, avec pour mission de rédiger une nouvelle constitution.",
+                    "page_start": 45,
+                    "page_end": 45
+                },
+                {
+                    "id": "l26_p4_82",
+                    "question": "Quand la Constitution de la Vème République est-elle adoptée puis promulguée ?",
+                    "explanation": "Elle est adoptée par référendum le 28 septembre 1958 et promulguée le 4 octobre 1958.",
+                    "page_start": 45,
+                    "page_end": 45
+                },
+                {
+                    "id": "l26_p4_83",
+                    "question": "Quel équilibre des pouvoirs la Constitution de 1958 installe-t-elle ?",
+                    "explanation": "Un pouvoir exécutif fort, avec un président doté de pouvoirs importants. Pour préserver la continuité et la stabilité du Gouvernement, elle limite les conditions dans lesquelles l'Assemblée nationale peut le renverser.",
+                    "page_start": 45,
+                    "page_end": 45
+                },
+                {
+                    "id": "l26_p4_84",
+                    "question": "Qui est le premier Président de la Vème République ?",
+                    "explanation": "Le Général de Gaulle. La Vème République est encore aujourd'hui le régime politique de la France.",
+                    "page_start": 45,
+                    "page_end": 45
+                },
+                {
+                    "id": "l26_p4_85",
+                    "question": "Où s'étendait l'empire colonial français ?",
+                    "explanation": "Conquis entre le XVIIème et le XIXème siècle, il s'étendait sur plusieurs continents, notamment en Afrique (Afrique de l'Ouest, Afrique équatoriale, Algérie, Madagascar, Maroc, Tunisie…) et en Asie (Indochine…). La France contrôlait ces territoires politiquement, administrativement et économiquement.",
+                    "page_start": 45,
+                    "page_end": 45
+                },
+                {
+                    "id": "l26_p4_86",
+                    "question": "Pourquoi des mouvements d'indépendance émergent-ils dans les colonies après la Seconde Guerre mondiale ?",
+                    "explanation": "De nombreux soldats originaires des colonies sont morts pour défendre la France pendant la guerre. Après celle-ci, des mouvements nationalistes émergent dans les colonies et réclament leur indépendance.",
+                    "page_start": 45,
+                    "page_end": 45
+                },
+                {
+                    "id": "l26_p4_87",
+                    "question": "Comment se déroule la décolonisation française ?",
+                    "explanation": "La plupart des colonies obtiennent leur indépendance dans les années 1950 et 1960, dans le cadre de processus négociés. Deux conflits meurtriers éclatent toutefois : en Indochine (1946-1954) et en Algérie (1954-1962). Ces pays obtiennent leur indépendance à l'issue de ces conflits.",
+                    "page_start": 45,
+                    "page_end": 45
+                },
+                {
+                    "id": "l26_p4_88",
+                    "question": "Que se passe-t-il en mai 1968 ?",
+                    "explanation": "Un mouvement social initié par des étudiants qui réclament une amélioration de leurs conditions d'études et davantage de libertés. Il est amplifié par une contestation plus large des salariés et des syndicats d'ouvriers contre la rigidité du système politique et social. Les grèves et les manifestations sont parmi les plus importantes du XXème siècle.",
+                    "page_start": 45,
+                    "page_end": 45
+                },
+                {
+                    "id": "l26_p4_89",
+                    "question": "Qu'a apporté le mouvement de Mai 1968 ?",
+                    "explanation": "Des avancées sociales importantes, comme l'augmentation du salaire minimum, et une transformation importante de la société.",
+                    "page_start": 45,
+                    "page_end": 45
+                },
+                {
+                    "id": "l26_p4_90",
+                    "question": "Quand la majorité est-elle abaissée à 18 ans ?",
+                    "explanation": "En 1974. C'est une des premières décisions du président Valéry Giscard d'Estaing après son élection : les lois qui imposaient un âge minimum de 21 ans pour exercer les droits civiques, comme le vote, sont modifiées.",
+                    "page_start": 46,
+                    "page_end": 46
+                },
+                {
+                    "id": "l26_p4_91",
+                    "question": "Qu'est-ce que la loi Veil ?",
+                    "explanation": "La loi du 17 janvier 1975 qui dépénalise l'avortement : il n'est plus condamnable par la loi. Elle a été présentée et soutenue par Simone Veil, alors ministre de la Santé.",
+                    "page_start": 46,
+                    "page_end": 46
+                },
+                {
+                    "id": "l26_p4_92",
+                    "question": "Que permet aux femmes la dépénalisation de l'avortement ?",
+                    "explanation": "De maîtriser leur fécondité (décider du moment où elles veulent avoir des enfants ou de ne pas en avoir) et d'avorter dans des conditions encadrées par la loi et sécurisées médicalement. C'est une avancée importante pour le droit des femmes à disposer librement de leur corps.",
+                    "page_start": 46,
+                    "page_end": 46
+                },
+                {
+                    "id": "l26_p4_93",
+                    "question": "Qu'a autorisé la loi Neuwirth de 1967 ?",
+                    "explanation": "La contraception orale (la pilule).",
+                    "page_start": 46,
+                    "page_end": 46
+                },
+                {
+                    "id": "l26_p4_94",
+                    "question": "Qui a soutenu l'abolition de la peine de mort en 1981 ?",
+                    "explanation": "Robert Badinter, ministre de la Justice de François Mitterrand. Depuis 1981, la peine de mort est interdite par la loi.",
+                    "page_start": 46,
+                    "page_end": 46
+                },
+                {
+                    "id": "l26_p4_95",
+                    "question": "Que représente aujourd'hui l'abolition de la peine de mort ?",
+                    "explanation": "Un pilier des valeurs républicaines françaises et un symbole fort du respect de la dignité humaine. Elle marque un tournant symbolique dans l'histoire des droits de l'homme en France.",
+                    "page_start": 46,
+                    "page_end": 46
+                },
+                {
+                    "id": "l26_p4_96",
+                    "question": "Que permet la loi du 17 mai 2013 ?",
+                    "explanation": "Aux couples homosexuels de se marier et d'adopter des enfants (le mariage pour tous). Elle a été soutenue par Christiane Taubira, ministre de la Justice sous la présidence de François Hollande.",
+                    "page_start": 46,
+                    "page_end": 46
+                },
+                {
+                    "id": "l26_p4_97",
+                    "question": "Où et quand le premier mariage homosexuel est-il célébré en France ?",
+                    "explanation": "À la mairie de Montpellier, le 29 mai 2013.",
+                    "page_start": 46,
+                    "page_end": 46
+                }
+            ]
+        },
+        "partie_4.I.B.1": {
+            "keywords": [
+                "Charles de Gaulle",
+                "Georges Pompidou",
+                "Giscard d'Estaing",
+                "Mitterrand",
+                "Jacques Chirac",
+                "Nicolas Sarkozy",
+                "Hollande",
+                "Emmanuel Macron",
+                "réélection",
+                "président du Sénat"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_98",
+                    "question": "Qui sont les présidents de la Vème République ?",
+                    "explanation": "Charles de Gaulle (1959-1969), Georges Pompidou (1969-1974), Valéry Giscard d'Estaing (1974-1981), François Mitterrand (1981-1995), Jacques Chirac (1995-2007), Nicolas Sarkozy (2007-2012), François Hollande (2012-2017) et Emmanuel Macron (depuis 2017).",
+                    "page_start": 47,
+                    "page_end": 47
+                },
+                {
+                    "id": "l26_p4_99",
+                    "question": "Quels présidents de la Vème République ont été réélus ?",
+                    "explanation": "François Mitterrand (en 1988), Jacques Chirac (en 2002) et Emmanuel Macron (en 2022).",
+                    "page_start": 47,
+                    "page_end": 47
+                },
+                {
+                    "id": "l26_p4_100",
+                    "question": "Quel président de la Vème République est décédé au cours de son mandat ?",
+                    "explanation": "Georges Pompidou, président de 1969 à 1974. C'est le seul.",
+                    "page_start": 47,
+                    "page_end": 47
+                },
+                {
+                    "id": "l26_p4_101",
+                    "question": "Qui remplace le Président de la République s'il décède au cours de son mandat ?",
+                    "explanation": "Le président du Sénat, jusqu'à la fin de l'élection présidentielle organisée en urgence.",
+                    "page_start": 47,
+                    "page_end": 47
+                },
+                {
+                    "id": "l26_p4_102",
+                    "question": "Qui est président de la République depuis 2017 ?",
+                    "explanation": "Emmanuel Macron, réélu en 2022.",
+                    "page_start": 47,
+                    "page_end": 47
+                }
+            ]
+        },
+        "partie_4.I.B.2": {
+            "keywords": [
+                "naturalisées",
+                "rayonnement de la France",
+                "Léon Gambetta",
+                "Kandinsky",
+                "Marie Curie",
+                "Maurice-François Garin",
+                "Apollinaire",
+                "Marc Chagall",
+                "Marguerite Yourcenar",
+                "Joséphine Baker",
+                "Haroun Tazieff",
+                "Romain Gary",
+                "Françoise Giroud",
+                "Andrée Chedid",
+                "Maria Casarès",
+                "Georges Charpak",
+                "Miriam Makeba",
+                "Dalida",
+                "Georges Moustaki"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_103",
+                    "question": "Pourquoi le livret présente-t-il des personnalités naturalisées ?",
+                    "explanation": "Au fil de l'histoire, de nombreuses personnes venues vivre en France ont choisi de devenir françaises. Elles représentent une richesse pour la communauté nationale, et beaucoup ont contribué, par leur talent, au rayonnement de la France dans les domaines culturel, économique, scientifique, politique ou sportif.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_104",
+                    "question": "Qui est Léon Gambetta ?",
+                    "explanation": "Petit-fils d'un commerçant italien (1838-1882), fervent républicain, il aide la France à se relever après la défaite de 1870. Il est un des pères de la IIIème République.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_105",
+                    "question": "Qui est Vassily Kandinsky ?",
+                    "explanation": "Un peintre d'origine russe (1866-1944), l'un des fondateurs de l'art abstrait.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_106",
+                    "question": "Qui est Marie Curie ?",
+                    "explanation": "Une physicienne née en Pologne (1867-1934). Elle reçoit le prix Nobel de physique en 1903 pour la découverte de la radioactivité, partagé avec Pierre Curie et Henri Becquerel, puis le prix Nobel de chimie en 1911 pour l'isolement du radium. Elle est inhumée au Panthéon.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_107",
+                    "question": "Qui a remporté le premier Tour de France, en 1903 ?",
+                    "explanation": "Maurice-François Garin (1871-1957), cycliste professionnel né en Italie. Il reste une figure légendaire du cyclisme mondial.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_108",
+                    "question": "Qui est Guillaume Apollinaire ?",
+                    "explanation": "Un poète (1880-1918) né d'une mère russe et d'un père suisse, à qui l'on doit notamment les recueils « Calligrammes » et « Alcools ».",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_109",
+                    "question": "Qui est Marc Chagall ?",
+                    "explanation": "Un peintre d'origine russe (1887-1985), à qui l'on doit notamment la décoration du plafond de l'Opéra Garnier de Paris.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_110",
+                    "question": "Qui est Marguerite Yourcenar ?",
+                    "explanation": "Une écrivaine française d'origine belge, née à Bruxelles (1903-1987), célèbre pour son roman « Mémoires d'Hadrien ». Elle a été la première femme élue à l'Académie française.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_111",
+                    "question": "Qui a été la première femme élue à l'Académie française ?",
+                    "explanation": "Marguerite Yourcenar.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_112",
+                    "question": "Qui est Joséphine Baker ?",
+                    "explanation": "D'origine américaine (1906-1975), elle est la première chanteuse, danseuse et meneuse de revue noire reconnue. Elle s'illustra dans la Résistance pendant la Seconde Guerre mondiale.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_113",
+                    "question": "Qui est Haroun Tazieff ?",
+                    "explanation": "Né à Varsovie (1914-1998), ce père de la volcanologie contemporaine a largement contribué à faire connaître cette discipline au grand public.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_114",
+                    "question": "Quel écrivain a reçu deux fois le prix Goncourt ?",
+                    "explanation": "Romain Gary (1914-1980), d'origine russe : en 1956 sous son vrai nom pour « Les Racines du ciel », puis en 1975 sous le pseudonyme d'Émile Ajar pour « La Vie devant soi ».",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_115",
+                    "question": "Qui est Françoise Giroud ?",
+                    "explanation": "D'origine suisse (1916-2003), cette personnalité majeure de la presse française, co-fondatrice de « l'Express », a été deux fois Secrétaire d'État.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_116",
+                    "question": "Qui est Andrée Chedid ?",
+                    "explanation": "Une femme de lettres et poétesse française (1920-2011), née au Caire, en Égypte, d'une mère syrienne et d'un père libanais.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_117",
+                    "question": "Qui est Maria Casarès ?",
+                    "explanation": "Née à La Corogne en Espagne (1922-1996), elle est une actrice majeure de théâtre et de cinéma français, connue pour avoir tourné dans « Les enfants du paradis » ou « Orphée ».",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_118",
+                    "question": "Qui est Georges Charpak ?",
+                    "explanation": "Un physicien d'origine polonaise (1924-2010), pionnier de l'imagerie biomédicale et de la détection des particules. Il reçoit le prix Nobel de physique en 1992.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_119",
+                    "question": "Qui est Miriam Makeba ?",
+                    "explanation": "Une femme engagée dans la lutte contre l'apartheid (1932-2008), première chanteuse sud-africaine à obtenir un Grammy Award.",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_120",
+                    "question": "Qui est Dalida ?",
+                    "explanation": "Une chanteuse d'origine égyptienne (1933-1987) aux très nombreux succès populaires : « Bambino », « Il venait d'avoir 18 ans », « Laissez-moi danser »…",
+                    "page_start": 48,
+                    "page_end": 48
+                },
+                {
+                    "id": "l26_p4_121",
+                    "question": "Qui est Georges Moustaki ?",
+                    "explanation": "Un chanteur d'origine italo-grecque (1934-2013). À partir des années 1960, il s'affirme comme l'un des grands noms de la chanson française.",
+                    "page_start": 48,
+                    "page_end": 48
+                }
+            ]
+        },
+        "partie_4.II": {
+            "keywords": [
+                "68,6 millions",
+                "675 000 km²",
+                "frontières terrestres",
+                "Andorre",
+                "Monaco",
+                "5 500 km de côtes",
+                "Manche",
+                "mer du Nord",
+                "océan Atlantique",
+                "Méditerranée",
+                "plus grandes villes"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_122",
+                    "question": "Combien d'habitants compte la France en 2025, et quelle est la superficie de son territoire ?",
+                    "explanation": "68,6 millions d'habitants. Son territoire s'étend sur 675 000 km², en métropole et outre-mer.",
+                    "page_start": 49,
+                    "page_end": 49
+                },
+                {
+                    "id": "l26_p4_123",
+                    "question": "Avec quels pays la France métropolitaine partage-t-elle ses frontières terrestres ?",
+                    "explanation": "Avec 8 pays : l'Allemagne, Andorre, la Belgique, l'Espagne, l'Italie, le Luxembourg, Monaco et la Suisse.",
+                    "page_start": 49,
+                    "page_end": 49
+                },
+                {
+                    "id": "l26_p4_124",
+                    "question": "Sur quelles mers et quel océan s'ouvrent les côtes de la France métropolitaine ?",
+                    "explanation": "Sur la Manche (entre la France et l'Angleterre), la mer du Nord, l'océan Atlantique et la mer Méditerranée. La France métropolitaine dispose de 5 500 km de côtes.",
+                    "page_start": 49,
+                    "page_end": 49
+                },
+                {
+                    "id": "l26_p4_125",
+                    "question": "Quelles sont les plus grandes villes de France ?",
+                    "explanation": "Au 1er janvier 2025 : Paris, Lyon, Lille, Marseille, Toulouse, Bordeaux, Nantes, Nice et Strasbourg. Ces villes ont une dimension internationale.",
+                    "page_start": 49,
+                    "page_end": 49
+                },
+                {
+                    "id": "l26_p4_126",
+                    "question": "Où est située la France métropolitaine ?",
+                    "explanation": "À l'ouest de l'Europe.",
+                    "page_start": 49,
+                    "page_end": 49
+                }
+            ]
+        },
+        "partie_4.II.A": {
+            "keywords": [
+                "puissances mondiales",
+                "Conseil de sécurité",
+                "droit de véto",
+                "ambassades",
+                "consulats",
+                "OTAN",
+                "G7",
+                "G20",
+                "Francophonie",
+                "ONU"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_127",
+                    "question": "Quelle place la France occupe-t-elle dans le monde ?",
+                    "explanation": "Elle est l'une des dix plus grandes puissances mondiales. Elle joue un rôle important dans les relations internationales grâce à son histoire, son réseau et sa capacité à défendre ses positions.",
+                    "page_start": 49,
+                    "page_end": 49
+                },
+                {
+                    "id": "l26_p4_128",
+                    "question": "Quel statut la France a-t-elle au Conseil de sécurité de l'ONU ?",
+                    "explanation": "Elle en est membre permanent. Ce statut lui donne un droit de véto (possibilité de bloquer l'adoption d'une décision en votant contre), qui renforce son influence internationale.",
+                    "page_start": 49,
+                    "page_end": 49
+                },
+                {
+                    "id": "l26_p4_129",
+                    "question": "Dans combien de pays la France a-t-elle des ambassades et des consulats ?",
+                    "explanation": "Dans plus de 150 pays. C'est l'un des plus grands réseaux au monde.",
+                    "page_start": 49,
+                    "page_end": 49
+                },
+                {
+                    "id": "l26_p4_130",
+                    "question": "De quelles organisations internationales la France est-elle membre ?",
+                    "explanation": "Notamment de l'Union européenne, de l'ONU, de l'Organisation du Traité de l'Atlantique Nord (OTAN), du G7, du G20 et de l'Organisation internationale de la Francophonie.",
+                    "page_start": 49,
+                    "page_end": 49
+                },
+                {
+                    "id": "l26_p4_131",
+                    "question": "Quand et pourquoi l'ONU a-t-elle été créée ?",
+                    "explanation": "En 1945, après la Seconde Guerre mondiale, notamment pour maintenir la paix et la sécurité internationale.",
+                    "page_start": 49,
+                    "page_end": 49
+                }
+            ]
+        },
+        "partie_4.II.B": {
+            "keywords": [
+                "puissance économique",
+                "produit intérieur brut",
+                "multinationales",
+                "Paris La Défense",
+                "quartier d'affaires",
+                "aéronautique",
+                "Agence spatiale européenne",
+                "Kourou",
+                "Ariane",
+                "Le Havre",
+                "Dunkerque",
+                "puissance maritime",
+                "puissance agricole",
+                "cheptel bovin",
+                "bassin parisien",
+                "vignobles"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_132",
+                    "question": "Quel est le rang économique de la France dans le monde ?",
+                    "explanation": "En 2024, la France est la 7ème puissance économique mondiale, avec un produit intérieur brut (PIB) de 2 830 milliards de dollars, ce qui reflète la richesse produite chaque année.",
+                    "page_start": 49,
+                    "page_end": 49
+                },
+                {
+                    "id": "l26_p4_133",
+                    "question": "Combien la France compte-t-elle de grands groupes économiques ?",
+                    "explanation": "Une centaine de grands groupes de plus de 10 000 salariés. Ces entreprises multinationales françaises sont présentes dans de nombreux pays.",
+                    "page_start": 49,
+                    "page_end": 49
+                },
+                {
+                    "id": "l26_p4_134",
+                    "question": "Qu'est-ce que Paris La Défense ?",
+                    "explanation": "Le plus grand quartier d'affaires d'Europe. Il abrite plus de 500 entreprises, dont les sièges sociaux de la plupart des grandes entreprises françaises.",
+                    "page_start": 49,
+                    "page_end": 49
+                },
+                {
+                    "id": "l26_p4_135",
+                    "question": "Quels sont les secteurs d'excellence de l'économie française ?",
+                    "explanation": "L'aéronautique et le spatial, le luxe et la mode, l'agroalimentaire, l'énergie, la pharmacie et les biotechnologies, le numérique et l'automobile.",
+                    "page_start": 50,
+                    "page_end": 50
+                },
+                {
+                    "id": "l26_p4_136",
+                    "question": "Comment la France contribue-t-elle à l'accès européen à l'espace ?",
+                    "explanation": "Par son implication au sein de l'Agence spatiale européenne et de la société Arianegroupe, et par l'utilisation du pas de tir de Kourou, en Guyane, d'où décollent les fusées Ariane.",
+                    "page_start": 50,
+                    "page_end": 50
+                },
+                {
+                    "id": "l26_p4_137",
+                    "question": "D'où décollent les fusées Ariane ?",
+                    "explanation": "Du pas de tir de Kourou, en Guyane.",
+                    "page_start": 50,
+                    "page_end": 50
+                },
+                {
+                    "id": "l26_p4_138",
+                    "question": "Pourquoi la position géographique de la France est-elle un atout pour son économie ?",
+                    "explanation": "La France a plusieurs façades maritimes et un accès aux grandes routes commerciales. Or plus de 90 % du commerce international de marchandises s'effectue par bateau.",
+                    "page_start": 50,
+                    "page_end": 50
+                },
+                {
+                    "id": "l26_p4_139",
+                    "question": "Quels sont les plus grands ports maritimes commerciaux français ?",
+                    "explanation": "Le Havre, Marseille-Fos, Dunkerque et Nantes-Saint-Nazaire.",
+                    "page_start": 50,
+                    "page_end": 50
+                },
+                {
+                    "id": "l26_p4_140",
+                    "question": "Quel est le rang maritime de la France dans le monde ?",
+                    "explanation": "Grâce à ses territoires en outre-mer et à sa présence sur tous les océans, la France est la deuxième puissance maritime au monde, derrière les États-Unis. Cela contribue au dynamisme économique du pays et lui assure un rôle diplomatique de premier plan.",
+                    "page_start": 50,
+                    "page_end": 50
+                },
+                {
+                    "id": "l26_p4_141",
+                    "question": "Quelle est la place de l'agriculture française dans l'Union européenne ?",
+                    "explanation": "La France est la première puissance agricole de l'Union européenne. Elle produit notamment 24 % des céréales européennes et possède le premier cheptel bovin d'Europe.",
+                    "page_start": 50,
+                    "page_end": 50
+                },
+                {
+                    "id": "l26_p4_142",
+                    "question": "Que signifie « premier cheptel bovin d'Europe » ?",
+                    "explanation": "Le plus grand nombre de bœufs, vaches, taureaux et veaux d'Europe.",
+                    "page_start": 50,
+                    "page_end": 50
+                },
+                {
+                    "id": "l26_p4_143",
+                    "question": "Quels produits agricoles la France exporte-t-elle, et lesquels importe-t-elle ?",
+                    "explanation": "Elle exporte notamment du blé, du vin, des produits laitiers et de la viande, mais importe des fruits, des légumes et des produits transformés.",
+                    "page_start": 50,
+                    "page_end": 50
+                },
+                {
+                    "id": "l26_p4_144",
+                    "question": "Quelle part du territoire français est utilisée par l'agriculture ?",
+                    "explanation": "Environ la moitié, ce qui forme une grande partie de son paysage.",
+                    "page_start": 50,
+                    "page_end": 50
+                },
+                {
+                    "id": "l26_p4_145",
+                    "question": "Quelles sont les spécialités agricoles des régions françaises ?",
+                    "explanation": "Le bassin parisien : le blé et la betterave ; la Bretagne et l'Ouest : les vaches laitières et les porcs ; le Sud-Ouest : l'élevage et le maïs ; le Sud-Est : les fruits, les légumes et le vin. La Bourgogne, la Champagne, le Languedoc et le terroir de Bordeaux sont célèbres pour leurs vignobles.",
+                    "page_start": 50,
+                    "page_end": 50
+                }
+            ]
+        },
+        "partie_4.II.C.1": {
+            "keywords": [
+                "Alpes",
+                "Mont-Blanc",
+                "stations de ski",
+                "Pyrénées",
+                "Massif central",
+                "Jura",
+                "Vosges"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_146",
+                    "question": "Quel est le plus haut sommet de France et d'Europe ?",
+                    "explanation": "Le Mont-Blanc, dans les Alpes (4 810 m).",
+                    "page_start": 51,
+                    "page_end": 51
+                },
+                {
+                    "id": "l26_p4_147",
+                    "question": "Où se situent les Alpes ?",
+                    "explanation": "Elles s'étendent en Europe et séparent notamment la France de l'Italie. Elles sont particulièrement réputées pour leurs stations de ski en hiver.",
+                    "page_start": 51,
+                    "page_end": 51
+                },
+                {
+                    "id": "l26_p4_148",
+                    "question": "Quelles montagnes se situent entre la France et l'Espagne ?",
+                    "explanation": "Les Pyrénées.",
+                    "page_start": 51,
+                    "page_end": 51
+                },
+                {
+                    "id": "l26_p4_149",
+                    "question": "Citez d'autres massifs montagneux situés en France.",
+                    "explanation": "Le Massif central, le Jura et les Vosges.",
+                    "page_start": 51,
+                    "page_end": 51
+                }
+            ]
+        },
+        "partie_4.II.C.2": {
+            "keywords": ["Loire", "Seine", "Garonne", "Rhône", "Rhin"],
+            "questions": [
+                {
+                    "id": "l26_p4_150",
+                    "question": "Quel est le plus long fleuve français ?",
+                    "explanation": "La Loire, connue notamment pour ses paysages naturels et ses châteaux.",
+                    "page_start": 51,
+                    "page_end": 51
+                },
+                {
+                    "id": "l26_p4_151",
+                    "question": "Quel fleuve traverse Paris ?",
+                    "explanation": "La Seine.",
+                    "page_start": 51,
+                    "page_end": 51
+                },
+                {
+                    "id": "l26_p4_152",
+                    "question": "Quelles grandes villes la Garonne traverse-t-elle ?",
+                    "explanation": "Toulouse (chef-lieu de l'Occitanie) et Bordeaux (chef-lieu de la Nouvelle-Aquitaine).",
+                    "page_start": 51,
+                    "page_end": 51
+                },
+                {
+                    "id": "l26_p4_153",
+                    "question": "Quel fleuve traverse Lyon ?",
+                    "explanation": "Le Rhône. Lyon est le chef-lieu de la région Auvergne-Rhône-Alpes.",
+                    "page_start": 51,
+                    "page_end": 51
+                },
+                {
+                    "id": "l26_p4_154",
+                    "question": "Quel fleuve délimite en partie la frontière entre la France et l'Allemagne ?",
+                    "explanation": "Le Rhin.",
+                    "page_start": 51,
+                    "page_end": 51
+                }
+            ]
+        },
+        "partie_4.II.C.3": {
+            "keywords": [
+                "volcans",
+                "Antilles",
+                "Réunion",
+                "Mayotte",
+                "Piton de la Fournaise",
+                "UNESCO"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_155",
+                    "question": "Où se trouvent les principaux volcans en activité en France ?",
+                    "explanation": "Dans les îles des Antilles, de la Réunion et de Mayotte.",
+                    "page_start": 51,
+                    "page_end": 51
+                },
+                {
+                    "id": "l26_p4_156",
+                    "question": "Qu'est-ce que le Piton de la Fournaise ?",
+                    "explanation": "Un volcan de l'île de la Réunion, qui atteint 2 600 mètres d'altitude. C'est l'un des volcans les plus actifs au monde et un site protégé, inscrit au patrimoine mondial de l'UNESCO.",
+                    "page_start": 51,
+                    "page_end": 51
+                }
+            ]
+        },
+        "partie_4.II.C.4": {
+            "keywords": [
+                "pays forestier",
+                "17,5 millions d'hectares",
+                "forêt amazonienne",
+                "Guyane",
+                "Brésil",
+                "Suriname",
+                "faune",
+                "flore",
+                "régulation du climat"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_157",
+                    "question": "Quelle surface la forêt couvre-t-elle en France métropolitaine ?",
+                    "explanation": "17,5 millions d'hectares, soit 32 % du territoire métropolitain. La France est un grand pays forestier.",
+                    "page_start": 52,
+                    "page_end": 52
+                },
+                {
+                    "id": "l26_p4_158",
+                    "question": "Quelle est la plus grande forêt de France ?",
+                    "explanation": "La forêt amazonienne, qui couvre 8 millions d'hectares en Guyane.",
+                    "page_start": 52,
+                    "page_end": 52
+                },
+                {
+                    "id": "l26_p4_159",
+                    "question": "Où se situe la Guyane ?",
+                    "explanation": "En Amérique latine. Ce territoire ultramarin est entouré du Brésil et du Suriname, et bordé par l'océan Atlantique.",
+                    "page_start": 52,
+                    "page_end": 52
+                },
+                {
+                    "id": "l26_p4_160",
+                    "question": "Pourquoi la forêt amazonienne est-elle importante ?",
+                    "explanation": "Elle s'étend sur 9 pays, abrite la plus grande variété d'animaux (faune) et de plantes (flore) de la planète et joue un rôle dans la régulation du climat.",
+                    "page_start": 52,
+                    "page_end": 52
+                }
+            ]
+        },
+        "partie_4.II.C.5": {
+            "keywords": [
+                "grottes",
+                "préhistoire",
+                "Lascaux",
+                "Dordogne",
+                "peintures rupestres"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_161",
+                    "question": "Pourquoi les grottes préhistoriques françaises sont-elles remarquables ?",
+                    "explanation": "Elles furent occupées par l'homme pendant la préhistoire et ont conservé les traces de cette occupation.",
+                    "page_start": 52,
+                    "page_end": 52
+                },
+                {
+                    "id": "l26_p4_162",
+                    "question": "Quelle est la grotte préhistorique la plus célèbre de France ?",
+                    "explanation": "La grotte de Lascaux.",
+                    "page_start": 52,
+                    "page_end": 52
+                },
+                {
+                    "id": "l26_p4_163",
+                    "question": "Où se trouve la grotte de Lascaux, et qu'y trouve-t-on ?",
+                    "explanation": "Dans le département de la Dordogne, en région Nouvelle-Aquitaine. On y trouve des peintures rupestres datant d'entre 18 000 et 15 000 ans avant Jésus-Christ.",
+                    "page_start": 52,
+                    "page_end": 52
+                }
+            ]
+        },
+        "partie_4.III": {
+            "keywords": [
+                "identité",
+                "première destination touristique",
+                "musées publics",
+                "bibliothèques",
+                "médiathèques",
+                "Journées du patrimoine",
+                "festival de théâtre d'Avignon",
+                "Marciac",
+                "Cannes",
+                "culture.gouv.fr",
+                "patrimoine matériel",
+                "patrimoine immatériel"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_164",
+                    "question": "Comment s'est construite la culture française ?",
+                    "explanation": "À travers des siècles d'histoire et d'influences extérieures. Elle est au cœur de l'identité du pays et constitue un repère commun qui unit les Français.",
+                    "page_start": 53,
+                    "page_end": 53
+                },
+                {
+                    "id": "l26_p4_165",
+                    "question": "À travers quoi la culture française se manifeste-t-elle ?",
+                    "explanation": "Notamment à travers le patrimoine architectural, la littérature, la musique, les arts visuels (peinture, sculpture, cinéma…), les festivals et les traditions locales.",
+                    "page_start": 53,
+                    "page_end": 53
+                },
+                {
+                    "id": "l26_p4_166",
+                    "question": "Quelle est la place de la France dans le tourisme mondial ?",
+                    "explanation": "La France est la première destination touristique au monde. Sa culture et son patrimoine, connus dans le monde entier, contribuent à son rayonnement.",
+                    "page_start": 53,
+                    "page_end": 53
+                },
+                {
+                    "id": "l26_p4_167",
+                    "question": "Comment les musées publics rendent-ils leurs œuvres accessibles à tous ?",
+                    "explanation": "Ils organisent des journées gratuites ou proposent des tarifs réduits. Leurs collections, extrêmement riches et variées, sont présentes sur l'ensemble du territoire.",
+                    "page_start": 53,
+                    "page_end": 53
+                },
+                {
+                    "id": "l26_p4_168",
+                    "question": "À quoi donnent accès les bibliothèques et les médiathèques ?",
+                    "explanation": "À des millions d'ouvrages. Elles sont implantées dans la plupart des communes.",
+                    "page_start": 53,
+                    "page_end": 53
+                },
+                {
+                    "id": "l26_p4_169",
+                    "question": "Citez des événements culturels importants en France.",
+                    "explanation": "Les Journées du patrimoine, le festival de théâtre d'Avignon, le festival de jazz de Marciac ou encore le festival du cinéma à Cannes.",
+                    "page_start": 53,
+                    "page_end": 53
+                },
+                {
+                    "id": "l26_p4_170",
+                    "question": "Que sont les Journées du patrimoine ?",
+                    "explanation": "Chaque année au mois de septembre, elles permettent de visiter de nombreux lieux, monuments et édifices habituellement fermés au public. Cet événement, créé en France en 1984, a désormais lieu dans 48 pays.",
+                    "page_start": 53,
+                    "page_end": 53
+                },
+                {
+                    "id": "l26_p4_171",
+                    "question": "Comment le numérique facilite-t-il l'accès à la culture ?",
+                    "explanation": "Des plateformes en ligne comme « culture.gouv.fr » donnent accès à des œuvres culturelles en ligne, à tout moment et depuis n'importe quel endroit.",
+                    "page_start": 53,
+                    "page_end": 53
+                },
+                {
+                    "id": "l26_p4_172",
+                    "question": "Quelle est la différence entre le patrimoine matériel et le patrimoine immatériel ?",
+                    "explanation": "Le patrimoine matériel est l'ensemble des biens et des monuments qui retracent l'histoire de la culture française. Le patrimoine immatériel rassemble les traditions, l'art du spectacle, les pratiques sociales et notamment les savoir-faire, comme la gastronomie.",
+                    "page_start": 53,
+                    "page_end": 53
+                }
+            ]
+        },
+        "partie_4.III.A": {
+            "keywords": ["1200 musées", "musées nationaux", "archéologie"],
+            "questions": [
+                {
+                    "id": "l26_p4_173",
+                    "question": "Combien de musées la France compte-t-elle ?",
+                    "explanation": "Plus de 1200, dont une centaine de musées nationaux, couvrant l'art, l'histoire, la science, l'archéologie…",
+                    "page_start": 54,
+                    "page_end": 54
+                }
+            ]
+        },
+        "partie_4.III.A.1": {
+            "keywords": [
+                "Louvre",
+                "ancien palais royal",
+                "1793",
+                "musée universel",
+                "Joconde",
+                "Léonard de Vinci"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_174",
+                    "question": "Qu'est-ce que le musée du Louvre ?",
+                    "explanation": "L'un des plus célèbres musées parisiens et l'un des plus grands musées d'art du monde, situé dans un ancien palais royal. Il a été pensé dès sa création en 1793 comme un musée universel : ses collections couvrent plusieurs millénaires et concernent le monde entier.",
+                    "page_start": 54,
+                    "page_end": 54
+                },
+                {
+                    "id": "l26_p4_175",
+                    "question": "Dans quel musée est exposé le tableau de « La Joconde » ?",
+                    "explanation": "Au musée du Louvre. Ce tableau a été peint par Léonard de Vinci.",
+                    "page_start": 54,
+                    "page_end": 54
+                }
+            ]
+        },
+        "partie_4.III.A.2": {
+            "keywords": [
+                "musée d'Orsay",
+                "jardin des Tuileries",
+                "exposition universelle de 1900",
+                "gare ferroviaire",
+                "impressionnistes",
+                "Van Gogh"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_176",
+                    "question": "Où se trouve le musée d'Orsay ?",
+                    "explanation": "À Paris, au bord de la Seine, face au jardin des Tuileries.",
+                    "page_start": 54,
+                    "page_end": 54
+                },
+                {
+                    "id": "l26_p4_177",
+                    "question": "Qu'était le bâtiment du musée d'Orsay avant de devenir un musée ?",
+                    "explanation": "Construit pour l'exposition universelle de 1900, il a été une gare ferroviaire avant d'être transformé en musée.",
+                    "page_start": 54,
+                    "page_end": 54
+                },
+                {
+                    "id": "l26_p4_178",
+                    "question": "Quelles œuvres peut-on voir au musée d'Orsay ?",
+                    "explanation": "La plus grande collection de peintures impressionnistes et postimpressionnistes au monde, avec de nombreux tableaux de peintres comme Claude Monet, Auguste Renoir, Paul Cézanne ou Vincent Van Gogh.",
+                    "page_start": 54,
+                    "page_end": 54
+                }
+            ]
+        },
+        "partie_4.III.B": {
+            "keywords": [
+                "Rouget de Lisle",
+                "La Marseillaise",
+                "George Sand",
+                "Baudelaire",
+                "Les Fleurs du Mal",
+                "Cézanne",
+                "Rodin",
+                "Le penseur",
+                "Monet",
+                "impressionnisme",
+                "Renoir",
+                "Debussy",
+                "Montmartre",
+                "Simone de Beauvoir",
+                "Albert Camus",
+                "Marguerite Duras",
+                "Piaf"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_179",
+                    "question": "Qui a composé La Marseillaise, l'hymne national français ?",
+                    "explanation": "Claude Joseph Rouget de Lisle (1760-1836), officier du génie et écrivain français.",
+                    "page_start": 55,
+                    "page_end": 55
+                },
+                {
+                    "id": "l26_p4_180",
+                    "question": "Qui est George Sand ?",
+                    "explanation": "Une romancière française du XIXème siècle (1804-1876), connue pour ses engagements féministes et ses œuvres comme « Indiana » et « Lélia ». De son vrai nom Aurore Dupin, elle a utilisé un pseudonyme masculin pour publier ses écrits.",
+                    "page_start": 55,
+                    "page_end": 55
+                },
+                {
+                    "id": "l26_p4_181",
+                    "question": "Qui est Charles Baudelaire ?",
+                    "explanation": "Un poète français majeur du XIXème siècle (1821-1867), célèbre pour son recueil « Les Fleurs du Mal » et son rôle dans la modernité poétique.",
+                    "page_start": 55,
+                    "page_end": 55
+                },
+                {
+                    "id": "l26_p4_182",
+                    "question": "Qui est Paul Cézanne ?",
+                    "explanation": "Un peintre français (1839-1906), considéré comme le père de la peinture moderne et précurseur du cubisme. Il est célèbre pour ses compositions de paysages et natures mortes.",
+                    "page_start": 55,
+                    "page_end": 55
+                },
+                {
+                    "id": "l26_p4_183",
+                    "question": "Qui est Auguste Rodin ?",
+                    "explanation": "Un des plus grands sculpteurs du XIXème siècle (1840-1917), considéré comme un des pères de la sculpture moderne. Il est notamment connu pour « L'Âge d'airain » et « Le penseur ».",
+                    "page_start": 55,
+                    "page_end": 55
+                },
+                {
+                    "id": "l26_p4_184",
+                    "question": "Qui est Claude Monet ?",
+                    "explanation": "Un peintre français (1840-1926), un des fondateurs de l'impressionnisme, connu pour ses tableaux « Les Nymphéas » ou « Impression, soleil levant ».",
+                    "page_start": 55,
+                    "page_end": 55
+                },
+                {
+                    "id": "l26_p4_185",
+                    "question": "Qui est Auguste Renoir ?",
+                    "explanation": "Un peintre impressionniste français célèbre du XIXème siècle (1841-1919), connu pour ses représentations de figures humaines, notamment de femmes et d'enfants.",
+                    "page_start": 55,
+                    "page_end": 55
+                },
+                {
+                    "id": "l26_p4_186",
+                    "question": "Qui est Claude Debussy ?",
+                    "explanation": "Un compositeur français (1862-1918), l'un des plus grands musiciens français. Il occupe une place essentielle dans la musique du début du XXème siècle.",
+                    "page_start": 55,
+                    "page_end": 55
+                },
+                {
+                    "id": "l26_p4_187",
+                    "question": "Qui est Suzanne Valadon ?",
+                    "explanation": "Une peintre (1865-1938) entrée dans le monde de la peinture comme modèle, au cœur du quartier Montmartre à Paris. Célèbre pour ses portraits, autoportraits et nus, elle est l'une des premières femmes admises à la Société Nationale des Beaux-Arts.",
+                    "page_start": 55,
+                    "page_end": 55
+                },
+                {
+                    "id": "l26_p4_188",
+                    "question": "Qui est Simone de Beauvoir ?",
+                    "explanation": "Une écrivaine française (1908-1986) qui a marqué son époque par son engagement et son indépendance. Elle est considérée comme le précurseur du mouvement féministe français.",
+                    "page_start": 55,
+                    "page_end": 55
+                },
+                {
+                    "id": "l26_p4_189",
+                    "question": "Qui est Albert Camus ?",
+                    "explanation": "Un écrivain et philosophe français né en Algérie (1913-1960), célèbre pour ses œuvres explorant l'absurde et la révolte, et pour son engagement dans la Résistance pendant la Seconde Guerre mondiale, notamment via le journal clandestin « Combat ».",
+                    "page_start": 55,
+                    "page_end": 55
+                },
+                {
+                    "id": "l26_p4_190",
+                    "question": "Qui est Marguerite Duras ?",
+                    "explanation": "Une écrivaine française (1914-1996) née à Gia Đinh près de Saïgon. De son vrai nom Marguerite Donnadieu, elle a marqué la littérature avec son livre « L'Amant ».",
+                    "page_start": 55,
+                    "page_end": 55
+                },
+                {
+                    "id": "l26_p4_191",
+                    "question": "Qui est Édith Piaf ?",
+                    "explanation": "Une des figures les plus emblématiques de la chanson française du XXème siècle (1915-1963), avec des chansons comme « Hymne à l'Amour » ou « La Vie en rose ». De son vrai nom Édith Gassion.",
+                    "page_start": 55,
+                    "page_end": 55
+                }
+            ]
+        },
+        "partie_4.III.C": {
+            "keywords": ["patrimoine architectural", "Antiquité"],
+            "questions": [
+                {
+                    "id": "l26_p4_192",
+                    "question": "Que reflète le patrimoine architectural français ?",
+                    "explanation": "Des siècles d'histoire, d'innovations techniques et d'influences culturelles, depuis l'Antiquité jusqu'à la période contemporaine. C'est l'un des plus riches et des plus variés au monde.",
+                    "page_start": 56,
+                    "page_end": 56
+                }
+            ]
+        },
+        "partie_4.III.C.1": {
+            "keywords": [
+                "Gustave Eiffel",
+                "Exposition universelle de 1889",
+                "symbole de Paris"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_193",
+                    "question": "Qui a conçu la tour Eiffel, et pour quel événement ?",
+                    "explanation": "L'ingénieur Gustave Eiffel, pour l'Exposition universelle de 1889.",
+                    "page_start": 56,
+                    "page_end": 56
+                },
+                {
+                    "id": "l26_p4_194",
+                    "question": "Combien de visiteurs la tour Eiffel attire-t-elle chaque année ?",
+                    "explanation": "Plus de 7 millions. Elle est devenue un symbole de Paris.",
+                    "page_start": 56,
+                    "page_end": 56
+                }
+            ]
+        },
+        "partie_4.III.C.2": {
+            "keywords": [
+                "Mont-Saint-Michel",
+                "îlot rocheux",
+                "Normandie",
+                "abbaye",
+                "pèlerinage",
+                "patrimoine mondial"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_195",
+                    "question": "Qu'est-ce que le Mont-Saint-Michel ?",
+                    "explanation": "Un îlot rocheux situé au milieu d'une baie en Normandie, au sommet duquel une abbaye a été construite. L'abbaye a été un important lieu de pèlerinage pendant des siècles.",
+                    "page_start": 56,
+                    "page_end": 56
+                },
+                {
+                    "id": "l26_p4_196",
+                    "question": "Pourquoi le Mont-Saint-Michel est-il un site remarquable aujourd'hui ?",
+                    "explanation": "C'est l'un des sites touristiques les plus visités de France, et il est inscrit au patrimoine mondial culturel par l'UNESCO.",
+                    "page_start": 56,
+                    "page_end": 56
+                }
+            ]
+        },
+        "partie_4.III.C.3": {
+            "keywords": [
+                "Palais des Papes",
+                "Avignon",
+                "Provence-Alpes-Côte-d'Azur",
+                "architecture médiévale",
+                "gothique"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_197",
+                    "question": "Où se trouve le Palais des Papes ?",
+                    "explanation": "Dans le centre historique d'Avignon, en région Provence-Alpes-Côte-d'Azur, sur les rives du Rhône.",
+                    "page_start": 56,
+                    "page_end": 56
+                },
+                {
+                    "id": "l26_p4_198",
+                    "question": "Qu'est-ce qui rend le Palais des Papes remarquable ?",
+                    "explanation": "C'est un exemple exceptionnel d'architecture médiévale et l'un des plus magnifiques édifices de l'architecture gothique du XIVème siècle. Il est inscrit au patrimoine mondial culturel par l'UNESCO.",
+                    "page_start": 56,
+                    "page_end": 56
+                }
+            ]
+        },
+        "partie_4.III.D": {
+            "keywords": [
+                "francophonie",
+                "Organisation Internationale de la Francophonie",
+                "300 millions",
+                "langue officielle",
+                "93 États"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_199",
+                    "question": "Combien de personnes parlent français dans le monde ?",
+                    "explanation": "Plus de 300 millions, réparties dans les 5 continents. Selon l'Organisation internationale de la Francophonie (OIF), le français est la 4ème langue la plus parlée au monde.",
+                    "page_start": 57,
+                    "page_end": 57
+                },
+                {
+                    "id": "l26_p4_200",
+                    "question": "Dans combien de pays le français est-il langue officielle ?",
+                    "explanation": "Dans plus de 30 pays, notamment en Europe, en Afrique, dans les Caraïbes et au Canada.",
+                    "page_start": 57,
+                    "page_end": 57
+                },
+                {
+                    "id": "l26_p4_201",
+                    "question": "Qu'est-ce que la francophonie ?",
+                    "explanation": "La communauté des peuples francophones : elle regroupe tous ceux, hommes et femmes, qui parlent le français.",
+                    "page_start": 57,
+                    "page_end": 57
+                },
+                {
+                    "id": "l26_p4_202",
+                    "question": "Quel est le rôle de l'Organisation internationale de la Francophonie (OIF) ?",
+                    "explanation": "Elle coordonne les 93 États et gouvernements membres, avec pour objectif de promouvoir le français et sa culture.",
+                    "page_start": 57,
+                    "page_end": 57
+                }
+            ]
+        },
+        "partie_4.III.E": {
+            "keywords": [
+                "jours fériés",
+                "identité collective",
+                "fêtes de fin d'année"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_203",
+                    "question": "Quel rôle jouent les festivités nationales ?",
+                    "explanation": "Elles rythment la vie du pays chaque année. Elles font partie du patrimoine culturel, historique et social, et contribuent à renforcer l'identité collective et à rassembler les Français.",
+                    "page_start": 57,
+                    "page_end": 57
+                },
+                {
+                    "id": "l26_p4_204",
+                    "question": "Citez des jours fériés associés aux grandes festivités nationales.",
+                    "explanation": "La fête du 14 juillet, les fêtes de fin d'année, la fête du travail, le 8 mai (fin de la Seconde Guerre mondiale)…",
+                    "page_start": 57,
+                    "page_end": 57
+                }
+            ]
+        },
+        "partie_4.III.E.1": {
+            "keywords": [
+                "fête nationale",
+                "1880",
+                "prise de la Bastille",
+                "fête de la Fédération",
+                "défilé militaire",
+                "Champs-Élysées",
+                "bals",
+                "feux d'artifices"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_205",
+                    "question": "Depuis quand la fête nationale a-t-elle lieu le 14 juillet ?",
+                    "explanation": "Depuis 1880. C'est un jour férié.",
+                    "page_start": 57,
+                    "page_end": 57
+                },
+                {
+                    "id": "l26_p4_206",
+                    "question": "Quels événements la fête nationale du 14 juillet commémore-t-elle ?",
+                    "explanation": "La prise de la Bastille (14 juillet 1789), qui marque le début de la Révolution française et symbolise la lutte pour la liberté, et la fête de la Fédération (14 juillet 1790), qui affirme l'attachement de la France à la Constitution.",
+                    "page_start": 57,
+                    "page_end": 57
+                },
+                {
+                    "id": "l26_p4_207",
+                    "question": "Comment célèbre-t-on le 14 juillet ?",
+                    "explanation": "Par un défilé militaire organisé à Paris sur les Champs-Élysées en présence du président de la République, et par une fête populaire dans tout le pays avec de nombreux concerts, bals et feux d'artifice.",
+                    "page_start": 57,
+                    "page_end": 57
+                }
+            ]
+        },
+        "partie_4.III.E.2": {
+            "keywords": [
+                "1er mai",
+                "fête du Travail",
+                "1947",
+                "journée de huit heures",
+                "organisations syndicales",
+                "muguet"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_208",
+                    "question": "Quand a lieu la fête du Travail ?",
+                    "explanation": "Le 1er mai. Ce jour est férié depuis 1947.",
+                    "page_start": 58,
+                    "page_end": 58
+                },
+                {
+                    "id": "l26_p4_209",
+                    "question": "D'où vient la fête du Travail du 1er mai ?",
+                    "explanation": "De la journée du 1er mai 1886, pendant laquelle les syndicats des États-Unis ont mené des actions pour avoir droit à la « journée de huit heures ».",
+                    "page_start": 58,
+                    "page_end": 58
+                },
+                {
+                    "id": "l26_p4_210",
+                    "question": "Quelles traditions sont liées au 1er mai ?",
+                    "explanation": "Des manifestations sur la voie publique, organisées chaque année par les organisations syndicales, et des brins de muguet proposés comme porte-bonheur.",
+                    "page_start": 58,
+                    "page_end": 58
+                }
+            ]
+        },
+        "partie_4.III.E.3": {
+            "keywords": ["21 juin", "1982", "musiciens"],
+            "questions": [
+                {
+                    "id": "l26_p4_211",
+                    "question": "Qu'est-ce que la fête de la musique ?",
+                    "explanation": "Une fête populaire lancée en 1982 pour célébrer la musique, qui a lieu le 21 juin de chaque année. Elle permet à tous les musiciens de s'exprimer, notamment dans la rue, et de se faire connaître.",
+                    "page_start": 58,
+                    "page_end": 58
+                }
+            ]
+        },
+        "partie_4.III.F": {
+            "keywords": ["évènements sportifs", "passions collectives"],
+            "questions": [
+                {
+                    "id": "l26_p4_212",
+                    "question": "Pourquoi les événements sportifs font-ils partie du patrimoine français ?",
+                    "explanation": "Qu'ils soient internationaux, nationaux ou locaux, ils occupent une place importante dans le patrimoine culturel, social et même économique du pays. Ils reflètent les traditions et les passions collectives.",
+                    "page_start": 58,
+                    "page_end": 58
+                }
+            ]
+        },
+        "partie_4.III.F.1": {
+            "keywords": [
+                "course cycliste",
+                "1903",
+                "coureurs",
+                "étapes",
+                "Champs-Élysées"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_213",
+                    "question": "Qu'est-ce que le Tour de France ?",
+                    "explanation": "La plus grande course cycliste du monde, qui a lieu chaque année en juillet. C'est le troisième événement sportif mondial, derrière les Jeux Olympiques et la Coupe du monde de football.",
+                    "page_start": 58,
+                    "page_end": 58
+                },
+                {
+                    "id": "l26_p4_214",
+                    "question": "Quand a eu lieu la première édition du Tour de France ?",
+                    "explanation": "En 1903 : 60 coureurs se sont affrontés au cours de six étapes représentant 2 300 kilomètres.",
+                    "page_start": 58,
+                    "page_end": 58
+                },
+                {
+                    "id": "l26_p4_215",
+                    "question": "Comment se déroule le Tour de France aujourd'hui ?",
+                    "explanation": "Plus de 170 coureurs parcourent plus de 3 000 km pour arriver sur les Champs-Élysées, à Paris. Les 20 étapes, dont le tracé change chaque année, traversent plus d'un tiers des départements français et mettent en valeur les paysages et le patrimoine national.",
+                    "page_start": 58,
+                    "page_end": 58
+                }
+            ]
+        },
+        "partie_4.III.F.2": {
+            "keywords": ["1998", "Brésil", "Bleus", "Croatie", "étoile"],
+            "questions": [
+                {
+                    "id": "l26_p4_216",
+                    "question": "Quand la France a-t-elle gagné sa première Coupe du monde de football ?",
+                    "explanation": "Le 12 juillet 1998, en finale face au Brésil, lors de la Coupe du monde organisée en France. Cette victoire inscrit la première étoile sur le maillot des « Bleus ».",
+                    "page_start": 59,
+                    "page_end": 59
+                },
+                {
+                    "id": "l26_p4_217",
+                    "question": "Quand la France a-t-elle gagné sa deuxième Coupe du monde de football ?",
+                    "explanation": "En 2018, contre la Croatie. La France rejoint alors les grandes nations du football avec une deuxième étoile sur le maillot national.",
+                    "page_start": 59,
+                    "page_end": 59
+                },
+                {
+                    "id": "l26_p4_218",
+                    "question": "Comment appelle-t-on l'équipe de France de football ?",
+                    "explanation": "Les « Bleus ».",
+                    "page_start": 59,
+                    "page_end": 59
+                }
+            ]
+        },
+        "partie_4.III.F.3": {
+            "keywords": [
+                "Jeux Olympiques",
+                "Paralympiques",
+                "1924",
+                "médailles"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_219",
+                    "question": "En quelles années Paris a-t-il accueilli les Jeux Olympiques selon le livret ?",
+                    "explanation": "En 1924 et en 2024 : les Jeux Olympiques et Paralympiques de 2024 ont eu lieu cent ans après la dernière édition parisienne.",
+                    "page_start": 59,
+                    "page_end": 59
+                },
+                {
+                    "id": "l26_p4_220",
+                    "question": "Combien de médailles la France a-t-elle remportées aux Jeux de Paris 2024 ?",
+                    "explanation": "64 médailles olympiques et 74 médailles paralympiques.",
+                    "page_start": 59,
+                    "page_end": 59
+                }
+            ]
+        },
+        "partie_4.III.G": {
+            "keywords": [
+                "gastronomie",
+                "terroirs",
+                "repas gastronomique",
+                "UNESCO",
+                "patrimoine culturel immatériel",
+                "partage"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_221",
+                    "question": "Quelle tradition culinaire française est inscrite par l'UNESCO au patrimoine culturel immatériel de l'humanité ?",
+                    "explanation": "Le repas gastronomique français, qui permet de célébrer les moments importants de la vie.",
+                    "page_start": 60,
+                    "page_end": 60
+                },
+                {
+                    "id": "l26_p4_222",
+                    "question": "Quelle place le repas occupe-t-il dans la vie en France ?",
+                    "explanation": "En famille, entre amis ou dans un cadre professionnel, le temps du repas est traditionnellement un moment de partage et d'échanges.",
+                    "page_start": 60,
+                    "page_end": 60
+                },
+                {
+                    "id": "l26_p4_223",
+                    "question": "Comment la gastronomie participe-t-elle au rayonnement de la France ?",
+                    "explanation": "Elle participe au rayonnement culturel et touristique du pays. La diversité des terroirs a permis l'élaboration de produits connus, appréciés et exportés dans le monde entier.",
+                    "page_start": 60,
+                    "page_end": 60
+                }
+            ]
+        },
+        "partie_4.III.G.1": {
+            "keywords": [
+                "époque romaine",
+                "vigne",
+                "vignerons",
+                "Champagne",
+                "fermentation en bouteille",
+                "appellations d'origine contrôlée",
+                "AOC"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_224",
+                    "question": "Depuis quand produit-on du vin en France ?",
+                    "explanation": "Depuis l'époque romaine, quand la vigne a été introduite et cultivée dans de nombreuses régions du pays.",
+                    "page_start": 60,
+                    "page_end": 60
+                },
+                {
+                    "id": "l26_p4_225",
+                    "question": "Qui a amélioré les techniques de production du vin au fil des siècles ?",
+                    "explanation": "Les moines, les nobles et les vignerons. Le vin est devenu un symbole de la culture et du savoir-faire français.",
+                    "page_start": 60,
+                    "page_end": 60
+                },
+                {
+                    "id": "l26_p4_226",
+                    "question": "Comment est né le champagne ?",
+                    "explanation": "À partir du XVIIème siècle, en Champagne, les producteurs ont mis au point une méthode de fermentation en bouteille, donnant naissance à ce vin effervescent mondialement connu.",
+                    "page_start": 60,
+                    "page_end": 60
+                },
+                {
+                    "id": "l26_p4_227",
+                    "question": "Comment le vin et le champagne sont-ils protégés ?",
+                    "explanation": "Par les appellations d'origine contrôlée (AOC). Ils font partie du patrimoine national et sont reconnus par l'UNESCO pour leur valeur historique et culturelle.",
+                    "page_start": 60,
+                    "page_end": 60
+                }
+            ]
+        },
+        "partie_4.III.G.2": {
+            "keywords": [
+                "pot-au-feu",
+                "blanquette de veau",
+                "bœuf bourguignon"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_228",
+                    "question": "Citez des plats traditionnels français.",
+                    "explanation": "Le pot-au-feu, la blanquette de veau ou le bœuf bourguignon.",
+                    "page_start": 60,
+                    "page_end": 60
+                }
+            ]
+        },
+        "partie_4.III.G.3": {
+            "keywords": [
+                "fromage",
+                "appellation protégée",
+                "Brocciu",
+                "Camembert",
+                "Maroilles"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p4_229",
+                    "question": "Citez des fromages français et leur région.",
+                    "explanation": "Le Brocciu en Corse, le Camembert en Normandie et le Maroilles dans le Nord de la France. Certains fromages ont une appellation protégée.",
+                    "page_start": 60,
+                    "page_end": 60
+                }
+            ]
+        }
+    }
+}
