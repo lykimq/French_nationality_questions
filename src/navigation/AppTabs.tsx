@@ -1,14 +1,18 @@
-import { View, StyleSheet } from "react-native";
+import React from "react";
+import { StyleSheet } from "react-native";
+import { Ionicons } from "@expo/vector-icons";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 
 import HomeStack from "./HomeStack";
 import SearchScreen from "../search/SearchScreen";
 import SettingsStack from "./SettingsStack";
-import { DataLoadingScreen, Icon3D } from "../shared/components";
+import { DataLoadingScreen } from "../shared/components";
 import { useData } from "../shared/contexts/DataContext";
 import { useTheme } from "../shared/contexts/ThemeContext";
 import { useIcons } from "../shared/contexts/IconContext";
 import type { TabBarIconProps } from "../types";
+
+type IoniconName = React.ComponentProps<typeof Ionicons>["name"];
 
 const Tab = createBottomTabNavigator();
 
@@ -21,7 +25,7 @@ const tabLabels = {
 const AppTabs = () => {
     const { isDataLoading, dataLoadingError } = useData();
     const { theme } = useTheme();
-    const { getIconName, getIconVariant } = useIcons();
+    const { getIconName } = useIcons();
 
     if (isDataLoading || dataLoadingError) {
         return (
@@ -34,21 +38,14 @@ const AppTabs = () => {
 
     const renderTabIcon = (
         iconKey: "home" | "search" | "settings",
-        focused: boolean,
         color: string
-    ) => {
-        const iconName = getIconName(iconKey);
-        const variant = getIconVariant(iconKey);
-
-        return (
-            <Icon3D
-                name={iconName}
-                size={18}
-                color={color}
-                variant={focused ? variant : "default"}
-            />
-        );
-    };
+    ) => (
+        <Ionicons
+            name={getIconName(iconKey) as IoniconName}
+            size={22}
+            color={color}
+        />
+    );
 
     return (
         <Tab.Navigator
@@ -62,29 +59,11 @@ const AppTabs = () => {
                     fontWeight: "500",
                     marginTop: 2,
                 },
-                tabBarIconStyle: {
-                    marginTop: 4,
-                },
                 tabBarStyle: {
-                    position: "absolute", // Floating effect
-                    bottom: 12,
-                    left: 12,
-                    right: 12,
-                    borderRadius: 24,
                     backgroundColor: theme.colors.card,
-                    borderTopWidth: 0,
-                    paddingTop: 8,
-                    paddingBottom: 8,
-                    height: 65,
-                    elevation: 10,
-                    shadowOpacity: 0.15,
-                    shadowRadius: 10,
-                    shadowColor: "#000",
-                    shadowOffset: { width: 0, height: 4 },
+                    borderTopColor: theme.colors.border,
+                    borderTopWidth: StyleSheet.hairlineWidth,
                 },
-                tabBarBackground: () => (
-                    <View style={StyleSheet.absoluteFill} /> // Placeholder for potential blur
-                ),
             }}
         >
             <Tab.Screen
@@ -92,8 +71,8 @@ const AppTabs = () => {
                 component={HomeStack}
                 options={{
                     title: tabLabels.home,
-                    tabBarIcon: ({ focused, color }: TabBarIconProps) =>
-                        renderTabIcon("home", focused, color),
+                    tabBarIcon: ({ color }: TabBarIconProps) =>
+                        renderTabIcon("home", color),
                 }}
             />
             <Tab.Screen
@@ -102,8 +81,8 @@ const AppTabs = () => {
                 options={{
                     title: tabLabels.search,
                     lazy: true,
-                    tabBarIcon: ({ focused, color }: TabBarIconProps) =>
-                        renderTabIcon("search", focused, color),
+                    tabBarIcon: ({ color }: TabBarIconProps) =>
+                        renderTabIcon("search", color),
                 }}
             />
             <Tab.Screen
@@ -111,8 +90,8 @@ const AppTabs = () => {
                 component={SettingsStack}
                 options={{
                     title: tabLabels.settings,
-                    tabBarIcon: ({ focused, color }: TabBarIconProps) =>
-                        renderTabIcon("settings", focused, color),
+                    tabBarIcon: ({ color }: TabBarIconProps) =>
+                        renderTabIcon("settings", color),
                 }}
             />
         </Tab.Navigator>

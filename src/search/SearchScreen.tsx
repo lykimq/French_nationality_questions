@@ -2,11 +2,8 @@ import { useState, useEffect, useRef } from "react";
 import { StyleSheet, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useTheme } from "../shared/contexts/ThemeContext";
-import { FormattedText, AppHeader } from "../shared/components";
-import {
-    useQuestionSearch,
-    SEARCH_TAB_OPTIONS,
-} from "../shared/hooks";
+import { FormattedText, ScreenHeader } from "../shared/components";
+import { useQuestionSearch, SEARCH_TAB_OPTIONS } from "../shared/hooks";
 import type { SearchSuggestion } from "../shared/utils/searchQuestions";
 import { clearStoredSearchHistory } from "../shared/utils/searchHistoryStorage";
 import {
@@ -26,7 +23,9 @@ const SearchScreen = () => {
     const [pendingSelection, setPendingSelection] = useState<string | null>(
         null
     );
-    const selectionTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const selectionTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(
+        null
+    );
 
     const {
         searchQuery,
@@ -85,7 +84,6 @@ const SearchScreen = () => {
         setShowAdvancedSearch(!showAdvancedSearch);
     };
 
-
     const applySuggestion = (suggestion: SearchSuggestion) => {
         if (selectionTimeoutRef.current) {
             clearTimeout(selectionTimeoutRef.current);
@@ -125,7 +123,7 @@ const SearchScreen = () => {
                 { backgroundColor: theme.colors.background },
             ]}
         >
-            <AppHeader title="Rechercher" showTricolore={true} />
+            <ScreenHeader title="Rechercher" />
 
             <View
                 style={[
@@ -173,7 +171,9 @@ const SearchScreen = () => {
                     history={searchHistory}
                     onSelectQuery={(query) => {
                         setSearchQuery(query);
-                        performSearch(query, undefined, { recordHistory: true });
+                        performSearch(query, undefined, {
+                            recordHistory: true,
+                        });
                     }}
                     onClearHistory={clearSearchHistory}
                 />
@@ -191,7 +191,7 @@ const SearchScreen = () => {
 const styles = StyleSheet.create({
     container: {
         flex: 1,
-        paddingBottom: 80,
+        paddingBottom: 24,
     },
     searchContainer: {
         paddingHorizontal: 20,

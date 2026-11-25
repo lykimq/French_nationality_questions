@@ -53,43 +53,6 @@ export const sharedStyles = StyleSheet.create({
         shadowRadius: 4,
     },
 
-    header: {
-        flexDirection: "row",
-        alignItems: "center",
-        justifyContent: "space-between",
-        paddingHorizontal: 20,
-        paddingVertical: 16,
-    },
-
-    headerContainer: {
-        paddingHorizontal: 20,
-        paddingBottom: 16,
-        paddingTop: 8,
-    },
-    headerTopAccent: {
-        height: 3,
-        flexDirection: "row",
-        width: "100%",
-    },
-    accentBlue: { flex: 1, backgroundColor: "#002395" },
-    accentWhite: { flex: 1, backgroundColor: "#FFFFFF" },
-    accentRed: { flex: 1, backgroundColor: "#ED2939" },
-
-    headerTitleRow: {
-        flexDirection: "row",
-        alignItems: "center",
-        justifyContent: "space-between",
-        marginTop: 12,
-    },
-    headerTextContainer: {
-        flex: 1,
-    },
-    headerSubtitle: {
-        fontSize: 14,
-        marginTop: 4,
-        opacity: 0.8,
-    },
-
     premiumCard: {
         borderRadius: 20,
         padding: 24,

@@ -2,7 +2,7 @@ import { StyleSheet, View, ScrollView } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useTheme } from "../shared/contexts/ThemeContext";
 import { useRatingPrompt } from "../shared/hooks";
-import { AppHeader } from "../shared/components";
+import { ScreenHeader } from "../shared/components";
 import { sharedStyles } from "../shared/utils";
 
 import TextFormattingSettings from "./components/TextFormattingSettings";
@@ -24,7 +24,7 @@ const SettingsScreen = () => {
                 { backgroundColor: theme.colors.background },
             ]}
         >
-            <AppHeader title="Paramètres" showTricolore={true} />
+            <ScreenHeader title="Paramètres" />
 
             <SafeAreaView style={styles.safeArea} edges={[]}>
                 <ScrollView
@@ -91,7 +91,7 @@ const styles = StyleSheet.create({
         flex: 1,
     },
     scrollContent: {
-        paddingBottom: 100,
+        paddingBottom: 24,
     },
 });
 

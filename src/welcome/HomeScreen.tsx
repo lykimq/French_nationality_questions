@@ -1,15 +1,15 @@
 import React from "react";
-import { StyleSheet, View, ScrollView, TouchableOpacity } from "react-native";
+import { StyleSheet, View, ScrollView } from "react-native";
 import GroupCard from "./GroupCard";
 import { useNavigation } from "@react-navigation/native";
-import { Ionicons } from "@expo/vector-icons";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { HomeStackParamList } from "../types";
 import { useData } from "../shared/contexts/DataContext";
 import { useTheme } from "../shared/contexts/ThemeContext";
 import {
+    Button,
     FormattedText,
-    AppHeader,
+    ScreenHeader,
     Icon3D,
     GlobalSearchBar,
 } from "../shared/components";
@@ -55,10 +55,9 @@ const HomeScreen = () => {
                 { backgroundColor: theme.colors.background },
             ]}
         >
-            <AppHeader
+            <ScreenHeader
                 title="Mon Parcours"
                 subtitle="Préparez votre entretien de naturalisation"
-                showTricolore={true}
             />
 
             <ScrollView
@@ -159,7 +158,6 @@ const HomeScreen = () => {
                     </View>
                 </View>
 
-
                 <View
                     style={[
                         sharedStyles.spaceBetween,
@@ -178,20 +176,12 @@ const HomeScreen = () => {
                         Chapitres
                     </FormattedText>
                     {groups.length > 0 ? (
-                        <TouchableOpacity
+                        <Button
+                            variant="ghost"
+                            label="Voir tout"
                             onPress={scrollToGroups}
-                            accessibilityRole="button"
                             accessibilityLabel="Faire défiler jusqu'à la liste des chapitres"
-                        >
-                            <FormattedText
-                                style={{
-                                    color: theme.colors.primary,
-                                    fontWeight: "500",
-                                }}
-                            >
-                                Voir tout
-                            </FormattedText>
-                        </TouchableOpacity>
+                        />
                     ) : null}
                 </View>
 
@@ -280,7 +270,7 @@ const styles = StyleSheet.create({
     },
     groupsGrid: {
         marginTop: 10,
-        paddingBottom: 80, // Space for floating tab bar
+        paddingBottom: 24,
     },
 });
 

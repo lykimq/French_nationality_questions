@@ -7,7 +7,7 @@ import { useData } from "../shared/contexts/DataContext";
 import { useTheme } from "../shared/contexts/ThemeContext";
 import {
     FormattedText,
-    AppHeader,
+    ScreenHeader,
     QuestionListRow,
 } from "../shared/components";
 
@@ -85,11 +85,10 @@ const GroupScreen = () => {
                 { backgroundColor: theme.colors.background },
             ]}
         >
-            <AppHeader
+            <ScreenHeader
                 title={group.title}
                 subtitle={`${group.questions.length} questions`}
-                showBackButton={true}
-                onBackPress={() => navigation.goBack()}
+                onBack={() => navigation.goBack()}
             />
 
             <SectionList

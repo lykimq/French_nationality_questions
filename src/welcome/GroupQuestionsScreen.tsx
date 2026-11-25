@@ -1,7 +1,5 @@
 import { useMemo } from "react";
-import { View, TouchableOpacity, StyleSheet } from "react-native";
-import { SafeAreaView } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { View, StyleSheet } from "react-native";
 import { RouteProp, useNavigation, useRoute } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { HomeStackParamList } from "../types";
@@ -9,7 +7,7 @@ import { useData } from "../shared/contexts/DataContext";
 import { useTheme } from "../shared/contexts/ThemeContext";
 import { resolveQuestionIndex } from "../shared/utils/questionUtils";
 import QuestionSlideView from "./QuestionSlideView";
-import { FormattedText } from "../shared/components";
+import { FormattedText, ScreenHeader } from "../shared/components";
 
 type GroupQuestionsRouteProp = RouteProp<HomeStackParamList, "GroupQuestions">;
 type GroupQuestionsNavigationProp = NativeStackNavigationProp<
@@ -62,49 +60,11 @@ const GroupQuestionsScreen = () => {
                 { backgroundColor: theme.colors.background },
             ]}
         >
-            <SafeAreaView
-                style={[
-                    styles.safeArea,
-                    { backgroundColor: theme.colors.headerBackground },
-                ]}
-                edges={["top"]}
-            >
-                <View
-                    style={[
-                        styles.header,
-                        { backgroundColor: theme.colors.headerBackground },
-                    ]}
-                >
-                    <TouchableOpacity
-                        style={styles.backButton}
-                        onPress={() => navigation.goBack()}
-                    >
-                        <Ionicons
-                            name="arrow-back"
-                            size={24}
-                            color={theme.colors.headerText}
-                        />
-                    </TouchableOpacity>
-                    <View style={styles.headerTextContainer}>
-                        <FormattedText
-                            style={[
-                                styles.title,
-                                { color: theme.colors.headerText },
-                            ]}
-                        >
-                            {group.title}
-                        </FormattedText>
-                        <FormattedText
-                            style={[
-                                styles.count,
-                                { color: theme.colors.headerText + "B3" },
-                            ]}
-                        >
-                            {questionsCount}
-                        </FormattedText>
-                    </View>
-                </View>
-            </SafeAreaView>
+            <ScreenHeader
+                title={group.title}
+                subtitle={questionsCount}
+                onBack={() => navigation.goBack()}
+            />
 
             <QuestionSlideView
                 key={slideViewKey}
@@ -121,28 +81,5 @@ export default GroupQuestionsScreen;
 const styles = StyleSheet.create({
     container: {
         flex: 1,
-    },
-    safeArea: {},
-    header: {
-        flexDirection: "row",
-        alignItems: "center",
-        paddingTop: 10,
-        paddingHorizontal: 20,
-        paddingBottom: 15,
-    },
-    backButton: {
-        marginRight: 16,
-    },
-    headerTextContainer: {
-        flex: 1,
-    },
-    title: {
-        fontSize: 20,
-        fontWeight: "bold",
-        textAlign: "left",
-    },
-    count: {
-        fontSize: 14,
-        marginTop: 2,
     },
 });

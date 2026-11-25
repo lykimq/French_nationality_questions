@@ -1,10 +1,9 @@
 import React from "react";
 import { StyleSheet, View, ScrollView } from "react-native";
-import { SafeAreaView } from "react-native-safe-area-context";
 import { useRoute, useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { useTheme } from "../../shared/contexts/ThemeContext";
-import { FormattedText, BackButton } from "../../shared/components";
+import { ScreenHeader } from "../../shared/components";
 import { sharedStyles } from "../../shared/utils";
 import { PrivacyPolicy, TermsOfService } from "../../shared/constants";
 
@@ -42,31 +41,7 @@ const LegalDocumentScreen: React.FC = () => {
                 { backgroundColor: theme.colors.background },
             ]}
         >
-            <SafeAreaView
-                style={[
-                    styles.safeArea,
-                    { backgroundColor: theme.colors.headerBackground },
-                ]}
-                edges={["top"]}
-            >
-                <View
-                    style={[
-                        styles.header,
-                        { backgroundColor: theme.colors.headerBackground },
-                    ]}
-                >
-                    <BackButton onPress={() => navigation.goBack()} />
-                    <FormattedText
-                        style={[
-                            styles.title,
-                            { color: theme.colors.headerText },
-                        ]}
-                    >
-                        {title}
-                    </FormattedText>
-                    <View style={styles.placeholder} />
-                </View>
-            </SafeAreaView>
+            <ScreenHeader title={title} onBack={() => navigation.goBack()} />
 
             <ScrollView
                 style={[
@@ -95,24 +70,6 @@ const LegalDocumentScreen: React.FC = () => {
 
 const styles = StyleSheet.create({
     container: sharedStyles.container,
-    safeArea: {},
-    header: {
-        ...sharedStyles.header,
-        flexDirection: "row",
-        alignItems: "center",
-        justifyContent: "space-between",
-        paddingTop: 10,
-        paddingBottom: 12,
-    },
-    title: {
-        fontSize: 18,
-        fontWeight: "bold",
-        flex: 1,
-        textAlign: "center",
-    },
-    placeholder: {
-        width: 40,
-    },
     scrollView: {
         flex: 1,
     },
