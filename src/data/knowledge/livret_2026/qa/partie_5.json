@@ -1,0 +1,1195 @@
+{
+    "sections": {
+        "partie_5.I.A.1": {
+            "keywords": [
+                "propriétaire",
+                "notaire",
+                "permis de construire",
+                "déclaration préalable",
+                "accession sociale à la propriété"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_1",
+                    "question": "Qui peut devenir propriétaire d'un bien immobilier en France ?",
+                    "explanation": "Toute personne peut devenir propriétaire d'un bien immobilier, ancien (déjà construit) ou neuf (projet de construction).",
+                    "page_start": 62,
+                    "page_end": 62
+                },
+                {
+                    "id": "l26_p5_2",
+                    "question": "Chez qui doit être signé l'acte d'achat d'un bien immobilier ?",
+                    "explanation": "L'achat d'un bien immobilier doit obligatoirement faire l'objet d'un acte signé chez le notaire.",
+                    "page_start": 62,
+                    "page_end": 62
+                },
+                {
+                    "id": "l26_p5_3",
+                    "question": "Que faut-il faire avant de construire une maison sur un terrain ?",
+                    "explanation": "Les propriétaires doivent déposer en mairie une demande de permis de construire.",
+                    "page_start": 62,
+                    "page_end": 62
+                },
+                {
+                    "id": "l26_p5_4",
+                    "question": "Que faut-il faire avant des modifications extérieures ou l'extension d'un logement ?",
+                    "explanation": "Ces travaux sont généralement soumis à déclaration préalable ou à autorisation. Il faut se renseigner auprès de la mairie avant de les commencer.",
+                    "page_start": 62,
+                    "page_end": 62
+                },
+                {
+                    "id": "l26_p5_5",
+                    "question": "Qu'est-ce que l'accession sociale à la propriété ?",
+                    "explanation": "C'est un type d'acquisition qui permet aux foyers à revenus modestes de devenir propriétaires de leur résidence principale.",
+                    "page_start": 62,
+                    "page_end": 62
+                }
+            ]
+        },
+        "partie_5.I.A.2": {
+            "keywords": [
+                "locataire",
+                "bail",
+                "loyer",
+                "préavis",
+                "charges",
+                "expulsion",
+                "logement décent"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_6",
+                    "question": "Quelle part de la population française est locataire de son logement ?",
+                    "explanation": "40 % de la population est locataire. Un peu moins de la moitié de ces logements loués sont des logements publics (sociaux).",
+                    "page_start": 62,
+                    "page_end": 62
+                },
+                {
+                    "id": "l26_p5_7",
+                    "question": "Qu'est-ce que le bail ?",
+                    "explanation": "C'est le contrat de location. Il définit des conditions particulières, par exemple le prix du loyer convenu entre le propriétaire et le locataire ; la réglementation générale s'applique aussi.",
+                    "page_start": 62,
+                    "page_end": 62
+                },
+                {
+                    "id": "l26_p5_8",
+                    "question": "Un locataire peut-il faire des travaux dans son logement ?",
+                    "explanation": "Il peut faire des travaux décoratifs, comme peindre des murs. Pour d'autres travaux, il doit demander la permission au propriétaire (article 7 de la loi du 6 juillet 1989).",
+                    "page_start": 62,
+                    "page_end": 62
+                },
+                {
+                    "id": "l26_p5_9",
+                    "question": "Quelles sont les principales obligations d'un locataire ?",
+                    "explanation": "Il doit payer le loyer et les charges (eau, électricité, chauffage...). Il peut quitter le logement en respectant une période de préavis, comme indiqué dans le bail.",
+                    "page_start": 62,
+                    "page_end": 62
+                },
+                {
+                    "id": "l26_p5_10",
+                    "question": "Que peut faire le propriétaire si le locataire ne paie pas son loyer ?",
+                    "explanation": "Le propriétaire peut engager une procédure pour obtenir l'expulsion du locataire.",
+                    "page_start": 62,
+                    "page_end": 62
+                },
+                {
+                    "id": "l26_p5_11",
+                    "question": "Qu'est-ce qu'un logement décent ?",
+                    "explanation": "Le propriétaire doit offrir un logement décent, c'est-à-dire sûr, bien entretenu, avec une bonne isolation, et accessible aux personnes handicapées.",
+                    "page_start": 62,
+                    "page_end": 62
+                }
+            ]
+        },
+        "partie_5.I.A.3": {
+            "keywords": [
+                "logement social",
+                "HLM",
+                "plafonds de ressources",
+                "demande-logement-social.gouv.fr"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_12",
+                    "question": "Qu'est-ce que le logement social ?",
+                    "explanation": "C'est un dispositif public qui aide les personnes disposant de ressources modestes à trouver un logement. Ces logements sont aussi appelés HLM (habitations à loyer modéré).",
+                    "page_start": 63,
+                    "page_end": 63
+                },
+                {
+                    "id": "l26_p5_13",
+                    "question": "Que signifie le sigle HLM ?",
+                    "explanation": "Habitations à loyer modéré.",
+                    "page_start": 63,
+                    "page_end": 63
+                },
+                {
+                    "id": "l26_p5_14",
+                    "question": "Quelles règles encadrent les logements sociaux ?",
+                    "explanation": "Ils sont construits avec l'aide financière de l'État et respectent des règles de construction et de gestion. Les revenus des locataires ne doivent pas dépasser certains seuils (plafonds de ressources) et les loyers sont encadrés par l'État.",
+                    "page_start": 63,
+                    "page_end": 63
+                },
+                {
+                    "id": "l26_p5_15",
+                    "question": "Comment demander un logement social ?",
+                    "explanation": "En déposant un dossier en ligne sur le site officiel https://www.demande-logement-social.gouv.fr.",
+                    "page_start": 63,
+                    "page_end": 63
+                }
+            ]
+        },
+        "partie_5.I.B.1": {
+            "keywords": [
+                "code de la route",
+                "permis de conduire",
+                "carte grise",
+                "contrôle technique",
+                "carte « mobilité inclusion »",
+                "amende",
+                "délits",
+                "taux d'alcool"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_16",
+                    "question": "Qu'est-ce que le code de la route ?",
+                    "explanation": "C'est un ensemble de règles qui s'appliquent à tous ceux qui utilisent l'espace routier, partout : routes, autoroutes, rues, boulevards... Chacun doit les respecter pour la sécurité de tous.",
+                    "page_start": 63,
+                    "page_end": 63
+                },
+                {
+                    "id": "l26_p5_17",
+                    "question": "Que faut-il pour conduire un véhicule motorisé sur la voie publique ?",
+                    "explanation": "Un permis de conduire valide et une carte grise. Le véhicule doit être assuré et avoir un contrôle technique à jour.",
+                    "page_start": 63,
+                    "page_end": 63
+                },
+                {
+                    "id": "l26_p5_18",
+                    "question": "Qu'est-ce que la carte grise ?",
+                    "explanation": "C'est le document qui prouve que le véhicule appartient à son propriétaire.",
+                    "page_start": 63,
+                    "page_end": 63
+                },
+                {
+                    "id": "l26_p5_19",
+                    "question": "Je n'ai pas de handicap, puis-je garer mon véhicule sur une place réservée aux personnes handicapées ?",
+                    "explanation": "Non, ces places sont réservées aux personnes en situation de handicap, titulaires d'une carte « mobilité inclusion ».",
+                    "page_start": 63,
+                    "page_end": 63
+                },
+                {
+                    "id": "l26_p5_20",
+                    "question": "Quelle sanction pour un excès de vitesse de moins de 20 km/h ?",
+                    "explanation": "Une amende de 68 euros et le retrait d'un point du permis de conduire.",
+                    "page_start": 63,
+                    "page_end": 63
+                },
+                {
+                    "id": "l26_p5_21",
+                    "question": "Quelle sanction pour un excès de vitesse de plus de 50 km/h ?",
+                    "explanation": "C'est un délit : jusqu'à 3 mois de prison, une amende pouvant aller jusqu'à 3 750 euros, le retrait de 6 points, voire la suspension du permis de conduire.",
+                    "page_start": 63,
+                    "page_end": 63
+                },
+                {
+                    "id": "l26_p5_22",
+                    "question": "Que risque-t-on en conduisant avec un taux d'alcool supérieur à 0,8 g/l de sang ?",
+                    "explanation": "C'est un délit : jusqu'à 3 ans de prison, une amende de 9 000 euros, la saisie du véhicule et l'annulation du permis pendant 5 ans.",
+                    "page_start": 64,
+                    "page_end": 64
+                },
+                {
+                    "id": "l26_p5_23",
+                    "question": "Que risque-t-on en conduisant sans permis ?",
+                    "explanation": "Un an de prison et une amende de 15 000 euros.",
+                    "page_start": 64,
+                    "page_end": 64
+                }
+            ]
+        },
+        "partie_5.I.B.2": {
+            "keywords": [
+                "transports collectifs",
+                "titre de transport",
+                "changement climatique",
+                "qualité de l'air"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_24",
+                    "question": "Quels sont les transports collectifs ?",
+                    "explanation": "Les bus, les autocars, les métros, les trains ou les tramways. Ils facilitent la mobilité sur le territoire.",
+                    "page_start": 64,
+                    "page_end": 64
+                },
+                {
+                    "id": "l26_p5_25",
+                    "question": "Pourquoi utiliser les transports collectifs ?",
+                    "explanation": "Ils réduisent le nombre de voitures en circulation, donc la consommation d'énergie et les émissions de gaz polluants. Ils participent à la lutte contre le changement climatique, à l'amélioration de la qualité de l'air et à la réduction des nuisances sonores.",
+                    "page_start": 64,
+                    "page_end": 64
+                },
+                {
+                    "id": "l26_p5_26",
+                    "question": "Que risque-t-on si l'on voyage sans titre de transport ?",
+                    "explanation": "L'usage des transports collectifs exige un titre de transport (ticket, billet...). Sans paiement, on peut être sanctionné par une amende. Dans certaines villes, les transports sont gratuits.",
+                    "page_start": 64,
+                    "page_end": 64
+                }
+            ]
+        },
+        "partie_5.I.C": {
+            "keywords": [
+                "responsabilité civile",
+                "assurance habitation",
+                "assurance véhicule",
+                "assurance scolaire",
+                "indemniser"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_27",
+                    "question": "Qu'est-ce que la responsabilité civile ?",
+                    "explanation": "C'est l'obligation de chacun de réparer les dommages matériels, corporels ou moraux que l'on peut causer sans le vouloir à d'autres personnes.",
+                    "page_start": 64,
+                    "page_end": 64
+                },
+                {
+                    "id": "l26_p5_28",
+                    "question": "Peut-on être responsable d'un dommage causé par son enfant ou son animal ?",
+                    "explanation": "Oui. Si un enfant mineur, un animal domestique ou un objet sous votre responsabilité cause un dommage, votre responsabilité civile est engagée.",
+                    "page_start": 64,
+                    "page_end": 64
+                },
+                {
+                    "id": "l26_p5_29",
+                    "question": "Où peuvent survenir les dommages couverts par la responsabilité civile ?",
+                    "explanation": "À tout moment : à son domicile, en conduisant un véhicule, dans la vie courante (activités personnelles), au travail...",
+                    "page_start": 64,
+                    "page_end": 64
+                },
+                {
+                    "id": "l26_p5_30",
+                    "question": "Quels sont les différents types d'assurances ?",
+                    "explanation": "L'assurance habitation (risques liés au logement : incendie, dégât des eaux...), l'assurance véhicule (accidents des véhicules motorisés) et l'assurance scolaire et extra-scolaire (enfants pendant leurs activités). Ces assurances permettent d'indemniser les victimes.",
+                    "page_start": 64,
+                    "page_end": 64
+                }
+            ]
+        },
+        "partie_5.I.D.1": {
+            "keywords": ["tabac", "fumer", "loi Évin", "mégot", "135 euros"],
+            "questions": [
+                {
+                    "id": "l26_p5_31",
+                    "question": "Où est-il interdit de fumer en France ?",
+                    "explanation": "Dans les lieux publics fermés ou couverts et dans les espaces intérieurs accueillant du public (gares, restaurants, bars, terrasses couvertes...), ainsi que dans les locaux de son lieu de travail.",
+                    "page_start": 65,
+                    "page_end": 65
+                },
+                {
+                    "id": "l26_p5_32",
+                    "question": "Quels lieux en plein air sont non-fumeurs depuis le 1er juillet 2025 ?",
+                    "explanation": "Pendant leurs heures d'ouverture : les parcs et jardins publics, les plages de baignade, les abribus et zones couvertes d'attente, les abords des écoles et autres lieux accueillant des mineurs, les espaces ouverts et abords des bibliothèques, piscines, stades et installations sportives.",
+                    "page_start": 65,
+                    "page_end": 65
+                },
+                {
+                    "id": "l26_p5_33",
+                    "question": "Que doit-on faire d'un mégot de cigarette ?",
+                    "explanation": "C'est un déchet qui doit être jeté dans une poubelle, sous peine d'amende.",
+                    "page_start": 65,
+                    "page_end": 65
+                },
+                {
+                    "id": "l26_p5_34",
+                    "question": "Quelle loi encadre la consommation de tabac dans l'espace public ?",
+                    "explanation": "La loi Évin, votée le 10 janvier 1991 et complétée au fil du temps. Elle limite l'exposition des non-fumeurs, notamment les enfants et les personnes fragiles, et les nuisances olfactives.",
+                    "page_start": 65,
+                    "page_end": 65
+                },
+                {
+                    "id": "l26_p5_35",
+                    "question": "Quelle est l'amende pour avoir fumé dans un lieu interdit ?",
+                    "explanation": "Le non-respect de la loi Évin est une infraction punie d'une amende de 135 euros.",
+                    "page_start": 65,
+                    "page_end": 65
+                }
+            ]
+        },
+        "partie_5.I.D.2": {
+            "keywords": [
+                "alcool",
+                "arrêté municipal",
+                "mineurs",
+                "ivresse publique",
+                "code de la santé publique"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_36",
+                    "question": "Peut-on boire de l'alcool dans la rue ?",
+                    "explanation": "Selon les circonstances locales, la consommation d'alcool peut être interdite par arrêté municipal dans les rues, les transports en commun, certains parcs... La vente peut aussi être restreinte selon les lieux, les périodes ou les heures.",
+                    "page_start": 65,
+                    "page_end": 65
+                },
+                {
+                    "id": "l26_p5_37",
+                    "question": "Peut-on vendre de l'alcool à un mineur ?",
+                    "explanation": "Non, il est interdit de vendre de l'alcool aux mineurs de moins de 18 ans.",
+                    "page_start": 65,
+                    "page_end": 65
+                },
+                {
+                    "id": "l26_p5_38",
+                    "question": "Quelle sanction en cas d'ivresse publique ?",
+                    "explanation": "Une amende pouvant aller jusqu'à 150 euros.",
+                    "page_start": 65,
+                    "page_end": 65
+                },
+                {
+                    "id": "l26_p5_39",
+                    "question": "La publicité pour l'alcool est-elle libre ?",
+                    "explanation": "Non, la publicité en faveur des boissons alcooliques est encadrée par le code de la santé publique.",
+                    "page_start": 65,
+                    "page_end": 65
+                }
+            ]
+        },
+        "partie_5.I.D.3": {
+            "keywords": [
+                "déchets",
+                "excréments",
+                "graffitis",
+                "vandalisme",
+                "nuisances sonores",
+                "tranquillité publique"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_40",
+                    "question": "Que risque-t-on en jetant ses déchets hors des poubelles ?",
+                    "explanation": "C'est interdit et peut être puni d'une amende.",
+                    "page_start": 66,
+                    "page_end": 66
+                },
+                {
+                    "id": "l26_p5_41",
+                    "question": "Que doit faire le propriétaire d'un chien dans l'espace public ?",
+                    "explanation": "Il doit obligatoirement ramasser les excréments de son animal, sous peine de sanction.",
+                    "page_start": 66,
+                    "page_end": 66
+                },
+                {
+                    "id": "l26_p5_42",
+                    "question": "Les graffitis sont-ils autorisés ?",
+                    "explanation": "Non. Les graffitis et dégradations de biens publics ou privés sont des actes de vandalisme punis par la loi. Leur nettoyage, réparation ou remplacement est un coût pour les collectivités.",
+                    "page_start": 66,
+                    "page_end": 66
+                },
+                {
+                    "id": "l26_p5_43",
+                    "question": "Le bruit peut-il être sanctionné ?",
+                    "explanation": "Oui. Pour préserver la tranquillité publique, la réglementation prévoit des sanctions en cas de nuisances sonores (musiques fortes, klaxons inutiles, fêtes, rassemblements...).",
+                    "page_start": 66,
+                    "page_end": 66
+                }
+            ]
+        },
+        "partie_5.I.E": {
+            "keywords": ["changement climatique", "protection de la nature"],
+            "questions": [
+                {
+                    "id": "l26_p5_44",
+                    "question": "Qui doit contribuer à la préservation de l'environnement ?",
+                    "explanation": "Au-delà du gouvernement, des collectivités et des associations, chacun peut et doit contribuer à la préservation de la planète pour les générations futures.",
+                    "page_start": 66,
+                    "page_end": 66
+                }
+            ]
+        },
+        "partie_5.I.E.1": {
+            "keywords": [
+                "500 kg",
+                "tri",
+                "compostage",
+                "sacs plastiques",
+                "déchèteries",
+                "dépôts sauvages"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_45",
+                    "question": "Combien de déchets un Français produit-il chaque année ?",
+                    "explanation": "Environ 500 kg de déchets par an.",
+                    "page_start": 66,
+                    "page_end": 66
+                },
+                {
+                    "id": "l26_p5_46",
+                    "question": "Qui organise la collecte des déchets en France ?",
+                    "explanation": "Les collectivités locales, avec des mesures de tri qui s'imposent à tous et peuvent varier selon les territoires. Il faut connaître et appliquer celles de sa commune.",
+                    "page_start": 66,
+                    "page_end": 66
+                },
+                {
+                    "id": "l26_p5_47",
+                    "question": "Depuis quand le tri des déchets verts et alimentaires est-il obligatoire ?",
+                    "explanation": "Depuis 2024, pour les particuliers et les professionnels. Ces déchets sont destinés au compostage.",
+                    "page_start": 66,
+                    "page_end": 66
+                },
+                {
+                    "id": "l26_p5_48",
+                    "question": "Depuis quand les sacs plastiques à usage unique sont-ils interdits ?",
+                    "explanation": "Les sacs plastiques à usage unique et non recyclables sont interdits en France depuis janvier 2017.",
+                    "page_start": 66,
+                    "page_end": 66
+                },
+                {
+                    "id": "l26_p5_49",
+                    "question": "À quoi sert une déchèterie ?",
+                    "explanation": "À déposer des appareils électroménagers, des encombrants et des déchets verts. Il en existe dans chaque territoire.",
+                    "page_start": 66,
+                    "page_end": 66
+                },
+                {
+                    "id": "l26_p5_50",
+                    "question": "Qu'est-ce qu'un dépôt sauvage de déchets ?",
+                    "explanation": "C'est le fait de jeter des déchets dans la rue ou dans la nature en dehors des dispositifs de collecte prévus. C'est interdit par la loi et peut être puni d'une amende.",
+                    "page_start": 66,
+                    "page_end": 66
+                }
+            ]
+        },
+        "partie_5.I.E.2": {
+            "keywords": [
+                "consommation d'énergie",
+                "gaz à effet de serre",
+                "chauffage",
+                "19°C",
+                "thermostat programmable"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_51",
+                    "question": "Pourquoi limiter sa consommation d'énergie ?",
+                    "explanation": "La consommation d'énergie a un impact significatif sur l'environnement, surtout par les émissions de gaz à effet de serre (GES). Des gestes simples réduisent cet impact et les factures.",
+                    "page_start": 67,
+                    "page_end": 67
+                },
+                {
+                    "id": "l26_p5_52",
+                    "question": "Quels gestes du quotidien réduisent sa consommation d'énergie ?",
+                    "explanation": "Régler son chauffage à 19°C maximum, régler son chauffe-eau à 55°C et rester moins longtemps sous la douche, éteindre les appareils en marche ou en veille inutilisés, utiliser les appareils électriques en dehors des heures de pointe, installer un thermostat programmable.",
+                    "page_start": 67,
+                    "page_end": 67
+                },
+                {
+                    "id": "l26_p5_53",
+                    "question": "À quelle température maximale est-il conseillé de régler son chauffage ?",
+                    "explanation": "À 19°C maximum.",
+                    "page_start": 67,
+                    "page_end": 67
+                }
+            ]
+        },
+        "partie_5.I.E.3": {
+            "keywords": [
+                "dioxyde de carbone",
+                "transports en commun",
+                "vélo",
+                "conduite souple",
+                "covoiturage"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_54",
+                    "question": "Quelle part des émissions de CO₂ en France vient des transports ?",
+                    "explanation": "34 % des émissions de dioxyde de carbone, dont près de la moitié provient des véhicules des particuliers.",
+                    "page_start": 67,
+                    "page_end": 67
+                },
+                {
+                    "id": "l26_p5_55",
+                    "question": "Comment se déplacer de manière plus écologique ?",
+                    "explanation": "Prendre les transports en commun plutôt que la voiture, surtout en ville ; privilégier la marche ou le vélo pour les trajets courts.",
+                    "page_start": 67,
+                    "page_end": 67
+                },
+                {
+                    "id": "l26_p5_56",
+                    "question": "Comment polluer moins quand on utilise sa voiture ?",
+                    "explanation": "Adopter une conduite souple (rouler et accélérer doucement), faire du covoiturage, choisir un véhicule propre et l'entretenir régulièrement (pneus gonflés, vidange).",
+                    "page_start": 67,
+                    "page_end": 67
+                }
+            ]
+        },
+        "partie_5.I.F": {
+            "keywords": [
+                "Sécurité sociale",
+                "cotisations",
+                "Assurance Maladie",
+                "carte « Vitale »",
+                "CPAM",
+                "tiers payant",
+                "mutuelle",
+                "confidentialité"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_57",
+                    "question": "Quand et pourquoi la Sécurité sociale a-t-elle été créée ?",
+                    "explanation": "En 1945, à la Libération, par volonté de solidarité nationale. Elle représente le principe de solidarité et donc de fraternité.",
+                    "page_start": 68,
+                    "page_end": 68
+                },
+                {
+                    "id": "l26_p5_58",
+                    "question": "Comment la Sécurité sociale est-elle financée ?",
+                    "explanation": "Par les cotisations des employeurs, des salariés et des travailleurs indépendants, combinées à des impôts.",
+                    "page_start": 68,
+                    "page_end": 68
+                },
+                {
+                    "id": "l26_p5_59",
+                    "question": "L'inscription à l'Assurance Maladie est-elle obligatoire ?",
+                    "explanation": "Oui, tous les résidents en France doivent être inscrits à l'Assurance Maladie (branche de la Sécurité sociale), selon leur situation et dans les conditions fixées par la loi.",
+                    "page_start": 68,
+                    "page_end": 68
+                },
+                {
+                    "id": "l26_p5_60",
+                    "question": "À quoi sert la carte Vitale ?",
+                    "explanation": "Elle justifie les droits à l'Assurance Maladie ; chaque personne assurée en reçoit une. Le remboursement des frais de santé est effectué par la Caisse primaire d'assurance maladie (CPAM).",
+                    "page_start": 68,
+                    "page_end": 68
+                },
+                {
+                    "id": "l26_p5_61",
+                    "question": "Qu'est-ce que le tiers payant ?",
+                    "explanation": "Pratiqué par certains professionnels de santé, il permet aux patients de ne pas avancer la part remboursée par l'Assurance Maladie.",
+                    "page_start": 68,
+                    "page_end": 68
+                },
+                {
+                    "id": "l26_p5_62",
+                    "question": "À quoi sert une mutuelle complémentaire de santé ?",
+                    "explanation": "Elle aide à payer les frais de santé que la Sécurité sociale ne prend pas entièrement en charge. Les employeurs doivent proposer une couverture complémentaire santé collective à tous leurs salariés (sauf exceptions).",
+                    "page_start": 68,
+                    "page_end": 68
+                },
+                {
+                    "id": "l26_p5_63",
+                    "question": "Qu'est-ce que le principe de confidentialité dans le domaine de la santé ?",
+                    "explanation": "Les personnels de santé ont l'obligation de garder secrètes les informations médicales d'un patient.",
+                    "page_start": 68,
+                    "page_end": 68
+                }
+            ]
+        },
+        "partie_5.I.G": {
+            "keywords": [
+                "SAMU",
+                "Police secours",
+                "Sapeurs-pompiers",
+                "112",
+                "Hébergement d'urgence",
+                "Enfance maltraitée",
+                "Violences conjugales",
+                "Harcèlement scolaire",
+                "porter plainte"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_64",
+                    "question": "Les numéros d'urgence sont-ils payants ?",
+                    "explanation": "Non, ces appels sont gratuits. Les services d'urgence sont joignables 24h/24 et 7j/7 par téléphone.",
+                    "page_start": 69,
+                    "page_end": 69
+                },
+                {
+                    "id": "l26_p5_65",
+                    "question": "Quels sont les numéros du SAMU, de la police et des pompiers ?",
+                    "explanation": "15 pour le SAMU, 17 pour Police secours, 18 pour les sapeurs-pompiers.",
+                    "page_start": 69,
+                    "page_end": 69
+                },
+                {
+                    "id": "l26_p5_66",
+                    "question": "Quel est le numéro d'appel d'urgence européen ?",
+                    "explanation": "Le 112.",
+                    "page_start": 69,
+                    "page_end": 69
+                },
+                {
+                    "id": "l26_p5_67",
+                    "question": "Quel numéro appeler pour un hébergement d'urgence ?",
+                    "explanation": "Le 115.",
+                    "page_start": 69,
+                    "page_end": 69
+                },
+                {
+                    "id": "l26_p5_68",
+                    "question": "Quels numéros pour l'enfance maltraitée, les violences conjugales et le harcèlement scolaire ?",
+                    "explanation": "119 pour l'enfance maltraitée, 3919 pour les violences conjugales, 3018 pour le harcèlement scolaire.",
+                    "page_start": 69,
+                    "page_end": 69
+                },
+                {
+                    "id": "l26_p5_69",
+                    "question": "Comment une personne malentendante peut-elle joindre les secours ?",
+                    "explanation": "Par SMS au 114.",
+                    "page_start": 69,
+                    "page_end": 69
+                },
+                {
+                    "id": "l26_p5_70",
+                    "question": "Quels autres numéros d'urgence existent ?",
+                    "explanation": "Secours en mer : 196 ; alerte attentat : 197 ; enfants disparus : 116 000 ; sécurité dans les transports en commun : 3117 ou SMS au 31 177 ; prévention du suicide : 31 14 ; secours aéronautiques : 191.",
+                    "page_start": 69,
+                    "page_end": 69
+                },
+                {
+                    "id": "l26_p5_71",
+                    "question": "Que peuvent faire les victimes de violence ?",
+                    "explanation": "Porter plainte auprès des services de sécurité intérieure (police nationale et gendarmerie nationale) et demander de l'aide auprès d'associations.",
+                    "page_start": 69,
+                    "page_end": 69
+                }
+            ]
+        },
+        "partie_5.II.A": {
+            "keywords": [
+                "droit du travail",
+                "code du travail",
+                "35 heures",
+                "conventions collectives",
+                "règlement intérieur",
+                "SMIC",
+                "organisation syndicale",
+                "discrimination",
+                "conseil de prud'hommes"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_72",
+                    "question": "Qu'est-ce que le droit du travail ?",
+                    "explanation": "L'ensemble des règles juridiques qui concernent les relations professionnelles entre les salariés et les employeurs.",
+                    "page_start": 70,
+                    "page_end": 70
+                },
+                {
+                    "id": "l26_p5_73",
+                    "question": "Quels documents définissent les règles du travail ?",
+                    "explanation": "Le code du travail, les conventions collectives et le règlement intérieur.",
+                    "page_start": 70,
+                    "page_end": 70
+                },
+                {
+                    "id": "l26_p5_74",
+                    "question": "Quelle est la durée légale du travail par semaine ?",
+                    "explanation": "35 heures, fixées par le code du travail.",
+                    "page_start": 70,
+                    "page_end": 70
+                },
+                {
+                    "id": "l26_p5_75",
+                    "question": "Qu'est-ce qu'une convention collective ?",
+                    "explanation": "Un accord négocié entre les organisations représentant les employeurs et les salariés d'une activité donnée (exemple : transport routier). Elle adapte le code du travail sur des points précis, par exemple les congés ou les salaires minimum.",
+                    "page_start": 70,
+                    "page_end": 70
+                },
+                {
+                    "id": "l26_p5_76",
+                    "question": "Qu'est-ce que le règlement intérieur d'une entreprise ?",
+                    "explanation": "Un document rédigé par l'employeur d'une entreprise d'au moins 50 salariés. Il présente les règles internes et les droits et devoirs des salariés en matière de santé, de sécurité et de comportement au travail.",
+                    "page_start": 70,
+                    "page_end": 70
+                },
+                {
+                    "id": "l26_p5_77",
+                    "question": "Qu'est-ce que le SMIC ?",
+                    "explanation": "Le salaire horaire minimum garanti en France. Les salariés du secteur privé d'au moins 18 ans (16 ans sur autorisation parentale ou mineur émancipé) doivent percevoir au moins le SMIC.",
+                    "page_start": 70,
+                    "page_end": 70
+                },
+                {
+                    "id": "l26_p5_78",
+                    "question": "Un salarié peut-il adhérer à un syndicat ?",
+                    "explanation": "Oui, chaque travailleur, sans condition, a le droit de rejoindre une organisation syndicale pour le représenter au travail.",
+                    "page_start": 70,
+                    "page_end": 70
+                },
+                {
+                    "id": "l26_p5_79",
+                    "question": "Un employeur peut-il discriminer un candidat ou un salarié ?",
+                    "explanation": "Non, aucune discrimination n'est permise, que ce soit envers le genre, la religion ou le physique. L'employeur peut toutefois exiger des diplômes si l'emploi demande une qualification.",
+                    "page_start": 70,
+                    "page_end": 70
+                },
+                {
+                    "id": "l26_p5_80",
+                    "question": "Qui juge les litiges entre un employeur et un salarié ?",
+                    "explanation": "Le conseil de prud'hommes.",
+                    "page_start": 70,
+                    "page_end": 70
+                }
+            ]
+        },
+        "partie_5.II.B": {
+            "keywords": [
+                "contrat de travail",
+                "CDD",
+                "CDI",
+                "contrat d'intérim"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_81",
+                    "question": "Le contrat de travail est-il obligatoire ?",
+                    "explanation": "Oui. Lors d'une embauche, un contrat de travail doit être signé entre le salarié et l'employeur. Il définit les conditions de travail.",
+                    "page_start": 71,
+                    "page_end": 71
+                },
+                {
+                    "id": "l26_p5_82",
+                    "question": "Que doit indiquer un contrat de travail ?",
+                    "explanation": "Notamment le salaire, les compétences nécessaires, la date de début du contrat, la durée du travail et le type de contrat.",
+                    "page_start": 71,
+                    "page_end": 71
+                },
+                {
+                    "id": "l26_p5_83",
+                    "question": "Quels sont les contrats de travail les plus courants ?",
+                    "explanation": "Le contrat à durée déterminée (CDD) pour un travail temporaire, le contrat à durée indéterminée (CDI) pour un emploi permanent et le contrat d'intérim.",
+                    "page_start": 71,
+                    "page_end": 71
+                }
+            ]
+        },
+        "partie_5.II.C": {
+            "keywords": [
+                "France Travail",
+                "Missions Locales",
+                "formations",
+                "Allocation d'aide au retour à l'emploi"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_84",
+                    "question": "Que faut-il faire pour être aidé dans sa recherche d'emploi ?",
+                    "explanation": "S'inscrire à France Travail, pour être accompagné dans la recherche d'emploi et être indemnisé en cas de perte d'emploi.",
+                    "page_start": 71,
+                    "page_end": 71
+                },
+                {
+                    "id": "l26_p5_85",
+                    "question": "Qu'est-ce que France Travail ?",
+                    "explanation": "Un organisme public qui aide les personnes à trouver un emploi, en insertion professionnelle comme en retour à l'emploi. Il donne des conseils adaptés à chacun et peut proposer des formations.",
+                    "page_start": 71,
+                    "page_end": 71
+                },
+                {
+                    "id": "l26_p5_86",
+                    "question": "Qui accompagne les jeunes de moins de 25 ans vers l'emploi ?",
+                    "explanation": "Les Missions Locales.",
+                    "page_start": 71,
+                    "page_end": 71
+                },
+                {
+                    "id": "l26_p5_87",
+                    "question": "Qu'est-ce que l'ARE ?",
+                    "explanation": "L'Allocation d'aide au retour à l'emploi, versée chaque mois par France Travail aux personnes ayant perdu leur emploi, si les conditions sont remplies (avoir travaillé suffisamment longtemps, ne pas avoir quitté son travail volontairement...).",
+                    "page_start": 71,
+                    "page_end": 71
+                }
+            ]
+        },
+        "partie_5.II.D": {
+            "keywords": [
+                "créer son entreprise",
+                "statuts",
+                "immatriculer",
+                "artisanat",
+                "commerce",
+                "professions libérales",
+                "activité agricole",
+                "CMA",
+                "CCI"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_88",
+                    "question": "Faut-il être français pour créer son entreprise en France ?",
+                    "explanation": "Non. Chacun est libre de créer son entreprise en France ; il n'est pas nécessaire d'être français.",
+                    "page_start": 71,
+                    "page_end": 71
+                },
+                {
+                    "id": "l26_p5_89",
+                    "question": "Quelles démarches faut-il faire pour créer une entreprise ?",
+                    "explanation": "Notamment enregistrer les statuts de la société, immatriculer l'entreprise, publier son activité dans un journal d'annonces légales et déclarer le siège social.",
+                    "page_start": 71,
+                    "page_end": 71
+                },
+                {
+                    "id": "l26_p5_90",
+                    "question": "Quels sont les quatre grands secteurs d'activité pour créer une entreprise ?",
+                    "explanation": "L'artisanat, le commerce, les professions libérales (services non commerciaux, comme les médecins ou les avocats) et l'activité agricole.",
+                    "page_start": 72,
+                    "page_end": 72
+                },
+                {
+                    "id": "l26_p5_91",
+                    "question": "Qui peut aider à créer son entreprise ?",
+                    "explanation": "Des structures présentes sur tout le territoire, comme la chambre des métiers et de l'artisanat (CMA) ou la chambre de commerce et d'industrie (CCI). Elles conseillent, aident à planifier le projet et à chercher des financements.",
+                    "page_start": 72,
+                    "page_end": 72
+                }
+            ]
+        },
+        "partie_5.II.E": {
+            "keywords": [
+                "fonction publique",
+                "concours",
+                "casier judiciaire",
+                "souveraineté",
+                "fonctionnaire",
+                "fonction publique territoriale",
+                "Fonction publique hospitalière"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_92",
+                    "question": "Comment se fait la sélection pour les emplois de la fonction publique ?",
+                    "explanation": "L'accès est ouvert à tous sans discrimination ; la sélection se fait uniquement en fonction des compétences et des qualités, en général par concours.",
+                    "page_start": 72,
+                    "page_end": 72
+                },
+                {
+                    "id": "l26_p5_93",
+                    "question": "Quelles conditions faut-il remplir pour passer un concours de la fonction publique ?",
+                    "explanation": "Des conditions d'âge et de diplôme, avoir la nationalité française (ou celle d'un pays de l'Union européenne ou de l'Espace économique européen), jouir de ses droits civiques et n'avoir aucune condamnation inscrite au bulletin n°2 du casier judiciaire.",
+                    "page_start": 72,
+                    "page_end": 72
+                },
+                {
+                    "id": "l26_p5_94",
+                    "question": "Un citoyen européen peut-il occuper tous les emplois publics en France ?",
+                    "explanation": "Non, les candidats européens n'ont pas accès aux emplois dits de « souveraineté », par exemple dans la défense ou les affaires étrangères.",
+                    "page_start": 72,
+                    "page_end": 72
+                },
+                {
+                    "id": "l26_p5_95",
+                    "question": "Réussir un concours de la fonction publique territoriale donne-t-il directement un poste ?",
+                    "explanation": "Non. Contrairement à la fonction publique d'État, les candidats admis sont inscrits sur une liste et doivent ensuite postuler eux-mêmes à un emploi.",
+                    "page_start": 72,
+                    "page_end": 72
+                },
+                {
+                    "id": "l26_p5_96",
+                    "question": "Qu'est-ce qu'un fonctionnaire ?",
+                    "explanation": "Un agent public titulaire qui travaille dans l'une des trois fonctions publiques (d'État, territoriale, hospitalière). Recruté par concours (sauf exceptions), il est titularisé après un stage dans un grade (A, B ou C) et occupe un emploi permanent. Son statut est régi par le code général de la fonction publique.",
+                    "page_start": 72,
+                    "page_end": 72
+                }
+            ]
+        },
+        "partie_5.III.A": {
+            "keywords": [
+                "mariage civil",
+                "mairie",
+                "livret de famille",
+                "procureur de la République",
+                "état civil",
+                "polygamie",
+                "17 mai 2013",
+                "divorcer",
+                "autorité parentale"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_97",
+                    "question": "Quel mariage est reconnu par la loi en France ?",
+                    "explanation": "Seul le mariage civil célébré en mairie.",
+                    "page_start": 73,
+                    "page_end": 73
+                },
+                {
+                    "id": "l26_p5_98",
+                    "question": "Qui célèbre le mariage civil, et où ?",
+                    "explanation": "Le maire ou un adjoint au maire, à la mairie de la commune où vit au moins l'un des futurs mariés ou l'un de leurs parents.",
+                    "page_start": 73,
+                    "page_end": 73
+                },
+                {
+                    "id": "l26_p5_99",
+                    "question": "Que reçoivent les mariés le jour du mariage civil ?",
+                    "explanation": "Leur acte de mariage français et un livret de famille.",
+                    "page_start": 73,
+                    "page_end": 73
+                },
+                {
+                    "id": "l26_p5_100",
+                    "question": "À partir de quel âge peut-on se marier en France ?",
+                    "explanation": "À partir de 18 ans. C'est possible dès 16 ans seulement si le procureur de la République accorde une autorisation spéciale et si les parents du mineur acceptent l'union (articles 145 et 148 du code civil).",
+                    "page_start": 73,
+                    "page_end": 73
+                },
+                {
+                    "id": "l26_p5_101",
+                    "question": "Qu'est-ce que l'état civil ?",
+                    "explanation": "Il permet de mettre à jour les informations officielles sur la vie d'une personne. C'est aussi le service public de la commune (ou du ministère des Affaires étrangères pour les personnes nées à l'étranger) qui dresse les actes d'état civil.",
+                    "page_start": 73,
+                    "page_end": 73
+                },
+                {
+                    "id": "l26_p5_102",
+                    "question": "Dans quel délai faut-il déclarer la naissance d'un enfant ?",
+                    "explanation": "Dans les 5 jours qui suivent la naissance. Les déclarations des naissances, des mariages et des décès sont obligatoires.",
+                    "page_start": 73,
+                    "page_end": 73
+                },
+                {
+                    "id": "l26_p5_103",
+                    "question": "La polygamie est-elle autorisée en France ?",
+                    "explanation": "Non. Être marié à plusieurs personnes à la fois est interdit par la loi et constitue une infraction pénale.",
+                    "page_start": 73,
+                    "page_end": 73
+                },
+                {
+                    "id": "l26_p5_104",
+                    "question": "Depuis quand le mariage est-il ouvert aux couples de même sexe ?",
+                    "explanation": "Depuis la loi promulguée le 17 mai 2013. La France est devenue le 14e pays du monde à autoriser le mariage homosexuel.",
+                    "page_start": 73,
+                    "page_end": 73
+                },
+                {
+                    "id": "l26_p5_105",
+                    "question": "Comment peut-on divorcer en France ?",
+                    "explanation": "Soit devant un juge, soit par consentement mutuel devant un notaire. L'autorité parentale continue d'être exercée par les deux parents, sauf décision de justice contraire.",
+                    "page_start": 73,
+                    "page_end": 73
+                }
+            ]
+        },
+        "partie_5.III.B": {
+            "keywords": [
+                "congé maternité",
+                "congé paternité",
+                "28 jours",
+                "congé parental d'éducation",
+                "congé supplémentaire de naissance"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_106",
+                    "question": "Une salariée peut-elle être licenciée parce qu'elle est enceinte ?",
+                    "explanation": "Non. Pendant la grossesse et le congé maternité, la loi garantit à la femme de conserver son emploi ; l'employeur ne peut pas la licencier pour ce motif.",
+                    "page_start": 73,
+                    "page_end": 73
+                },
+                {
+                    "id": "l26_p5_107",
+                    "question": "Combien de jours dure le congé paternité ?",
+                    "explanation": "28 jours, depuis le 1er juillet 2021.",
+                    "page_start": 73,
+                    "page_end": 73
+                },
+                {
+                    "id": "l26_p5_108",
+                    "question": "Qu'est-ce que le congé parental d'éducation ?",
+                    "explanation": "Après la naissance ou l'adoption d'un enfant de moins de 16 ans, tout salarié peut en bénéficier pour interrompre ou réduire son activité professionnelle afin d'élever l'enfant.",
+                    "page_start": 73,
+                    "page_end": 73
+                },
+                {
+                    "id": "l26_p5_109",
+                    "question": "Qu'est-ce que le congé supplémentaire de naissance ?",
+                    "explanation": "Un congé d'un ou de deux mois, au choix du parent, pour les parents d'un enfant né ou adopté à compter du 1er janvier 2026. Il peut être pris à compter de juillet 2026.",
+                    "page_start": 73,
+                    "page_end": 73
+                }
+            ]
+        },
+        "partie_5.III.C": {
+            "keywords": [
+                "Convention Internationale des Droits de l'Enfant",
+                "ONU",
+                "UNICEF",
+                "droits de l'enfant"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_110",
+                    "question": "Qu'est-ce que la Convention internationale des droits de l'enfant ?",
+                    "explanation": "Un document signé en 1989 par 196 États dans le cadre de l'ONU. Il présente les droits fondamentaux des enfants et impose des obligations aux États signataires, ce qui assure la protection des enfants.",
+                    "page_start": 74,
+                    "page_end": 74
+                },
+                {
+                    "id": "l26_p5_111",
+                    "question": "Quelle organisation de l'ONU fonde son action sur la Convention des droits de l'enfant ?",
+                    "explanation": "L'UNICEF.",
+                    "page_start": 74,
+                    "page_end": 74
+                },
+                {
+                    "id": "l26_p5_112",
+                    "question": "Citez quelques droits de l'enfant.",
+                    "explanation": "L'égalité, avoir un nom et une identité, être soigné et bien nourri, aller à l'école, la protection de la vie privée, être protégé contre la violence et l'exploitation, pouvoir s'informer, s'exprimer et être entendu. Les enfants handicapés ont droit à la même vie que les autres.",
+                    "page_start": 74,
+                    "page_end": 74
+                }
+            ]
+        },
+        "partie_5.III.D": {
+            "keywords": [
+                "autorité parentale",
+                "code civil",
+                "déshériter",
+                "réseaux sociaux",
+                "excision",
+                "châtiments corporels"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_113",
+                    "question": "Qu'est-ce que l'autorité parentale ?",
+                    "explanation": "Définie par l'article 371-1 du code civil, c'est un ensemble de droits et de devoirs qui a pour objectif de protéger l'intérêt de l'enfant et de favoriser son bien-être.",
+                    "page_start": 74,
+                    "page_end": 74
+                },
+                {
+                    "id": "l26_p5_114",
+                    "question": "Jusqu'à quand les parents exercent-ils l'autorité parentale ?",
+                    "explanation": "Jusqu'à ce que l'enfant devienne adulte (majorité ou émancipation), pour le protéger, assurer son éducation et permettre son développement dans le respect dû à sa personne.",
+                    "page_start": 74,
+                    "page_end": 74
+                },
+                {
+                    "id": "l26_p5_115",
+                    "question": "Peut-on déshériter totalement ses enfants en France ?",
+                    "explanation": "Non. Il n'est pas possible de déshériter en totalité ses enfants, et le partage doit être équitable entre tous les membres de la fratrie.",
+                    "page_start": 74,
+                    "page_end": 74
+                },
+                {
+                    "id": "l26_p5_116",
+                    "question": "Quelles sont en pratique les obligations des parents envers leur enfant ?",
+                    "explanation": "Veiller à sa sécurité, surveiller ses relations, déplacements, communications et son utilisation des réseaux sociaux ; le protéger contre le racket, le viol, la prostitution, les addictions, le harcèlement, la violence ; assurer sa santé, protéger sa vie privée et son image, garantir son bien-être.",
+                    "page_start": 74,
+                    "page_end": 74
+                },
+                {
+                    "id": "l26_p5_117",
+                    "question": "Les châtiments corporels sont-ils permis aux parents ?",
+                    "explanation": "Non. L'autorité parentale s'exerce sans violences physiques ou psychologiques. Toutes les maltraitances physiques, comme l'excision et les châtiments corporels, sont interdites par la loi car elles portent atteinte à l'intégrité physique et à la dignité de l'enfant.",
+                    "page_start": 74,
+                    "page_end": 74
+                },
+                {
+                    "id": "l26_p5_118",
+                    "question": "Les parents doivent-ils associer l'enfant aux décisions qui le concernent ?",
+                    "explanation": "Oui, selon son âge et son degré de maturité.",
+                    "page_start": 74,
+                    "page_end": 74
+                }
+            ]
+        },
+        "partie_5.III.E": {
+            "keywords": [
+                "instruction",
+                "3 à 16 ans",
+                "allophones",
+                "parents d'élèves",
+                "école maternelle",
+                "école élémentaire",
+                "collège",
+                "lycée",
+                "école primaire"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_119",
+                    "question": "Jusqu'à quel âge l'instruction est-elle obligatoire en France ?",
+                    "explanation": "L'école (l'instruction) est obligatoire pour les enfants de 3 à 16 ans. Les parents qui ne respectent pas cette obligation peuvent être sanctionnés par une amende et une peine de prison.",
+                    "page_start": 75,
+                    "page_end": 75
+                },
+                {
+                    "id": "l26_p5_120",
+                    "question": "Quelles absences scolaires sont acceptées ?",
+                    "explanation": "Seulement les absences pour raisons de santé ou familiales (mariage, enterrement...).",
+                    "page_start": 75,
+                    "page_end": 75
+                },
+                {
+                    "id": "l26_p5_121",
+                    "question": "Qui gère l'inscription des enfants à l'école publique ?",
+                    "explanation": "Les mairies.",
+                    "page_start": 75,
+                    "page_end": 75
+                },
+                {
+                    "id": "l26_p5_122",
+                    "question": "Comment sont accueillis à l'école les enfants allophones ?",
+                    "explanation": "Les enfants dont la langue maternelle n'est pas le français sont accueillis comme les autres enfants. Ils y apprennent le français et les autres matières.",
+                    "page_start": 75,
+                    "page_end": 75
+                },
+                {
+                    "id": "l26_p5_123",
+                    "question": "Quel est le rôle des parents dans la communauté éducative ?",
+                    "explanation": "Chaque année, ils entretiennent des relations avec les professeurs, l'administration et l'équipe pédagogique (ATSEM, animateurs périscolaires...). Ils peuvent se porter candidats aux élections de représentants de parents d'élèves ou rejoindre une association de parents.",
+                    "page_start": 75,
+                    "page_end": 75
+                },
+                {
+                    "id": "l26_p5_124",
+                    "question": "Quelles sont les étapes de la scolarité en France ?",
+                    "explanation": "L'école maternelle (dès 3 ans), l'école élémentaire (de 6 à 11 ans, du CP au CM2), le collège (quatre années) puis le lycée général, technologique ou professionnel (trois ans : seconde, première, terminale). L'école primaire regroupe la maternelle et l'élémentaire.",
+                    "page_start": 75,
+                    "page_end": 75
+                }
+            ]
+        },
+        "partie_5.III.F": {
+            "keywords": [
+                "écrans",
+                "cyber-harcèlement",
+                "majorité numérique",
+                "réseaux sociaux",
+                "citoyenneté numérique"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p5_125",
+                    "question": "Pourquoi les parents doivent-ils surveiller l'usage des écrans par leurs enfants ?",
+                    "explanation": "Trop regarder les écrans peut avoir des conséquences sur la santé physique et mentale des enfants et sur leur vie sociale. Les parents doivent s'assurer du bon usage des écrans par leur enfant.",
+                    "page_start": 76,
+                    "page_end": 76
+                },
+                {
+                    "id": "l26_p5_126",
+                    "question": "Qu'est-ce que la majorité numérique ?",
+                    "explanation": "Instaurée à 15 ans par la loi du 7 juillet 2023 pour lutter contre les délits en ligne comme le cyber-harcèlement. Avant cet âge, un enfant ne peut plus s'inscrire seul sur les réseaux sociaux.",
+                    "page_start": 76,
+                    "page_end": 76
+                },
+                {
+                    "id": "l26_p5_127",
+                    "question": "Qu'est-ce que la citoyenneté numérique ?",
+                    "explanation": "Notamment enseignée à l'école, elle apprend à faire un usage efficace des technologies numériques de manière responsable, éthique et sûre.",
+                    "page_start": 76,
+                    "page_end": 76
+                }
+            ]
+        }
+    }
+}
