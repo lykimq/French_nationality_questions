@@ -7,12 +7,10 @@ import {
     Illustration,
     LightStatusBar,
 } from "../shared/components";
+import { ON_FILL, ON_FILL_MUTED, ON_FILL_SOFT } from "../theme/palette";
 
 const BANNER_COLORS = ["#1F4E9E", "#12336B"] as const;
 const ILLUSTRATION_COLORS = ["#5B8DE0", "#2E62B8"] as const;
-const WHITE = "#FFFFFF";
-const WHITE_MUTED = "rgba(255, 255, 255, 0.85)";
-const PILL_BACKGROUND = "rgba(255, 255, 255, 0.18)";
 const TITLE_SCALE = 1.4;
 
 interface HomeBannerProps {
@@ -36,11 +34,11 @@ const HomeBanner: React.FC<HomeBannerProps> = ({
                 <View style={styles.text}>
                     <FormattedText
                         scale={TITLE_SCALE}
-                        style={[styles.title, { color: WHITE }]}
+                        style={[styles.title, { color: ON_FILL }]}
                     >
                         Mon Parcours
                     </FormattedText>
-                    <FormattedText style={{ color: WHITE_MUTED }}>
+                    <FormattedText style={{ color: ON_FILL_MUTED }}>
                         Préparez votre entretien de naturalisation
                     </FormattedText>
                     <View style={styles.pills}>
@@ -60,7 +58,7 @@ const HomeBanner: React.FC<HomeBannerProps> = ({
 
 const Pill: React.FC<{ label: string }> = ({ label }) => (
     <View style={styles.pill}>
-        <FormattedText style={{ color: WHITE, fontWeight: "600" }}>
+        <FormattedText style={{ color: ON_FILL, fontWeight: "600" }}>
             {label}
         </FormattedText>
     </View>
@@ -93,7 +91,7 @@ const styles = StyleSheet.create({
         marginTop: 8,
     },
     pill: {
-        backgroundColor: PILL_BACKGROUND,
+        backgroundColor: ON_FILL_SOFT,
         borderRadius: 14,
         paddingHorizontal: 12,
         paddingVertical: 4,

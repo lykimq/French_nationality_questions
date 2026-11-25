@@ -2,8 +2,8 @@ import React from "react";
 import { View, StyleSheet } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useTheme } from "../shared/contexts/ThemeContext";
-import { Card, FormattedText } from "../shared/components";
-import { getChapterAccent } from "../theme/chapterAccents";
+import { Card, FormattedText, IconCircle } from "../shared/components";
+import { useChapterAccent } from "../theme/AccentContext";
 
 const TITLE_SCALE = 1.1;
 const CAPTION_SCALE = 0.85;
@@ -25,8 +25,8 @@ const GroupCard: React.FC<GroupCardProps> = ({
     count,
     onPress,
 }) => {
-    const { theme, themeMode } = useTheme();
-    const { icon, fill, tint } = getChapterAccent(groupId, themeMode);
+    const { theme } = useTheme();
+    const { icon, fill, tint } = useChapterAccent(groupId);
     const countLabel = `${count} ${count === 1 ? "question" : "questions"}`;
 
     return (
@@ -38,9 +38,7 @@ const GroupCard: React.FC<GroupCardProps> = ({
                 { borderLeftWidth: EDGE_WIDTH, borderLeftColor: fill },
             ]}
         >
-            <View style={[styles.iconCircle, { backgroundColor: fill }]}>
-                <Ionicons name={icon} size={24} color="#FFFFFF" />
-            </View>
+            <IconCircle icon={icon} fill={fill} size={ICON_CIRCLE} />
             <View style={styles.content}>
                 <FormattedText
                     scale={TITLE_SCALE}
@@ -76,13 +74,6 @@ const styles = StyleSheet.create({
         alignItems: "center",
         gap: 12,
         marginBottom: 12,
-    },
-    iconCircle: {
-        width: ICON_CIRCLE,
-        height: ICON_CIRCLE,
-        borderRadius: ICON_CIRCLE / 2,
-        alignItems: "center",
-        justifyContent: "center",
     },
     content: {
         flex: 1,

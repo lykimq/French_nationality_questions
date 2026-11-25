@@ -15,6 +15,7 @@ A modern React Native / Expo mobile application designed to help you prepare for
 
 - **Search**: One search field that looks in questions and answers, an optional chapter filter, and recent searches (up to 50 results are shown). A full question id such as `l26_p5_63` finds that question; with a chapter selected, only that chapter is searched.
 - **Answers**: Shown as paragraphs and bullet lists; answers that list dates are bullet lists that start with the date.
+- **Chapter colors**: Each chapter, and the personal questions, has its own color and icon. The icon shows on the Home cards and the search results; the color also shows on the chapter header, the question screen and the search chips.
 - **Customization**: Light, dark or the device appearance, text size, line spacing, and a switch for the Google voice when cloud speech is configured.
 
 ### 🌐 Technical Excellence
@@ -68,7 +69,7 @@ A modern React Native / Expo mobile application designed to help you prepare for
 │   ├── search          # Search screen
 │   ├── settings        # User preferences and app info
 │   ├── shared          # Reusable components, hooks, contexts, and utils
-│   ├── theme           # Light and dark color palettes
+│   ├── theme           # Light and dark palettes, chapter colors and icons
 │   └── welcome         # Landing and chapter browsing screens
 ├── Makefile            # Project automation commands
 ├── App.tsx             # Application entry point

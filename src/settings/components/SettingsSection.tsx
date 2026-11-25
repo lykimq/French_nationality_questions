@@ -1,8 +1,7 @@
 import React from "react";
 import { StyleSheet, View } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
 import { useTheme } from "../../shared/contexts/ThemeContext";
-import { Card, FormattedText } from "../../shared/components";
+import { Card, FormattedText, IconCircle } from "../../shared/components";
 import type { IoniconName } from "../../types";
 
 const ICON_CIRCLE = 32;
@@ -26,9 +25,7 @@ const SettingsSection: React.FC<SettingsSectionProps> = ({
     return (
         <View style={styles.section}>
             <View style={styles.heading}>
-                <View style={[styles.iconCircle, { backgroundColor: color }]}>
-                    <Ionicons name={icon} size={18} color="#FFFFFF" />
-                </View>
+                <IconCircle icon={icon} fill={color} size={ICON_CIRCLE} />
                 <FormattedText
                     style={[styles.title, { color: theme.colors.text }]}
                 >
@@ -50,13 +47,6 @@ const styles = StyleSheet.create({
         alignItems: "center",
         gap: 10,
         marginBottom: 10,
-    },
-    iconCircle: {
-        width: ICON_CIRCLE,
-        height: ICON_CIRCLE,
-        borderRadius: ICON_CIRCLE / 2,
-        alignItems: "center",
-        justifyContent: "center",
     },
     title: {
         fontWeight: "700",

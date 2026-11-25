@@ -3,8 +3,8 @@ import { View, StyleSheet, ViewStyle } from "react-native";
 import FormattedText from "./FormattedText";
 import { useTheme } from "../contexts/ThemeContext";
 import { useAccent } from "../../theme/AccentContext";
+import { ON_FILL } from "../../theme/palette";
 
-const ON_FILL = "#FFFFFF";
 const TINT_BACKGROUND_ALPHA = "1F";
 
 export type QuestionNumberBadgeVariant = "list" | "modal";

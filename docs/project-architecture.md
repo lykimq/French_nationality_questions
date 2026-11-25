@@ -44,7 +44,7 @@ We follow a modular directory structure to keep the codebase maintainable and sc
 | `src/config`   | Global settings for Firebase, App Check and Sentry.                  |
 | `src/shared`   | The foundation: reusable UI, global contexts, hooks, and services.   |
 | `src/database` | SQLite schema, the seed that fills it, and the read queries.         |
-| `src/theme`    | The light and dark color palettes.                                   |
+| `src/theme`    | The light and dark palettes, and the color and icon of each chapter. |
 | `src/data`     | JSON question files the seed reads: livret 2026 and vie personnelle. |
 
 ---
@@ -105,3 +105,4 @@ One screen serves the Search tab, and the search bar on Home opens the same scre
 - **Offline Reliability**: Question data is bundled with the app and read from the local database.
 - **Performance**: Heavy use of `useMemo` and `useCallback` to prevent unnecessary re-renders in large question lists.
 - **Consistency**: Colors come from `src/theme/palette.ts`; buttons, cards, headers and segmented controls come from `src/shared/components/ui`.
+- **Chapter colors**: `src/theme/chapterAccents.ts` gives each chapter, and the personal questions, an icon, a fill color (the background behind white text) and a tint (the text or icon color on a card). A test checks that every chapter in the database has an entry, and that white text on the fill and the tint on the card each keep a contrast of at least 4.5 to 1 in light and dark mode.

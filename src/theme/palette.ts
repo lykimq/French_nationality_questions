@@ -33,3 +33,10 @@ const dark: ThemeColors = {
 };
 
 export const palettes: Record<ThemeMode, ThemeColors> = { light, dark };
+
+/** Text and icon color on a chapter fill or any other saturated fill. */
+export const ON_FILL = "#FFFFFF";
+/** Secondary text on a fill, such as a subtitle. */
+export const ON_FILL_MUTED = "rgba(255, 255, 255, 0.85)";
+/** A soft white layer on a fill, for pills and decorative circles. */
+export const ON_FILL_SOFT = "rgba(255, 255, 255, 0.18)";

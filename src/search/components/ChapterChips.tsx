@@ -4,11 +4,11 @@ import { useTheme } from "../../shared/contexts/ThemeContext";
 import { FormattedText } from "../../shared/components";
 import type { SearchChapter } from "../../shared/hooks";
 import { getChapterAccent } from "../../theme/chapterAccents";
+import { ON_FILL } from "../../theme/palette";
 
 const CHIP_TEXT_SCALE = 0.9;
 const CHIP_MAX_WIDTH = 240;
 const DOT_SIZE = 8;
-const ON_FILL = "#FFFFFF";
 
 interface ChapterChipsProps {
     chapters: readonly SearchChapter[];

@@ -3,8 +3,8 @@ import { StyleSheet, View } from "react-native";
 import { LinearGradient } from "expo-linear-gradient";
 import { Ionicons } from "@expo/vector-icons";
 import type { IoniconName } from "../../../types";
+import { ON_FILL, ON_FILL_SOFT } from "../../../theme/palette";
 
-const CIRCLE_COLOR = "rgba(255, 255, 255, 0.18)";
 const ICON_RATIO = 0.5;
 
 interface IllustrationProps {
@@ -55,7 +55,7 @@ const Illustration: React.FC<IllustrationProps> = ({
                 },
             ]}
         />
-        <Ionicons name={icon} size={size * ICON_RATIO} color="#FFFFFF" />
+        <Ionicons name={icon} size={size * ICON_RATIO} color={ON_FILL} />
     </LinearGradient>
 );
 
@@ -67,7 +67,7 @@ const styles = StyleSheet.create({
     },
     circle: {
         position: "absolute",
-        backgroundColor: CIRCLE_COLOR,
+        backgroundColor: ON_FILL_SOFT,
     },
 });
 

@@ -4,6 +4,7 @@ export { default as DataLoadingScreen } from "./DataLoadingScreen";
 export {
     Button,
     Card,
+    IconCircle,
     Illustration,
     LightStatusBar,
     ScreenHeader,

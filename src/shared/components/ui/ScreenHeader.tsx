@@ -5,10 +5,9 @@ import { useTheme } from "../../contexts/ThemeContext";
 import FormattedText from "../FormattedText";
 import Button from "./Button";
 import LightStatusBar from "./LightStatusBar";
+import { ON_FILL, ON_FILL_MUTED } from "../../../theme/palette";
 
 const TITLE_SCALE = 1.25;
-const ON_ACCENT = "#FFFFFF";
-const ON_ACCENT_MUTED = "rgba(255, 255, 255, 0.85)";
 
 interface ScreenHeaderProps {
     title: string;
@@ -25,8 +24,8 @@ const ScreenHeader: React.FC<ScreenHeaderProps> = ({
     accent,
 }) => {
     const { theme } = useTheme();
-    const titleColor = accent ? ON_ACCENT : theme.colors.text;
-    const subtitleColor = accent ? ON_ACCENT_MUTED : theme.colors.textMuted;
+    const titleColor = accent ? ON_FILL : theme.colors.text;
+    const subtitleColor = accent ? ON_FILL_MUTED : theme.colors.textMuted;
 
     return (
         <SafeAreaView
@@ -47,7 +46,7 @@ const ScreenHeader: React.FC<ScreenHeaderProps> = ({
                     <Button
                         variant="icon"
                         icon="arrow-back"
-                        color={accent ? ON_ACCENT : undefined}
+                        color={accent ? ON_FILL : undefined}
                         onPress={onBack}
                         accessibilityLabel="Retour"
                     />

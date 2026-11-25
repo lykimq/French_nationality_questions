@@ -2,9 +2,9 @@ import React from "react";
 import { StyleSheet, TouchableOpacity, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useTheme } from "../../shared/contexts/ThemeContext";
-import { FormattedText } from "../../shared/components";
+import { FormattedText, IconCircle } from "../../shared/components";
 import type { SearchResultQuestion } from "../../shared/hooks/useQuestionSearch";
-import { getChapterAccent } from "../../theme/chapterAccents";
+import { useChapterAccent } from "../../theme/AccentContext";
 
 const LABEL_SCALE = 0.85;
 const ICON_CIRCLE = 40;
@@ -15,8 +15,8 @@ interface SearchResultRowProps {
 }
 
 const SearchResultRow: React.FC<SearchResultRowProps> = ({ item, onPress }) => {
-    const { theme, themeMode } = useTheme();
-    const { icon, fill, tint } = getChapterAccent(item.groupId, themeMode);
+    const { theme } = useTheme();
+    const { icon, fill, tint } = useChapterAccent(item.groupId);
 
     return (
         <TouchableOpacity
@@ -24,9 +24,7 @@ const SearchResultRow: React.FC<SearchResultRowProps> = ({ item, onPress }) => {
             onPress={() => onPress(item)}
             activeOpacity={0.7}
         >
-            <View style={[styles.iconCircle, { backgroundColor: fill }]}>
-                <Ionicons name={icon} size={20} color="#FFFFFF" />
-            </View>
+            <IconCircle icon={icon} fill={fill} size={ICON_CIRCLE} />
             <View style={styles.text}>
                 <FormattedText
                     scale={LABEL_SCALE}
@@ -58,13 +56,6 @@ const styles = StyleSheet.create({
         gap: 12,
         paddingVertical: 14,
         borderBottomWidth: StyleSheet.hairlineWidth,
-    },
-    iconCircle: {
-        width: ICON_CIRCLE,
-        height: ICON_CIRCLE,
-        borderRadius: ICON_CIRCLE / 2,
-        alignItems: "center",
-        justifyContent: "center",
     },
     text: {
         flex: 1,
