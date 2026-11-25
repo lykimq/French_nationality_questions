@@ -1,0 +1,703 @@
+{
+    "sections": {
+        "partie_1.I": {
+            "keywords": [
+                "devise",
+                "liberté, égalité, fraternité",
+                "fronton",
+                "bâtiments publics",
+                "vivre ensemble"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_1",
+                    "question": "Quelle est la devise de la France ?",
+                    "explanation": "« Liberté, égalité, fraternité ». Elle consacre les valeurs fondatrices de la République française, repères communs pour le vivre ensemble.",
+                    "page_start": 6,
+                    "page_end": 6
+                },
+                {
+                    "id": "l26_p1_2",
+                    "question": "Où la devise de la République est-elle inscrite ?",
+                    "explanation": "Sur le fronton des bâtiments publics (préfectures, mairies...).",
+                    "page_start": 6,
+                    "page_end": 6
+                }
+            ]
+        },
+        "partie_1.I.A": {
+            "keywords": [
+                "liberté",
+                "Déclaration des droits de l'homme et du citoyen",
+                "article 4",
+                "autrui",
+                "libres"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_3",
+                    "question": "Que signifie la liberté, valeur de la devise républicaine ?",
+                    "explanation": "Les femmes et les hommes sont libres dans leurs choix, leurs opinions et leur manière de penser, de s'exprimer et de vivre.",
+                    "page_start": 6,
+                    "page_end": 6
+                },
+                {
+                    "id": "l26_p1_4",
+                    "question": "Comment l'article 4 de la Déclaration des droits de l'homme et du citoyen de 1789 définit-il la liberté ?",
+                    "explanation": "« La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui » : on peut faire tout ce qui ne gêne pas les autres, dans ce que définit la loi.",
+                    "page_start": 6,
+                    "page_end": 6
+                },
+                {
+                    "id": "l26_p1_5",
+                    "question": "Les libertés sont-elles les mêmes pour tous les citoyens ?",
+                    "explanation": "Oui, les libertés sont les mêmes pour l'ensemble des citoyens, dans le respect des lois.",
+                    "page_start": 6,
+                    "page_end": 6
+                }
+            ]
+        },
+        "partie_1.I.B": {
+            "keywords": [
+                "égalité",
+                "article 1er de la Constitution",
+                "égalité entre les femmes et les hommes",
+                "discrimination",
+                "sexisme",
+                "racisme",
+                "antisémitisme",
+                "anti-LGBT+",
+                "employeur"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_6",
+                    "question": "Quel texte fait de l'égalité un principe fondamental de la République française ?",
+                    "explanation": "L'article 1er de la Constitution de 1958.",
+                    "page_start": 6,
+                    "page_end": 6
+                },
+                {
+                    "id": "l26_p1_7",
+                    "question": "Les citoyens ont-ils les mêmes droits quels que soient leur sexe, leur origine ou leur religion ?",
+                    "explanation": "Oui. Tous les citoyens ont les mêmes droits quel que soit leur sexe, leur origine, leur religion, leurs opinions ou leur orientation sexuelle (article 1er de la DDHC).",
+                    "page_start": 6,
+                    "page_end": 6
+                },
+                {
+                    "id": "l26_p1_8",
+                    "question": "Depuis quand l'égalité entre les femmes et les hommes est-elle inscrite dans le préambule de la Constitution ?",
+                    "explanation": "Depuis 1946. Elle s'applique dans tous les domaines : travail, santé, éducation...",
+                    "page_start": 6,
+                    "page_end": 6
+                },
+                {
+                    "id": "l26_p1_9",
+                    "question": "Qu'est-ce qu'une discrimination ?",
+                    "explanation": "C'est le fait de traiter différemment une personne par rapport à une autre, dans une situation comparable (logement, travail, loisirs...), en raison de son origine, de son sexe, de son orientation sexuelle, de son opinion politique, de son âge, de ses convictions religieuses, de son apparence physique... Les discriminations sont punies par la loi.",
+                    "page_start": 6,
+                    "page_end": 6
+                },
+                {
+                    "id": "l26_p1_10",
+                    "question": "Contre quelles formes de discrimination et de haine l'État lutte-t-il activement ?",
+                    "explanation": "Le sexisme, le racisme, l'antisémitisme, la discrimination sur critère religieux, et la haine et la discrimination anti-LGBT+.",
+                    "page_start": 7,
+                    "page_end": 7
+                },
+                {
+                    "id": "l26_p1_11",
+                    "question": "Qu'est-ce que l'antisémitisme ?",
+                    "explanation": "Une forme spécifique de racisme et de haine dirigée contre les Juifs, fondée sur des préjugés, des stéréotypes et des discriminations.",
+                    "page_start": 7,
+                    "page_end": 7
+                },
+                {
+                    "id": "l26_p1_12",
+                    "question": "Qu'est-ce que le sexisme ?",
+                    "explanation": "Un traitement dénigrant envers une autre personne en raison de son sexe.",
+                    "page_start": 7,
+                    "page_end": 7
+                },
+                {
+                    "id": "l26_p1_13",
+                    "question": "Sur quoi doit être fondée la décision d'un employeur pour une embauche ou une promotion ?",
+                    "explanation": "Sur des raisons professionnelles et non personnelles.",
+                    "page_start": 7,
+                    "page_end": 7
+                }
+            ]
+        },
+        "partie_1.I.C": {
+            "keywords": [
+                "fraternité",
+                "solidarité",
+                "Sécurité sociale",
+                "obligations fiscales",
+                "défense de la Nation",
+                "intergénérationnelle",
+                "retraites",
+                "associations humanitaires"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_14",
+                    "question": "Sur quoi repose la fraternité républicaine ?",
+                    "explanation": "Sur la capacité à voir en l'autre un semblable malgré les différences. Elle est civique et non basée sur l'origine ou la religion. La France est fondée sur la volonté des citoyens de vivre ensemble, qui se traduit par la fraternité entre tous.",
+                    "page_start": 7,
+                    "page_end": 7
+                },
+                {
+                    "id": "l26_p1_15",
+                    "question": "Quelles formes prend la solidarité qu'implique la fraternité ?",
+                    "explanation": "Une solidarité collective (la Nation assure aux individus une protection, comme la Sécurité sociale) et une solidarité intergénérationnelle (le soutien entre différentes générations).",
+                    "page_start": 7,
+                    "page_end": 7
+                },
+                {
+                    "id": "l26_p1_16",
+                    "question": "Pourquoi remplir ses obligations fiscales est-il un acte solidaire ?",
+                    "explanation": "Parce que cela permet de financer les services publics au bénéfice de tous.",
+                    "page_start": 7,
+                    "page_end": 7
+                },
+                {
+                    "id": "l26_p1_17",
+                    "question": "Que demande le principe de solidarité à chaque citoyen français en cas de nécessité ?",
+                    "explanation": "De participer à la défense de la Nation.",
+                    "page_start": 7,
+                    "page_end": 7
+                },
+                {
+                    "id": "l26_p1_18",
+                    "question": "Donnez un exemple de solidarité intergénérationnelle.",
+                    "explanation": "En cotisant, chaque salarié contribue aux versements des retraites.",
+                    "page_start": 7,
+                    "page_end": 7
+                },
+                {
+                    "id": "l26_p1_19",
+                    "question": "Donnez des exemples de participation citoyenne qui mettent en œuvre la solidarité et la fraternité.",
+                    "explanation": "L'organisation de collectes au profit d'associations humanitaires ou l'engagement dans une association de quartier.",
+                    "page_start": 7,
+                    "page_end": 7
+                },
+                {
+                    "id": "l26_p1_20",
+                    "question": "À quoi contribue la fraternité ?",
+                    "explanation": "À la réduction des inégalités, notamment sociales.",
+                    "page_start": 7,
+                    "page_end": 7
+                }
+            ]
+        },
+        "partie_1.I.D": {
+            "keywords": [
+                "fête nationale",
+                "14 juillet",
+                "Bastille",
+                "Fête de la Fédération",
+                "La Marseillaise",
+                "Rouget de Lisle",
+                "langue officielle",
+                "Marianne",
+                "bonnet phrygien",
+                "drapeau tricolore",
+                "coq"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_21",
+                    "question": "Quels sont les symboles de la France ?",
+                    "explanation": "La fête nationale (14 juillet), l'hymne national (La Marseillaise), la langue officielle (le français), Marianne, le drapeau tricolore et le coq.",
+                    "page_start": 8,
+                    "page_end": 8
+                },
+                {
+                    "id": "l26_p1_22",
+                    "question": "Quelle est la date de la fête nationale et que commémore-t-elle ?",
+                    "explanation": "Le 14 juillet, jour de fête nationale depuis 1880. Il commémore la prise de la Bastille le 14 juillet 1789 et la Fête de la Fédération le 14 juillet 1790.",
+                    "page_start": 8,
+                    "page_end": 8
+                },
+                {
+                    "id": "l26_p1_23",
+                    "question": "Que s'est-il passé le 14 juillet 1789 ?",
+                    "explanation": "Le peuple de Paris a pris la Bastille, une prison royale, ce qui marque le début de la Révolution française.",
+                    "page_start": 8,
+                    "page_end": 8
+                },
+                {
+                    "id": "l26_p1_24",
+                    "question": "Quel est l'hymne national français et qui l'a écrit ?",
+                    "explanation": "La Marseillaise, écrite en 1792 par Rouget de Lisle. Elle est étudiée par les enfants à l'école primaire.",
+                    "page_start": 8,
+                    "page_end": 8
+                },
+                {
+                    "id": "l26_p1_25",
+                    "question": "Quelle est la langue officielle de la République ?",
+                    "explanation": "Le français.",
+                    "page_start": 8,
+                    "page_end": 8
+                },
+                {
+                    "id": "l26_p1_26",
+                    "question": "Qui est Marianne ?",
+                    "explanation": "Une femme portant un bonnet phrygien (symbole de la liberté), devenue le symbole de la République. Elle apparaît sur les documents de l'administration ; sa statue, placée dans toutes les mairies, rappelle la Révolution française.",
+                    "page_start": 8,
+                    "page_end": 8
+                },
+                {
+                    "id": "l26_p1_27",
+                    "question": "Quelles sont les couleurs du drapeau français et depuis quand est-il le drapeau officiel ?",
+                    "explanation": "Bleu, blanc, rouge. Créé pendant la Révolution, il est devenu le drapeau officiel de la France en 1794, sauf pendant la Restauration (1814-1830).",
+                    "page_start": 8,
+                    "page_end": 8
+                },
+                {
+                    "id": "l26_p1_28",
+                    "question": "Que représente le coq ?",
+                    "explanation": "La fierté, le courage et la vigilance. Il n'a pas de statut officiel selon la Constitution, mais il est utilisé depuis l'Antiquité et largement reconnu comme un symbole national.",
+                    "page_start": 8,
+                    "page_end": 8
+                },
+                {
+                    "id": "l26_p1_29",
+                    "question": "Quel est le refrain de La Marseillaise ?",
+                    "explanation": "« Aux armes, citoyens, / Formez vos bataillons, / Marchons, marchons ! / Qu'un sang impur / Abreuve nos sillons ! »",
+                    "page_start": 9,
+                    "page_end": 9
+                },
+                {
+                    "id": "l26_p1_30",
+                    "question": "Quels sont les premiers vers de La Marseillaise ?",
+                    "explanation": "« Allons enfants de la Patrie, / Le jour de gloire est arrivé ! »",
+                    "page_start": 9,
+                    "page_end": 9
+                }
+            ]
+        },
+        "partie_1.II": {
+            "keywords": [
+                "principes de la République",
+                "Constitution du 4 octobre 1958",
+                "indivisible, laïque, démocratique et sociale",
+                "État de droit",
+                "hiérarchie des normes"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_31",
+                    "question": "Quels sont les principes de la République inscrits à l'article 1er de la Constitution ?",
+                    "explanation": "« La France est une République indivisible, laïque, démocratique et sociale » (article 1er de la Constitution du 4 octobre 1958).",
+                    "page_start": 10,
+                    "page_end": 10
+                },
+                {
+                    "id": "l26_p1_32",
+                    "question": "Qu'est-ce que la Constitution ?",
+                    "explanation": "L'acte fondateur d'un État : un ensemble de règles fondamentales qui définissent comment le pays est organisé et dirigé.",
+                    "page_start": 10,
+                    "page_end": 10
+                },
+                {
+                    "id": "l26_p1_33",
+                    "question": "Où se situe la Constitution dans la hiérarchie des normes ?",
+                    "explanation": "Dans un État de droit, elle se situe tout en haut de la hiérarchie des normes : elle est au-dessus de toutes les lois.",
+                    "page_start": 10,
+                    "page_end": 10
+                },
+                {
+                    "id": "l26_p1_34",
+                    "question": "Que fixe la Constitution en France ?",
+                    "explanation": "Les droits et libertés des citoyens, le partage des pouvoirs (le gouvernement, le Parlement et les tribunaux) et l'encadrement de leur fonctionnement.",
+                    "page_start": 10,
+                    "page_end": 10
+                }
+            ]
+        },
+        "partie_1.II.A": {
+            "keywords": [
+                "représentants élus",
+                "référendums",
+                "outre-mer",
+                "unité de la République",
+                "langue officielle"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_35",
+                    "question": "Que signifie que la République est indivisible ?",
+                    "explanation": "Aucun individu ou groupe ne peut décider à la place de l'ensemble des Français. Les décisions sont prises par les représentants élus par le peuple ou par le peuple lui-même lors de référendums.",
+                    "page_start": 10,
+                    "page_end": 10
+                },
+                {
+                    "id": "l26_p1_36",
+                    "question": "Qu'appelle-t-on l'unité de la République ?",
+                    "explanation": "Tous les Français, partout dans le pays, métropole et outre-mer, sont soumis aux mêmes lois et ont les mêmes droits et devoirs.",
+                    "page_start": 10,
+                    "page_end": 10
+                },
+                {
+                    "id": "l26_p1_37",
+                    "question": "Combien la France a-t-elle de langues officielles ?",
+                    "explanation": "Une seule : le français.",
+                    "page_start": 10,
+                    "page_end": 10
+                }
+            ]
+        },
+        "partie_1.II.B": {
+            "keywords": [
+                "laïcité",
+                "9 décembre",
+                "liberté de conscience",
+                "article 10",
+                "ordre public",
+                "libre exercice des cultes",
+                "neutralité de l'État",
+                "athée",
+                "agnostique"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_38",
+                    "question": "Quel jour la laïcité est-elle officiellement célébrée en France ?",
+                    "explanation": "Le 9 décembre. La laïcité est un principe essentiel de la République, de valeur constitutionnelle.",
+                    "page_start": 10,
+                    "page_end": 10
+                },
+                {
+                    "id": "l26_p1_39",
+                    "question": "Qu'est-ce que la liberté de conscience garantie par la laïcité ?",
+                    "explanation": "Chaque personne est libre d'avoir ou de ne pas avoir de religion, d'en changer (droit de se convertir) ou de ne plus en avoir.",
+                    "page_start": 10,
+                    "page_end": 10
+                },
+                {
+                    "id": "l26_p1_40",
+                    "question": "Dans quelles limites peut-on manifester ses croyances et pratiquer sa religion ?",
+                    "explanation": "Dans les limites du respect de l'ordre public, comme le mentionne l'article 10 de la Déclaration des droits de l'homme et du citoyen de 1789.",
+                    "page_start": 10,
+                    "page_end": 10
+                },
+                {
+                    "id": "l26_p1_41",
+                    "question": "Que garantit la laïcité et qu'impose-t-elle à l'État ?",
+                    "explanation": "Elle garantit la liberté de conscience, le libre exercice des cultes et le respect de toutes les croyances. Elle impose la neutralité de l'État.",
+                    "page_start": 10,
+                    "page_end": 10
+                },
+                {
+                    "id": "l26_p1_42",
+                    "question": "Quelle est la différence entre une personne athée et une personne agnostique ?",
+                    "explanation": "Une personne athée ne croit en aucune religion ; une personne agnostique est sceptique vis-à-vis de la religion.",
+                    "page_start": 10,
+                    "page_end": 10
+                }
+            ]
+        },
+        "partie_1.II.B.1": {
+            "keywords": [
+                "loi de 1905",
+                "séparation des Églises et de l'État",
+                "édifice religieux",
+                "Alsace",
+                "Moselle",
+                "monument religieux",
+                "neutralité de l'État"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_43",
+                    "question": "Quelle loi sépare les Églises et l'État ?",
+                    "explanation": "La loi de 1905 sur la séparation des Églises et de l'État.",
+                    "page_start": 11,
+                    "page_end": 11
+                },
+                {
+                    "id": "l26_p1_44",
+                    "question": "L'État peut-il financer la construction d'un édifice religieux ou payer un personnel religieux ?",
+                    "explanation": "Non. L'État ne soutient aucune organisation religieuse et n'est pas impliqué dans leur fonctionnement interne. Il y a quelques exceptions, comme en Alsace et en Moselle, où l'État, en raison de l'Histoire, a des accords spéciaux avec certaines religions.",
+                    "page_start": 11,
+                    "page_end": 11
+                },
+                {
+                    "id": "l26_p1_45",
+                    "question": "L'État peut-il financer la restauration d'un monument religieux ?",
+                    "explanation": "Oui, s'il s'agit d'un monument religieux classé au patrimoine.",
+                    "page_start": 11,
+                    "page_end": 11
+                },
+                {
+                    "id": "l26_p1_46",
+                    "question": "Qu'est-ce que la neutralité de l'État ?",
+                    "explanation": "L'État, les collectivités territoriales et les services publics sont neutres vis-à-vis des religions : tous les citoyens sont traités de la même manière par l'administration et les services publics, quelles que soient leur religion ou leurs convictions.",
+                    "page_start": 11,
+                    "page_end": 11
+                }
+            ]
+        },
+        "partie_1.II.B.2": {
+            "keywords": [
+                "prosélytisme",
+                "violence",
+                "services publics",
+                "tracts",
+                "ordre public"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_47",
+                    "question": "Qu'est-ce que le prosélytisme religieux ?",
+                    "explanation": "Le fait de vouloir convaincre quelqu'un d'adopter sa religion ou ses idées religieuses.",
+                    "page_start": 11,
+                    "page_end": 11
+                },
+                {
+                    "id": "l26_p1_48",
+                    "question": "Le prosélytisme est-il autorisé en France ?",
+                    "explanation": "Oui, à condition de ne pas forcer quelqu'un à croire en une religion contre son gré par la violence, la menace ou la pression. Il est interdit dans les services publics, en application du principe de neutralité de l'État.",
+                    "page_start": 11,
+                    "page_end": 11
+                },
+                {
+                    "id": "l26_p1_49",
+                    "question": "Peut-on distribuer des tracts sur une religion dans la rue ?",
+                    "explanation": "Oui, tant que cela ne trouble pas l'ordre public.",
+                    "page_start": 11,
+                    "page_end": 11
+                }
+            ]
+        },
+        "partie_1.II.B.3": {
+            "keywords": [
+                "blasphème",
+                "caricature",
+                "liberté d'expression",
+                "diffamation",
+                "haine raciale",
+                "négationnisme",
+                "Shoah"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_50",
+                    "question": "Qu'est-ce que le blasphème ?",
+                    "explanation": "Une parole ou un discours qui insulte la divinité, la religion ou ce qui est considéré comme respectable ou sacré.",
+                    "page_start": 11,
+                    "page_end": 11
+                },
+                {
+                    "id": "l26_p1_51",
+                    "question": "Le blasphème est-il un délit en France ?",
+                    "explanation": "Non. Chacun a le droit de critiquer ou de se moquer d'une religion et de s'exprimer librement, y compris par la caricature. Personne ne peut être puni pour avoir critiqué une religion ou insulté une divinité : c'est la liberté d'expression.",
+                    "page_start": 11,
+                    "page_end": 11
+                },
+                {
+                    "id": "l26_p1_52",
+                    "question": "Quelles sont les limites de la liberté d'expression ?",
+                    "explanation": "La diffamation et les injures publiques ; l'encouragement à commettre certains crimes ou délits contre une religion ; l'incitation à la haine raciale, ethnique ou religieuse ; l'utilisation de la religion pour justifier des crimes de guerre ou du terrorisme ; l'incitation à discriminer ; la remise en cause de crimes contre l'humanité, dont le négationnisme. Ces limites ne concernent pas le blasphème.",
+                    "page_start": 12,
+                    "page_end": 12
+                },
+                {
+                    "id": "l26_p1_53",
+                    "question": "Qu'est-ce que la diffamation ?",
+                    "explanation": "Dire des choses fausses sur quelqu'un pour lui nuire. C'est une limite à la liberté d'expression.",
+                    "page_start": 12,
+                    "page_end": 12
+                },
+                {
+                    "id": "l26_p1_54",
+                    "question": "Qu'est-ce que le négationnisme ?",
+                    "explanation": "Nier l'existence de la Shoah. C'est une remise en cause de crimes contre l'humanité, interdite au titre des limites de la liberté d'expression.",
+                    "page_start": 12,
+                    "page_end": 12
+                }
+            ]
+        },
+        "partie_1.II.B.4": {
+            "keywords": [
+                "espace public",
+                "signes religieux",
+                "loi du 11 octobre 2010",
+                "dissimulation du visage",
+                "prières de rue",
+                "services publics",
+                "usagers",
+                "agents publics",
+                "salariés",
+                "règlement intérieur",
+                "fête religieuse",
+                "Charte de la laïcité à l'École",
+                "loi du 15 mars 2004",
+                "ostensible"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_55",
+                    "question": "Peut-on montrer sa religion dans l'espace public ?",
+                    "explanation": "Oui. Dans les rues, parcs et jardins publics, marchés, transports..., une personne peut porter des signes religieux (voile, kippa, croix, turban...), participer à des célébrations ou rassemblements religieux et exprimer ses convictions, dans le respect de l'ordre public.",
+                    "page_start": 12,
+                    "page_end": 12
+                },
+                {
+                    "id": "l26_p1_56",
+                    "question": "Qu'interdit la loi du 11 octobre 2010 ?",
+                    "explanation": "La dissimulation du visage dans l'espace public (cagoule, masque, voile intégral...). Cette loi vise à protéger l'ordre public.",
+                    "page_start": 12,
+                    "page_end": 12
+                },
+                {
+                    "id": "l26_p1_57",
+                    "question": "Une manifestation religieuse dans l'espace public peut-elle être interdite ?",
+                    "explanation": "Oui. Pour éviter des troubles à l'ordre public, elle peut être soumise à autorisation, encadrée ou interdite (exemple : prières de rue).",
+                    "page_start": 12,
+                    "page_end": 12
+                },
+                {
+                    "id": "l26_p1_58",
+                    "question": "Une personne qui travaille dans un service public peut-elle montrer sa religion pendant son travail ?",
+                    "explanation": "Non. Les agents publics (hôpitaux, écoles, mairies...) doivent rester neutres : ils ne peuvent pas porter de signes religieux ni pratiquer leur religion au travail. C'est l'une des conditions d'un traitement équitable des usagers.",
+                    "page_start": 12,
+                    "page_end": 13
+                },
+                {
+                    "id": "l26_p1_59",
+                    "question": "Peut-on exposer un emblème religieux dans les bureaux d'un service public ?",
+                    "explanation": "Non. Aucun signe ou emblème religieux, politique ou philosophique ne doit être exposé dans les bureaux, aux guichets ou dans les espaces communs des services publics.",
+                    "page_start": 12,
+                    "page_end": 12
+                },
+                {
+                    "id": "l26_p1_60",
+                    "question": "Un usager peut-il porter un signe religieux dans un service public ?",
+                    "explanation": "Oui, la neutralité ne s'impose pas aux usagers, à condition de respecter les règles de fonctionnement du service. On ne peut pas exiger une adaptation du service public au nom d'une religion.",
+                    "page_start": 12,
+                    "page_end": 12
+                },
+                {
+                    "id": "l26_p1_61",
+                    "question": "Un salarié d'une entreprise privée peut-il porter un signe religieux au travail ?",
+                    "explanation": "Oui, sauf si cela perturbe le bon fonctionnement de l'entreprise ou pour des raisons de sécurité. L'employeur peut fixer des limites dans le règlement intérieur si elles sont justifiées par la nature des tâches confiées au salarié.",
+                    "page_start": 13,
+                    "page_end": 13
+                },
+                {
+                    "id": "l26_p1_62",
+                    "question": "Peut-on demander une absence à son employeur pour une fête religieuse ?",
+                    "explanation": "Oui, un salarié ou un agent public peut solliciter une autorisation d'absence. L'employeur peut refuser à condition que ce ne soit pas discriminatoire, notamment en raison du règlement intérieur ou des nécessités de service.",
+                    "page_start": 13,
+                    "page_end": 13
+                },
+                {
+                    "id": "l26_p1_63",
+                    "question": "Pourquoi applique-t-on la laïcité dans les écoles publiques ?",
+                    "explanation": "Pour garantir la liberté de conscience des élèves, en leur permettant de penser librement et de se construire leurs opinions, à l'abri des pressions et des influences. Les établissements et les personnels de l'Éducation nationale sont neutres vis-à-vis des religions.",
+                    "page_start": 13,
+                    "page_end": 13
+                },
+                {
+                    "id": "l26_p1_64",
+                    "question": "Qu'est-ce que la Charte de la laïcité à l'École ?",
+                    "explanation": "Elle liste l'ensemble des règles qui garantissent l'application de la laïcité dans les écoles. Elle s'adresse à tous les personnels de l'établissement, aux élèves et aux parents d'élèves.",
+                    "page_start": 13,
+                    "page_end": 13
+                },
+                {
+                    "id": "l26_p1_65",
+                    "question": "Un élève peut-il porter un signe religieux à l'école publique ?",
+                    "explanation": "La loi du 15 mars 2004 interdit de porter un signe ou un vêtement qui montre sa religion de manière ostensible, c'est-à-dire que l'on voit immédiatement. Les signes discrets sont autorisés.",
+                    "page_start": 13,
+                    "page_end": 13
+                },
+                {
+                    "id": "l26_p1_66",
+                    "question": "Peut-on refuser un enseignement du programme scolaire en raison de sa religion ?",
+                    "explanation": "Non, il n'est pas possible de refuser, en raison de sa religion, une règle de fonctionnement ou un enseignement du programme scolaire.",
+                    "page_start": 13,
+                    "page_end": 13
+                }
+            ]
+        },
+        "partie_1.II.C": {
+            "keywords": [
+                "démocratie",
+                "souveraineté nationale",
+                "article 3",
+                "référendum",
+                "suffrage universel direct",
+                "suffrage universel indirect",
+                "18 ans",
+                "majorité civile"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_67",
+                    "question": "À qui appartient la souveraineté nationale ?",
+                    "explanation": "Au peuple : « La souveraineté nationale appartient au peuple qui l'exerce par ses représentants et par la voie du référendum » (article 3 de la Constitution de 1958).",
+                    "page_start": 14,
+                    "page_end": 14
+                },
+                {
+                    "id": "l26_p1_68",
+                    "question": "Qu'est-ce qu'une République ?",
+                    "explanation": "Un régime politique dans lequel les dirigeants sont élus et gouvernent au nom du peuple.",
+                    "page_start": 14,
+                    "page_end": 14
+                },
+                {
+                    "id": "l26_p1_69",
+                    "question": "Quels élus sont choisis au suffrage universel ?",
+                    "explanation": "Le Président de la République, les parlementaires, les maires, les représentants des régions, des départements et des communes, élus au suffrage universel direct ou indirect.",
+                    "page_start": 14,
+                    "page_end": 14
+                },
+                {
+                    "id": "l26_p1_70",
+                    "question": "Qui a le droit de voter et de se présenter aux élections ?",
+                    "explanation": "Tous les citoyens, hommes et femmes, ayant au moins 18 ans (majorité civile) et disposant de leurs droits civils et politiques, dans les conditions fixées par la loi.",
+                    "page_start": 14,
+                    "page_end": 14
+                },
+                {
+                    "id": "l26_p1_71",
+                    "question": "Quelle est la différence entre le suffrage universel direct et le suffrage universel indirect ?",
+                    "explanation": "Au suffrage direct, les citoyens votent directement pour élire leurs représentants. Au suffrage indirect, des personnes élues par les citoyens élisent à leur tour les représentants.",
+                    "page_start": 14,
+                    "page_end": 14
+                }
+            ]
+        },
+        "partie_1.II.D": {
+            "keywords": [
+                "caractère social",
+                "égalité des chances",
+                "école gratuite",
+                "logement social",
+                "revenu de solidarité active",
+                "Sécurité sociale"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p1_72",
+                    "question": "D'où vient le caractère social de la République ?",
+                    "explanation": "C'est une conséquence du principe d'égalité : « Les hommes naissent et demeurent libres et égaux en droits » (article 1er de la Déclaration des droits de l'homme et du citoyen de 1789).",
+                    "page_start": 14,
+                    "page_end": 14
+                },
+                {
+                    "id": "l26_p1_73",
+                    "question": "Dans quels domaines l'État intervient-il pour favoriser l'égalité des chances ?",
+                    "explanation": "L'éducation (école gratuite), le logement (politique de logement social), l'emploi (revenu de solidarité active et aide au retour à l'emploi) et la santé (Sécurité sociale). Il contribue ainsi à améliorer la condition des plus démunis ou fragiles.",
+                    "page_start": 14,
+                    "page_end": 14
+                }
+            ]
+        }
+    }
+}
