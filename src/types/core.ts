@@ -22,10 +22,3 @@ export interface CategorizableEntity {
     readonly categoryId?: string;
     readonly categoryTitle?: string;
 }
-
-// Timestamped entity - for entities with time tracking
-export interface TimestampedEntity {
-    readonly createdAt?: Date;
-    readonly updatedAt?: Date;
-    readonly lastAccessed?: Date;
-}

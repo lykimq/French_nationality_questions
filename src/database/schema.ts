@@ -1,7 +1,7 @@
 /**
  * SQLite schema DDL.
- * Increment SCHEMA_VERSION whenever tables are altered so the migration
- * runner in db.ts can apply the right up-migrations.
+ * Increment SCHEMA_VERSION whenever tables are altered and extend
+ * schemaUpgradeSql with the steps from the previous version.
  */
 
 export const SCHEMA_VERSION = 2;
@@ -134,17 +134,27 @@ export const CREATE_META_TABLE_SQL = `CREATE TABLE IF NOT EXISTS db_meta (
     value TEXT NOT NULL
 )`;
 
-/** Initial metadata rows inserted once. */
-export const INITIAL_META_SQL = `
+/** Seed metadata rows inserted once; schema_version is set by the upgrade. */
+const INITIAL_META_SQL = `
     INSERT OR IGNORE INTO db_meta (key, value) VALUES
-        ('schema_version', '${SCHEMA_VERSION}'),
         ('seeded_at',      ''),
         ('seed_version',   '0')
 `;
 
+export const SELECT_SCHEMA_VERSION_SQL =
+    "SELECT value FROM db_meta WHERE key = 'schema_version'";
+
+/** Returns the version in a schema_version row; no row means a new database. */
+export const storedSchemaVersion = (
+    row: { value: string } | null | undefined
+): number => (row ? Number(row.value) : 0);
+
+/** Databases below this version have content tables of an older shape. */
+const CONTENT_TABLES_VERSION = 2;
+
 /**
  * Returns the statements that bring a database at `storedVersion` to
- * SCHEMA_VERSION; 0 means a new database. Run after CREATE_META_TABLE_SQL.
+ * SCHEMA_VERSION. Run after CREATE_META_TABLE_SQL.
  */
 export const schemaUpgradeSql = (storedVersion: number): readonly string[] => {
     if (
@@ -156,16 +166,19 @@ export const schemaUpgradeSql = (storedVersion: number): readonly string[] => {
             `Stored schema version ${storedVersion} is not between 0 and ${SCHEMA_VERSION}`
         );
     }
-    const rebuildContent = storedVersion > 0 && storedVersion < 2;
-    return [
-        ...(rebuildContent
-            ? [
-                  ...DROP_CONTENT_TABLES_SQL,
-                  "UPDATE db_meta SET value = '' WHERE key = 'seeded_at'",
-              ]
-            : []),
+    if (storedVersion === SCHEMA_VERSION) return [];
+
+    const statements: string[] = [];
+    if (storedVersion > 0 && storedVersion < CONTENT_TABLES_VERSION) {
+        statements.push(
+            ...DROP_CONTENT_TABLES_SQL,
+            "UPDATE db_meta SET value = '' WHERE key = 'seeded_at'"
+        );
+    }
+    statements.push(
         ...CREATE_TABLES_SQL,
         INITIAL_META_SQL,
-        `UPDATE db_meta SET value = '${SCHEMA_VERSION}' WHERE key = 'schema_version'`,
-    ];
+        `INSERT OR REPLACE INTO db_meta (key, value) VALUES ('schema_version', '${SCHEMA_VERSION}')`
+    );
+    return statements;
 };

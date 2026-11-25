@@ -11,13 +11,6 @@ export interface Question
     readonly explanation?: string;
 }
 
-// Test question type
-export type TestQuestion = Question &
-    CategorizableEntity & {
-        readonly categoryId: string;
-        readonly categoryTitle: string;
-    };
-
 // Home stack navigation parameters
 export type HomeStackParamList = Readonly<{
     Home: undefined;

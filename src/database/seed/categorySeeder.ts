@@ -1,8 +1,8 @@
 /**
  * Category & sub-category seeder.
  *
- * Inserts the five canonical civic exam categories and all sub-categories
- * derived from the New Livret granularity.
+ * Inserts the five canonical categories and the sub-categories that the
+ * New Livret files map to.
  *
  * All inserts are INSERT OR IGNORE — safe to call multiple times.
  */
@@ -13,7 +13,7 @@ import { createLogger } from "../../shared/utils/logger";
 const logger = createLogger("CategorySeeder");
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Canonical category definitions (the five civic exam themes)
+// Canonical category definitions (the five themes)
 // ─────────────────────────────────────────────────────────────────────────────
 
 export const CANONICAL_CATEGORIES = [
@@ -66,18 +66,6 @@ export const CANONICAL_CATEGORIES = [
 export const CANONICAL_SUB_CATEGORIES = [
     // ── principes_et_valeurs ──────────────────────────────────────────────
     {
-        id: "devise_symboles",
-        category_id: "principes_et_valeurs",
-        title: "Devise et symboles de la République",
-        sort_order: 1,
-    },
-    {
-        id: "laicite",
-        category_id: "principes_et_valeurs",
-        title: "Laïcité",
-        sort_order: 2,
-    },
-    {
         id: "valeurs_republicaines",
         category_id: "principes_et_valeurs",
         title: "Valeurs républicaines",
@@ -92,22 +80,10 @@ export const CANONICAL_SUB_CATEGORIES = [
         sort_order: 1,
     },
     {
-        id: "organisation_republique",
-        category_id: "system_et_politique",
-        title: "Organisation de la République",
-        sort_order: 2,
-    },
-    {
         id: "administration_locale",
         category_id: "system_et_politique",
         title: "Administration locale et territoriale",
         sort_order: 3,
-    },
-    {
-        id: "institutions_europeennes",
-        category_id: "system_et_politique",
-        title: "Institutions européennes",
-        sort_order: 4,
     },
 
     // ── droits_et_devoirs ─────────────────────────────────────────────────
@@ -122,18 +98,6 @@ export const CANONICAL_SUB_CATEGORIES = [
         category_id: "droits_et_devoirs",
         title: "Déclaration des droits de l'homme et du citoyen",
         sort_order: 2,
-    },
-    {
-        id: "obligations_devoirs",
-        category_id: "droits_et_devoirs",
-        title: "Obligations et devoirs",
-        sort_order: 3,
-    },
-    {
-        id: "droits_situationnels",
-        category_id: "droits_et_devoirs",
-        title: "Droits en situation",
-        sort_order: 4,
     },
 
     // ── histoire_geographie_culture ───────────────────────────────────────
@@ -168,24 +132,6 @@ export const CANONICAL_SUB_CATEGORIES = [
         category_id: "vivre_en_france",
         title: "Vie personnelle et intégration",
         sort_order: 1,
-    },
-    {
-        id: "sante",
-        category_id: "vivre_en_france",
-        title: "Santé",
-        sort_order: 2,
-    },
-    {
-        id: "travail",
-        category_id: "vivre_en_france",
-        title: "Travail",
-        sort_order: 3,
-    },
-    {
-        id: "autorite_parentale_education",
-        category_id: "vivre_en_france",
-        title: "Autorité parentale et éducation",
-        sort_order: 4,
     },
 ] as const;
 

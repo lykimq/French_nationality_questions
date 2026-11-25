@@ -24,13 +24,6 @@ export interface RawCategory {
 }
 
 /**
- * Top-level raw questions data structure.
- */
-export interface RawQuestionsData {
-    readonly categories?: readonly RawCategory[];
-}
-
-/**
  * Raw data structure: category with subcategories or question list.
  */
 export interface RawDataStructure {

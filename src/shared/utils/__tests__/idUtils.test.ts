@@ -6,7 +6,7 @@
  * into normalized numeric IDs, which is essential for question identification,
  * data processing, and preventing ID-related bugs.
  */
-import { extractNumericId, isValidId } from "../idUtils";
+import { extractNumericId } from "../idUtils";
 
 describe("idUtils", () => {
     describe("extractNumericId", () => {
@@ -27,23 +27,6 @@ describe("idUtils", () => {
             expect(extractNumericId(null)).toBeUndefined();
             expect(extractNumericId(undefined)).toBeUndefined();
             expect(extractNumericId({})).toBeUndefined();
-        });
-    });
-
-    describe("isValidId", () => {
-        it("should validate positive finite numbers", () => {
-            expect(isValidId(1)).toBe(true);
-            expect(isValidId(100)).toBe(true);
-            expect(isValidId(999)).toBe(true);
-        });
-
-        it("should reject invalid IDs", () => {
-            expect(isValidId(0)).toBe(false);
-            expect(isValidId(-1)).toBe(false);
-            expect(isValidId(NaN)).toBe(false);
-            expect(isValidId(Infinity)).toBe(false);
-            expect(isValidId("1")).toBe(false);
-            expect(isValidId(null)).toBe(false);
         });
     });
 });

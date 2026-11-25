@@ -14,7 +14,9 @@ import {
     CREATE_META_TABLE_SQL,
     DB_NAME,
     SCHEMA_VERSION,
+    SELECT_SCHEMA_VERSION_SQL,
     schemaUpgradeSql,
+    storedSchemaVersion,
 } from "./schema";
 import { createLogger } from "../shared/utils/logger";
 
@@ -51,11 +53,9 @@ export const getDatabase = async (): Promise<SQLite.SQLiteDatabase> => {
 const applySchema = async (db: SQLite.SQLiteDatabase): Promise<void> => {
     await db.withTransactionAsync(async () => {
         await db.execAsync(CREATE_META_TABLE_SQL);
-        // A missing row means a new database (version 0).
-        const metaRow = await db.getFirstAsync<{ value: string }>(
-            "SELECT value FROM db_meta WHERE key = 'schema_version'"
+        const storedVersion = storedSchemaVersion(
+            await db.getFirstAsync<{ value: string }>(SELECT_SCHEMA_VERSION_SQL)
         );
-        const storedVersion = metaRow ? Number(metaRow.value) : 0;
         if (storedVersion !== SCHEMA_VERSION) {
             logger.info(
                 `Schema migration: v${storedVersion} → v${SCHEMA_VERSION}`

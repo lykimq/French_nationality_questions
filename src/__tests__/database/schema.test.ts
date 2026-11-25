@@ -5,8 +5,11 @@
 import Database from "better-sqlite3";
 import {
     CREATE_META_TABLE_SQL,
+    LIVRET_LAST_PAGE,
     SCHEMA_VERSION,
+    SELECT_SCHEMA_VERSION_SQL,
     schemaUpgradeSql,
+    storedSchemaVersion,
 } from "../../database/schema";
 
 // Questions table as shipped in schema v1 (commit 589649f).
@@ -27,12 +30,12 @@ const V1_SQL = `
     INSERT INTO questions VALUES ('old','c',NULL,'Q','E',NULL,'formation',NULL,0,'fp-old');
 `;
 
+// Same steps as applySchema in db.ts, which uses the async expo-sqlite API.
 const applySchema = (db: Database.Database): void => {
     db.exec(CREATE_META_TABLE_SQL);
-    const row = db
-        .prepare("SELECT value FROM db_meta WHERE key = 'schema_version'")
-        .get() as { value: string } | undefined;
-    for (const sql of schemaUpgradeSql(row ? Number(row.value) : 0)) {
+    const row = db.prepare(SELECT_SCHEMA_VERSION_SQL).get() as
+        { value: string } | undefined;
+    for (const sql of schemaUpgradeSql(storedSchemaVersion(row))) {
         db.exec(sql);
     }
 };
@@ -84,7 +87,7 @@ describe("questions page check", () => {
     it.each([
         [0, 1],
         [7, 6],
-        [80, 84],
+        [80, LIVRET_LAST_PAGE + 1],
         [6, null],
     ])("rejects source pages %p-%p", (start, end) => {
         const db = openWithCategory();
@@ -93,7 +96,7 @@ describe("questions page check", () => {
 
     it("accepts a page range inside the livret or no pages", () => {
         const db = openWithCategory();
-        insertQuestion(db, [83, 83]);
+        insertQuestion(db, [LIVRET_LAST_PAGE, LIVRET_LAST_PAGE]);
         insertQuestion(db, [null, null]);
         expect(db.prepare("SELECT COUNT(*) AS n FROM questions").get()).toEqual(
             { n: 2 }

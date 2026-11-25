@@ -17,13 +17,6 @@ export const extractNumericId = (rawId: unknown): number | undefined => {
     return undefined;
 };
 
-/**
- * Validates ID is positive finite number.
- */
-export const isValidId = (id: unknown): id is number => {
-    return typeof id === "number" && Number.isFinite(id) && id > 0;
-};
-
 interface ConfirmationAlertOptions {
     title: string;
     message: string;
