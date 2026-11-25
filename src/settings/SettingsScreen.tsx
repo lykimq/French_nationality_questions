@@ -1,17 +1,13 @@
 import { StyleSheet, View, ScrollView } from "react-native";
-import { SafeAreaView } from "react-native-safe-area-context";
 import { useTheme } from "../shared/contexts/ThemeContext";
 import { useRatingPrompt } from "../shared/hooks";
 import { ScreenHeader } from "../shared/components";
-import { sharedStyles } from "../shared/utils";
 
-import TextFormattingSettings from "./components/TextFormattingSettings";
 import ThemeSettings from "./components/ThemeSettings";
+import TextSettings from "./components/TextSettings";
+import VoiceSettings from "./components/VoiceSettings";
 import AppInfoSettings from "./components/AppInfoSettings";
-import AboutAppSettings from "./components/AboutAppSettings";
-import CollapsibleSection from "./components/CollapsibleSection";
-import ProgressSettings from "./components/ProgressSettings";
-import AudioSettings from "./components/AudioSettings";
+import SettingsSection from "./components/SettingsSection";
 
 const SettingsScreen = () => {
     const { theme } = useTheme();
@@ -26,68 +22,30 @@ const SettingsScreen = () => {
         >
             <ScreenHeader title="Paramètres" />
 
-            <SafeAreaView style={styles.safeArea} edges={[]}>
-                <ScrollView
-                    style={[
-                        styles.scrollView,
-                        { backgroundColor: theme.colors.background },
-                    ]}
-                    contentContainerStyle={styles.scrollContent}
-                    showsVerticalScrollIndicator={false}
-                >
-                    <CollapsibleSection
-                        title="Apparence"
-                        icon={theme.icons.palette}
-                        iconColor={theme.colors.primary}
-                    >
-                        <ThemeSettings />
-                    </CollapsibleSection>
+            <ScrollView
+                contentContainerStyle={styles.scrollContent}
+                showsVerticalScrollIndicator={false}
+            >
+                <SettingsSection title="Affichage">
+                    <ThemeSettings />
+                </SettingsSection>
 
-                    <CollapsibleSection
-                        title="Formatage du texte"
-                        icon={theme.icons.textFormat}
-                        iconColor={theme.colors.accent}
-                    >
-                        <TextFormattingSettings />
-                    </CollapsibleSection>
+                <SettingsSection title="Texte">
+                    <TextSettings />
+                </SettingsSection>
 
-                    <CollapsibleSection
-                        title="Synthèse vocale"
-                        icon="volume-high"
-                        iconColor={theme.colors.info}
-                    >
-                        <AudioSettings />
-                    </CollapsibleSection>
+                <VoiceSettings />
 
-                    <ProgressSettings />
-
-                    <CollapsibleSection
-                        title="À propos de l'application"
-                        icon="help-circle"
-                        iconColor={theme.colors.primary}
-                    >
-                        <AboutAppSettings />
-                    </CollapsibleSection>
-
-                    <CollapsibleSection
-                        title="Autres options"
-                        icon={theme.icons.info}
-                        iconColor={theme.colors.info}
-                    >
-                        <AppInfoSettings onRateApp={openRatingModal} />
-                    </CollapsibleSection>
-                </ScrollView>
-            </SafeAreaView>
+                <SettingsSection title="À propos">
+                    <AppInfoSettings onRateApp={openRatingModal} />
+                </SettingsSection>
+            </ScrollView>
         </View>
     );
 };
 
 const styles = StyleSheet.create({
-    container: sharedStyles.container,
-    safeArea: {
-        flex: 1,
-    },
-    scrollView: {
+    container: {
         flex: 1,
     },
     scrollContent: {

@@ -42,8 +42,11 @@ export interface FormattedTextProps extends TextProps {
 }
 
 // Text formatting settings
+export type LineSpacing = "compact" | "normal" | "large";
+
 export interface TextFormattingSettings {
     readonly fontSize: number;
+    readonly lineSpacing: LineSpacing;
 }
 
 export type SpeechEngine = "cloud" | "device";
@@ -88,11 +91,6 @@ export interface DataProviderProps {
 // Settings item props
 export interface SettingItemProps {
     readonly title: string;
-    readonly icon: string;
-    readonly iconColor: string;
     readonly subtitle?: string;
-    readonly isSwitch?: boolean;
-    readonly value?: boolean;
-    readonly onValueChange?: (value: boolean) => void;
-    readonly onPress?: () => void;
+    readonly onPress: () => void;
 }

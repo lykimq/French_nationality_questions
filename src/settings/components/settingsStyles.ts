@@ -1,17 +1,6 @@
 import { StyleSheet } from "react-native";
 
 export const settingsStyles = StyleSheet.create({
-    settingItem: {
-        flexDirection: "row",
-        alignItems: "center",
-        paddingVertical: 12,
-        paddingHorizontal: 16,
-        borderBottomWidth: 1,
-    },
-    settingTitle: {
-        flex: 1,
-        fontSize: 15,
-    },
     modalContainer: {
         borderRadius: 20,
         padding: 30,

@@ -2,7 +2,6 @@ import React from "react";
 import { View, Share } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
-import { useTheme } from "../../shared/contexts/ThemeContext";
 import SettingItem from "./SettingItem";
 import { showSimpleAlert } from "../../shared/utils";
 
@@ -21,7 +20,6 @@ type AppInfoSettingsNavigationProp =
     NativeStackNavigationProp<SettingsStackParamList>;
 
 const AppInfoSettings: React.FC<AppInfoSettingsProps> = ({ onRateApp }) => {
-    const { theme } = useTheme();
     const navigation = useNavigation<AppInfoSettingsNavigationProp>();
 
     const shareApp = async () => {
@@ -43,42 +41,22 @@ const AppInfoSettings: React.FC<AppInfoSettingsProps> = ({ onRateApp }) => {
     };
 
     return (
-        <View>
-            <SettingItem
-                title="Partager l'application"
-                icon={theme.icons.share}
-                iconColor={theme.colors.warning}
-                onPress={shareApp}
-            />
-
-            <SettingItem
-                title="Évaluer l'application"
-                icon={theme.icons.star}
-                iconColor={theme.colors.accent}
-                onPress={onRateApp}
-            />
-
+        <View style={{ gap: 12 }}>
+            <SettingItem title="Partager l'application" onPress={shareApp} />
+            <SettingItem title="Évaluer l'application" onPress={onRateApp} />
             <SettingItem
                 title="Version de l'application"
-                icon={theme.icons.info}
-                iconColor={theme.colors.info}
-                onPress={showAppVersion}
                 subtitle={`v${APP_VERSION}`}
+                onPress={showAppVersion}
             />
-
             <SettingItem
                 title="Politique de Confidentialité"
-                icon={theme.icons.info}
-                iconColor={theme.colors.info}
                 onPress={() =>
                     navigation.navigate("LegalDocument", { type: "privacy" })
                 }
             />
-
             <SettingItem
                 title="Conditions d'Utilisation"
-                icon={theme.icons.info}
-                iconColor={theme.colors.info}
                 onPress={() =>
                     navigation.navigate("LegalDocument", { type: "terms" })
                 }

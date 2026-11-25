@@ -1,15 +1,11 @@
 import React from "react";
 import { Text, StyleSheet } from "react-native";
-import {
-    useTextFormatting,
-    getTextStyles,
-} from "../contexts/TextFormattingContext";
+import { useTextFormatting } from "../contexts/TextFormattingContext";
+import { getTextStyles, DEFAULT_TEXT_SETTINGS } from "../utils/textFormatting";
 import { FormattedTextProps } from "../../types";
 
-const defaultTextFormattingSettings = { fontSize: 16 };
-
 /**
- * Strips fontSize from a style object to allow user formatting settings to take precedence.
+ * Strips fontSize and lineHeight so the user's text settings take precedence.
  */
 const stripFontSize = (styleObj: unknown): Record<string, unknown> | null => {
     if (!styleObj || typeof styleObj !== "object") return null;
@@ -19,7 +15,10 @@ const stripFontSize = (styleObj: unknown): Record<string, unknown> | null => {
     );
     if (!flattened || typeof flattened !== "object") return null;
 
-    const { fontSize, ...rest } = flattened as Record<string, unknown>;
+    const { fontSize, lineHeight, ...rest } = flattened as Record<
+        string,
+        unknown
+    >;
     return rest;
 };
 
@@ -33,7 +32,7 @@ const FormattedText: React.FC<FormattedTextProps> = ({
         const context = useTextFormatting();
         settings = context.settings;
     } catch {
-        settings = defaultTextFormattingSettings;
+        settings = DEFAULT_TEXT_SETTINGS;
     }
     const formattedStyles = getTextStyles(settings);
 

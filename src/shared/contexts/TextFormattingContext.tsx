@@ -7,33 +7,21 @@ import React, {
 } from "react";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { createLogger } from "../utils/logger";
-import type { TextFormattingSettings } from "../../types";
+import {
+    DEFAULT_TEXT_SETTINGS,
+    parseStoredSettings,
+} from "../utils/textFormatting";
+import type { LineSpacing, TextFormattingSettings } from "../../types";
 
 const logger = createLogger("TextFormattingContext");
+
+const STORAGE_KEY = "@text_formatting_settings";
 
 interface TextFormattingContextType {
     settings: TextFormattingSettings;
     updateFontSize: (size: number) => void;
-    resetToDefaults: () => void;
+    updateLineSpacing: (lineSpacing: LineSpacing) => void;
 }
-
-const defaultSettings: TextFormattingSettings = {
-    fontSize: 16,
-};
-
-const STORAGE_KEY = "@text_formatting_settings";
-
-// Helper function to validate loaded settings
-const isValidSettings = (
-    settings: unknown
-): settings is TextFormattingSettings => {
-    return (
-        typeof settings === "object" &&
-        settings !== null &&
-        "fontSize" in settings &&
-        typeof (settings as { fontSize: unknown }).fontSize === "number"
-    );
-};
 
 const TextFormattingContext = createContext<
     TextFormattingContextType | undefined
@@ -42,24 +30,24 @@ const TextFormattingContext = createContext<
 export const TextFormattingProvider: React.FC<{
     children: React.ReactNode;
 }> = ({ children }) => {
-    const [settings, setSettings] =
-        useState<TextFormattingSettings>(defaultSettings);
+    const [settings, setSettings] = useState<TextFormattingSettings>(
+        DEFAULT_TEXT_SETTINGS
+    );
 
     useEffect(() => {
         let isMounted = true;
 
         const loadSettings = async () => {
             try {
-                const storedSettings = await AsyncStorage.getItem(STORAGE_KEY);
-                if (storedSettings && isMounted) {
-                    const parsedSettings = JSON.parse(storedSettings);
-                    if (isValidSettings(parsedSettings)) {
-                        setSettings(parsedSettings);
-                    } else {
-                        logger.warn(
-                            "Invalid settings format in storage, using defaults"
-                        );
-                    }
+                const stored = await AsyncStorage.getItem(STORAGE_KEY);
+                if (!stored || !isMounted) return;
+                const loaded = parseStoredSettings(stored);
+                if (loaded) {
+                    setSettings(loaded);
+                } else {
+                    logger.warn(
+                        "Invalid settings format in storage, using defaults"
+                    );
                 }
             } catch (error) {
                 logger.error("Failed to load text formatting settings:", error);
@@ -75,48 +63,34 @@ export const TextFormattingProvider: React.FC<{
 
     const saveSettings = useCallback(
         async (newSettings: TextFormattingSettings) => {
+            setSettings(newSettings);
             try {
                 await AsyncStorage.setItem(
                     STORAGE_KEY,
                     JSON.stringify(newSettings)
                 );
-                setSettings(newSettings);
             } catch (error) {
                 logger.error("Failed to save text formatting settings:", error);
-                // Still update the state even if storage fails
-                setSettings(newSettings);
             }
         },
         []
     );
 
-    // Generic update function to eliminate code duplication
-    const updateSetting = useCallback(
-        <K extends keyof TextFormattingSettings>(
-            key: K,
-            value: TextFormattingSettings[K]
-        ) => {
-            const newSettings = { ...settings, [key]: value };
-            saveSettings(newSettings);
-        },
+    const updateFontSize = useCallback(
+        (fontSize: number) => saveSettings({ ...settings, fontSize }),
         [settings, saveSettings]
     );
 
-    const updateFontSize = useCallback(
-        (size: number) => {
-            updateSetting("fontSize", size);
-        },
-        [updateSetting]
+    const updateLineSpacing = useCallback(
+        (lineSpacing: LineSpacing) =>
+            saveSettings({ ...settings, lineSpacing }),
+        [settings, saveSettings]
     );
-
-    const resetToDefaults = useCallback(() => {
-        saveSettings(defaultSettings);
-    }, [saveSettings]);
 
     const value: TextFormattingContextType = {
         settings,
         updateFontSize,
-        resetToDefaults,
+        updateLineSpacing,
     };
 
     return (
@@ -134,12 +108,4 @@ export const useTextFormatting = () => {
         );
     }
     return context;
-};
-
-export const getTextStyles = (settings: TextFormattingSettings) => {
-    const styles = {
-        fontSize: settings.fontSize,
-    };
-
-    return styles;
 };

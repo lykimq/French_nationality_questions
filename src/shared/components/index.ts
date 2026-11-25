@@ -1,7 +1,7 @@
 export { default as FormattedText } from "./FormattedText";
 export { default as SpeakButton } from "./SpeakButton";
 export { default as DataLoadingScreen } from "./DataLoadingScreen";
-export { Button, ScreenHeader } from "./ui";
+export { Button, ScreenHeader, SegmentedControl } from "./ui";
 export { default as QuestionCard } from "./QuestionCard";
 export { default as QuestionNumberBadge } from "./QuestionNumberBadge";
 export type {
