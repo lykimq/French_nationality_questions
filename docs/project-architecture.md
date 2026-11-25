@@ -45,6 +45,7 @@ We follow a modular directory structure to keep the codebase maintainable and sc
 | `src/shared`   | The foundation: reusable UI, global contexts, hooks, and services.   |
 | `src/database` | SQLite schema, the seed that fills it, and the read queries.         |
 | `src/theme`    | The light and dark palettes, and the color and icon of each chapter. |
+| `src/visuals`  | The figures shown under some answers, and which question shows which. |
 | `src/data`     | JSON question files the seed reads: livret 2026 and vie personnelle. |
 
 ---
@@ -96,6 +97,12 @@ graph LR
 ### 1. Search & Indexing (`src/search`)
 
 One screen serves the Search tab, and the search bar on Home opens the same screen. It normalizes French accents and special characters, searches questions and answers together, and can be limited to one chapter. It shows at most 50 results. The screen is in `src/search`, the hook in `src/shared/hooks/useQuestionSearch.ts` and the matching in `src/shared/utils/searchQuestions.ts`.
+
+### 2. Figures (`src/visuals`)
+
+A figure is a diagram built from labeled blocks. `src/data/knowledge/visuals.json` maps a question id to a figure and to the parts of it that the question asks about (`focus`). `QuestionCard` shows the figure under the answer through `VisualFigure`, and a tap opens it full screen. In a figure, a highlighted block takes the chapter color and shows its detail lines; with `"expand": false` the block is only highlighted. A figure can start with all details closed (the timelines do), so each question opens only the periods it names.
+
+Every line in a figure comes from the answers in the livret; the figures add no fact. A test checks that each id in `visuals.json` exists in the database and that each highlighted part exists in its figure. To add a figure, write one component in `src/visuals`, list its parts in `figureData.ts`, register it in `registry.tsx`, and map the questions in `visuals.json`.
 
 ---
 

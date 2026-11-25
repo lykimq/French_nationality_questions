@@ -585,5 +585,113 @@
     "l26_p2_65": {
         "figure": "euFlag",
         "focus": ["euFlag"]
+    },
+    "l26_p2_57": {
+        "figure": "overseas",
+        "focus": ["total"]
+    },
+    "l26_p2_58": {
+        "figure": "overseas",
+        "focus": ["departmentsRegions"]
+    },
+    "l26_p2_59": {
+        "figure": "overseas",
+        "focus": ["specialStatus"]
+    },
+    "l26_p2_60": {
+        "figure": "overseas",
+        "focus": ["antilles"]
+    },
+    "l26_p2_62": {
+        "figure": "europeTimeline",
+        "focus": ["cee"]
+    },
+    "l26_p2_64": {
+        "figure": "europeTimeline",
+        "focus": ["cee"]
+    },
+    "l26_p2_69": {
+        "figure": "europeTimeline",
+        "focus": ["cee"]
+    },
+    "l26_p2_63": {
+        "figure": "europeTimeline",
+        "focus": ["ceca"]
+    },
+    "l26_p2_66": {
+        "figure": "europeTimeline",
+        "focus": ["maastricht"]
+    },
+    "l26_p2_67": {
+        "figure": "europeTimeline",
+        "focus": ["members"]
+    },
+    "l26_p2_68": {
+        "figure": "europeTimeline",
+        "focus": ["charter"]
+    },
+    "l26_p2_70": {
+        "figure": "europeTimeline",
+        "focus": ["enlargement1973", "brexit"]
+    },
+    "l26_p4_122": {
+        "figure": "franceGeography",
+        "focus": ["overview"]
+    },
+    "l26_p4_123": {
+        "figure": "franceGeography",
+        "focus": ["borders"]
+    },
+    "l26_p4_124": {
+        "figure": "franceGeography",
+        "focus": ["seas"]
+    },
+    "l26_p4_125": {
+        "figure": "franceGeography",
+        "focus": ["cities"]
+    },
+    "l26_p4_144": {
+        "figure": "franceGeography",
+        "focus": ["agriculture"]
+    },
+    "l26_p4_145": {
+        "figure": "franceGeography",
+        "focus": ["agriculture"]
+    },
+    "l26_p4_147": {
+        "figure": "franceGeography",
+        "focus": ["mountains"]
+    },
+    "l26_p4_148": {
+        "figure": "franceGeography",
+        "focus": ["mountains"]
+    },
+    "l26_p4_149": {
+        "figure": "franceGeography",
+        "focus": ["mountains"]
+    },
+    "l26_p4_150": {
+        "figure": "franceGeography",
+        "focus": ["rivers"]
+    },
+    "l26_p4_151": {
+        "figure": "franceGeography",
+        "focus": ["rivers"]
+    },
+    "l26_p4_152": {
+        "figure": "franceGeography",
+        "focus": ["rivers"]
+    },
+    "l26_p4_153": {
+        "figure": "franceGeography",
+        "focus": ["rivers"]
+    },
+    "l26_p4_154": {
+        "figure": "franceGeography",
+        "focus": ["rivers"]
+    },
+    "l26_p2_61": {
+        "figure": "franceGeography",
+        "focus": ["prefectures"]
     }
 }

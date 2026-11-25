@@ -1,6 +1,9 @@
 import type React from "react";
 import AgesLadder from "./AgesLadder";
 import EuFlagFigure from "./EuFlagFigure";
+import EuropeTimeline from "./EuropeTimeline";
+import FranceGeography from "./FranceGeography";
+import OverseasFigure from "./OverseasFigure";
 import HistoryTimeline from "./HistoryTimeline";
 import InstitutionsDiagram from "./InstitutionsDiagram";
 import SymbolsFigure from "./SymbolsFigure";
@@ -37,6 +40,18 @@ const FIGURES: Readonly<Record<FigureId, Figure>> = {
     euFlag: {
         title: "Le drapeau européen",
         Component: EuFlagFigure,
+    },
+    overseas: {
+        title: "Les territoires d'outre-mer",
+        Component: OverseasFigure,
+    },
+    europeTimeline: {
+        title: "Les étapes de la construction européenne",
+        Component: EuropeTimeline,
+    },
+    franceGeography: {
+        title: "La géographie de la France",
+        Component: FranceGeography,
     },
 };
 

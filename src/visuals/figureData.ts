@@ -61,6 +61,26 @@ export const FIGURE_FOCUS_KEYS = {
         "nationalDay",
     ],
     euFlag: ["euFlag"],
+    overseas: ["total", "departmentsRegions", "specialStatus", "antilles"],
+    europeTimeline: [
+        "ceca",
+        "cee",
+        "enlargement1973",
+        "maastricht",
+        "charter",
+        "brexit",
+        "members",
+    ],
+    franceGeography: [
+        "overview",
+        "borders",
+        "seas",
+        "mountains",
+        "rivers",
+        "cities",
+        "prefectures",
+        "agriculture",
+    ],
 } as const;
 
 export type FigureId = keyof typeof FIGURE_FOCUS_KEYS;
