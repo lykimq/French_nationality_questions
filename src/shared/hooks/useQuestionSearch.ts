@@ -45,7 +45,7 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
     const suggestionsDebounceMs =
         options.suggestionsDebounceMs ?? SUGGESTIONS_DEBOUNCE_MS;
 
-    const { catalog, defaultFilters, questionsData } = useSearchCatalog();
+    const { catalog, defaultFilters } = useSearchCatalog();
     const [searchQuery, setSearchQuery] = useState("");
     const [searchHistory, setSearchHistory] = useState<string[]>([]);
     const [searchSuggestions, setSearchSuggestions] = useState<
@@ -235,14 +235,13 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
 
     const getSearchStats = useCallback(() => {
         const totalQuestions = catalog.allQuestions.length;
-        const mainQuestions = questionsData.categories.reduce(
-            (sum, cat) => sum + cat.questions.length,
-            0
-        );
-        const historyQuestions = totalQuestions - mainQuestions;
+        const historyQuestions = catalog.allQuestions.filter(
+            (q) => q.contentSource === "formation"
+        ).length;
+        const mainQuestions = totalQuestions - historyQuestions;
 
         return { totalQuestions, mainQuestions, historyQuestions };
-    }, [catalog.allQuestions, questionsData.categories]);
+    }, [catalog.allQuestions]);
 
     return {
         searchQuery,
@@ -262,6 +261,5 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
         isSearching,
         catalog,
         defaultFilters,
-        questionsData,
     };
 };

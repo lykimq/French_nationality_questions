@@ -22,6 +22,10 @@ describe("idUtils", () => {
             expect(extractNumericId("question123")).toBe(123);
         });
 
+        it("takes the question number, not the 26 of a livret 2026 id", () => {
+            expect(extractNumericId("l26_p5_99")).toBe(99);
+        });
+
         it("should return undefined for invalid inputs", () => {
             expect(extractNumericId("no-number")).toBeUndefined();
             expect(extractNumericId(null)).toBeUndefined();

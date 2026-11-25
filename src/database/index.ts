@@ -39,7 +39,7 @@ export {
     getQuestionsBySource,
     getQuestionCountBySource,
     getQuestionCountByCategory,
-    searchQuestions,
+    getSearchCatalogRows,
     // Deprecated aliases (still work, kept for migration period)
     getFlashcardQuestions,
     getKnowledgeQuestions,

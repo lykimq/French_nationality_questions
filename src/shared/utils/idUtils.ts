@@ -8,7 +8,8 @@ export const extractNumericId = (rawId: unknown): number | undefined => {
         return Number.isFinite(rawId) ? rawId : undefined;
     }
     if (typeof rawId === "string") {
-        const match = rawId.match(/(\d+)/);
+        // The last digit group, so the 26 in l26_p5_99 is not taken as the number.
+        const match = rawId.match(/(\d+)(?!.*\d)/);
         if (match) {
             const value = Number(match[1]);
             return Number.isFinite(value) ? value : undefined;

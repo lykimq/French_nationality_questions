@@ -1,36 +1,56 @@
-import { readFileSync } from "fs";
-import { join } from "path";
+import Database from "better-sqlite3";
+import { applySchemaSync } from "../../../database/seed/nodeDatabase";
+import {
+    SEARCH_CATALOG_SQL,
+    type SearchCatalogRow,
+} from "../../../database/repositories/questionRepository";
 import { normalizeForSearch } from "../stringUtils";
 import {
     buildSearchCatalog,
     createDefaultSearchFilters,
     searchQuestions,
+    type SearchCatalog,
 } from "../searchQuestions";
-import type { FrenchQuestionsData } from "../../../types/questionsData";
 
-const sampleDataPath = join(
-    __dirname,
-    "../../../data/knowledge/formation/principes_et_valeurs.json"
-);
+const SEED_SQL = `
+    INSERT INTO categories (id, title) VALUES ('valeurs', 'Principes et valeurs');
+    INSERT INTO chapters (id, title, sort_order, page_start, page_end)
+        VALUES ('partie_1', 'Partie 1', 1, 6, 20);
+    INSERT INTO sections (id, chapter_id, level, title, body, page_start,
+            page_end, sort_order)
+        VALUES ('partie_1.1', 'partie_1', 1, 'La Marseillaise', 'Texte', 8, 8, 1);
+    INSERT INTO section_keywords (section_id, keyword)
+        VALUES ('partie_1.1', 'Rouget de Lisle');
+    INSERT INTO questions (id, category_id, section_id, question, explanation,
+            source, source_file, source_page_start, source_page_end,
+            content_fingerprint)
+        VALUES ('p1_l_1', 'valeurs', 'partie_1.1', 'Quel est l’hymne national ?',
+            'L’hymne national.', 'livret_2026', 'p-08.md', 8, 8, 'fp1');
+    INSERT INTO questions (id, category_id, question, explanation, source,
+            source_file, content_fingerprint)
+        VALUES ('pv_f_250', 'valeurs', 'Qu’est-ce qu’une devise ?',
+            'Liberté, Égalité, Fraternité.', 'formation', 'pv.json', 'fp2');
+`;
 
-const loadSampleCategory = (): FrenchQuestionsData => {
-    const raw = JSON.parse(readFileSync(sampleDataPath, "utf8"));
-    return {
-        categories: [
-            {
-                id: raw.id,
-                title: raw.title,
-                icon: "book",
-                description: raw.description || "",
-                questions: raw.questions,
-            },
-        ],
-    };
+const loadCatalog = (): SearchCatalog => {
+    const db = new Database(":memory:");
+    applySchemaSync(db);
+    db.exec(SEED_SQL);
+    const rows = db.prepare(SEARCH_CATALOG_SQL).all() as SearchCatalogRow[];
+    db.close();
+    return buildSearchCatalog(rows);
 };
+
+const findIds = (catalog: SearchCatalog, query: string): string[] =>
+    searchQuestions(
+        catalog,
+        query,
+        createDefaultSearchFilters(catalog.idRange)
+    ).results.map((r) => r.rawQuestionId);
 
 describe("normalizeForSearch", () => {
     it("matches curly and straight apostrophes", () => {
-        const stored = "Qu\u2019est-ce qu\u2019une devise ?";
+        const stored = "Qu’est-ce qu’une devise ?";
         const typed = "Qu'est-ce qu'une devise ?";
         expect(normalizeForSearch(stored)).toBe(normalizeForSearch(typed));
     });
@@ -42,105 +62,30 @@ describe("normalizeForSearch", () => {
     });
 });
 
-describe("searchQuestions", () => {
-    const catalog = buildSearchCatalog(loadSampleCategory(), {
-        includeFormation: false,
-        includeLocalLivret: false,
-    });
-    const filters = createDefaultSearchFilters(catalog.idRange);
+describe("searchQuestions on the database catalog", () => {
+    const catalog = loadCatalog();
 
-    it("finds a question when the full text is typed with keyboard apostrophes", () => {
-        const { results, totalCount } = searchQuestions(
-            catalog,
-            "Qu'est-ce qu'une devise ?",
-            filters
+    it("ranks first a livret question whose section keyword matches", () => {
+        expect(findIds(catalog, "rouget")[0]).toBe("p1_l_1");
+    });
+
+    it("finds a livret question by the title of its section", () => {
+        expect(findIds(catalog, "marseillaise")).toEqual(["p1_l_1"]);
+    });
+
+    it("ranks first a question typed with keyboard apostrophes, any case", () => {
+        expect(findIds(catalog, "QU'EST-CE QU'UNE DEVISE")[0]).toBe("pv_f_250");
+    });
+
+    it("keeps formation as the content source and ids above 200", () => {
+        const formation = catalog.allQuestions.find(
+            (q) => q.rawQuestionId === "pv_f_250"
         );
-        expect(totalCount).toBeGreaterThan(0);
-        const top = results[0];
-        expect(top?.question).toMatch(/devise/i);
-    });
-
-    it("finds questions by keyword regardless of case", () => {
-        const lower = searchQuestions(catalog, "devise", filters);
-        const upper = searchQuestions(catalog, "DEVISE", filters);
-        expect(lower.totalCount).toBeGreaterThan(0);
-        expect(upper.totalCount).toBe(lower.totalCount);
+        expect(formation?.contentSource).toBe("formation");
+        expect(catalog.idRange.max).toBe(250);
     });
 
     it("indexes each question with a unique key", () => {
         expect(catalog.questionTokens.size).toBe(catalog.allQuestions.length);
-    });
-
-    it("finds formation-only questions when formation catalog is included", () => {
-        const livretOnly = buildSearchCatalog(
-            { categories: [] },
-            {
-                includeFormation: false,
-                includeLocalLivret: false,
-            }
-        );
-        const { totalCount: withoutFormation } = searchQuestions(
-            livretOnly,
-            "Le programme de cours est-il le même pour tous ?",
-            createDefaultSearchFilters(livretOnly.idRange)
-        );
-        expect(withoutFormation).toBe(0);
-
-        const withFormation = buildSearchCatalog({ categories: [] });
-        const { results, totalCount } = searchQuestions(
-            withFormation,
-            "Le programme de cours est-il le même pour tous ?",
-            createDefaultSearchFilters(withFormation.idRange)
-        );
-        expect(totalCount).toBeGreaterThan(0);
-        expect(
-            results.some((r) => r.rawQuestionId === "pv_f_62")
-        ).toBe(true);
-        expect(
-            results.find((r) => r.rawQuestionId === "pv_f_62")?.contentSource
-        ).toBe("formation");
-    });
-
-    it("does not exclude questions above numeric id 200", () => {
-        const highIdCatalog: FrenchQuestionsData = {
-            categories: [
-                {
-                    id: "test_cat",
-                    title: "Test",
-                    icon: "book",
-                    description: "",
-                    questions: [
-                        {
-                            id: "test_f_250",
-                            question: "Question numero deux cent cinquante",
-                            explanation: "Explication unique zyx",
-                            image: null,
-                        },
-                    ],
-                },
-            ],
-        };
-        const highCatalog = buildSearchCatalog(highIdCatalog, {
-            includeFormation: false,
-            includeLocalLivret: false,
-        });
-        const { totalCount } = searchQuestions(
-            highCatalog,
-            "deux cent cinquante",
-            createDefaultSearchFilters(highCatalog.idRange)
-        );
-        expect(totalCount).toBe(1);
-    });
-
-    it("indexes livret and formation bundles together", () => {
-        const fullCatalog = buildSearchCatalog({ categories: [] });
-        const sources = new Set(
-            fullCatalog.allQuestions.map((q) => q.contentSource)
-        );
-        expect(sources.has("livret")).toBe(true);
-        expect(sources.has("formation")).toBe(true);
-        expect(fullCatalog.questionTokens.size).toBe(
-            fullCatalog.allQuestions.length
-        );
     });
 });

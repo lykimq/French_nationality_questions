@@ -1,9 +1,4 @@
-import { DATA_FILES } from "../config/dataPaths";
-import { LOCAL_DATA_MAP } from "../config/dataMaps";
-import type {
-    FrenchCategory,
-    FrenchQuestionsData,
-} from "../../types/questionsData";
+import type { SearchCatalogRow } from "../../database/repositories/questionRepository";
 import { extractNumericId } from "./idUtils";
 import {
     buildQuestionTokens,
@@ -24,6 +19,8 @@ export interface SearchResultQuestion {
     explanation: string;
     categoryId: string;
     categoryTitle?: string;
+    sectionTitle?: string;
+    keywords?: string;
     image?: string | null;
     matchScore?: number;
     matches?: string[];
@@ -77,152 +74,40 @@ export const isQuestionRangeFilterActive = (
 ): boolean =>
     range.min > catalogRange.min || range.max < catalogRange.max;
 
-export interface BuildSearchCatalogOptions {
-    includeLocalLivret?: boolean;
-    includeFormation?: boolean;
-}
-
-type DataBundleConfig = {
-    DIRECTORY: string;
-    FILES: readonly string[];
-};
-
-const LOCAL_SEARCH_BUNDLES: ReadonlyArray<{
-    bundle: DataBundleConfig;
-    source: SearchContentSource;
-    optionKey: keyof BuildSearchCatalogOptions;
-}> = [
-    {
-        bundle: DATA_FILES.SUBCATEGORIES,
-        source: "livret",
-        optionKey: "includeLocalLivret",
-    },
-    {
-        bundle: DATA_FILES.FORMATION,
-        source: "formation",
-        optionKey: "includeFormation",
-    },
-];
-
-const getCategoryRegistryKey = (
-    contentSource: SearchContentSource,
-    categoryId: string
-): string => `${contentSource}:${categoryId}`;
-
-const toFrenchCategory = (raw: unknown): FrenchCategory | null => {
-    if (!raw || typeof raw !== "object") return null;
-    const cat = raw as Record<string, unknown>;
-    if (typeof cat.id !== "string" || !Array.isArray(cat.questions)) {
-        return null;
-    }
+const toSearchResultQuestion = (
+    row: SearchCatalogRow
+): SearchResultQuestion => {
+    const contentSource: SearchContentSource =
+        row.source === "formation" ? "formation" : "livret";
     return {
-        id: cat.id,
-        title: typeof cat.title === "string" ? cat.title : cat.id,
-        icon: typeof cat.icon === "string" ? cat.icon : "book",
-        description: typeof cat.description === "string" ? cat.description : "",
-        questions: cat.questions as FrenchCategory["questions"],
+        id: extractNumericId(row.id) ?? 0,
+        questionKey: getQuestionSearchKey(
+            contentSource,
+            row.category_id,
+            row.id
+        ),
+        rawQuestionId: row.id,
+        question: row.question,
+        explanation: row.explanation,
+        categoryId: row.category_id,
+        categoryTitle: row.category_title,
+        sectionTitle: row.section_title ?? undefined,
+        keywords: row.keywords ?? undefined,
+        image: row.image_path,
+        hasImage: !!row.image_path,
+        contentSource,
     };
 };
-
-const loadCategoriesFromBundle = (
-    bundle: DataBundleConfig
-): FrenchCategory[] => {
-    const categories: FrenchCategory[] = [];
-    for (const file of bundle.FILES) {
-        const path = `${bundle.DIRECTORY}${file}`;
-        const category = toFrenchCategory(LOCAL_DATA_MAP[path]);
-        if (category) {
-            categories.push(category);
-        }
-    }
-    return categories;
-};
-
-const appendCategoryQuestions = (
-    allQuestions: SearchResultQuestion[],
-    category: FrenchCategory,
-    contentSource: SearchContentSource,
-    trackNumericId: (numericId: number) => void
-) => {
-    category.questions.forEach((question) => {
-        const rawQuestionId = String(question.id);
-        const numericId = extractNumericId(question.id) ?? 0;
-        if (numericId > 0) {
-            trackNumericId(numericId);
-        }
-
-        allQuestions.push({
-            id: numericId,
-            questionKey: getQuestionSearchKey(
-                contentSource,
-                category.id,
-                rawQuestionId
-            ),
-            rawQuestionId,
-            question: question.question || "",
-            explanation: question.explanation || "",
-            categoryId: category.id,
-            categoryTitle: category.title || category.id || "",
-            image: question.image,
-            hasImage: !!question.image,
-            contentSource,
-        });
-    });
-};
-
-const isBundleIncluded = (
-    options: BuildSearchCatalogOptions,
-    optionKey: keyof BuildSearchCatalogOptions
-): boolean => options[optionKey] !== false;
 
 export const buildSearchCatalog = (
-    questionsData: FrenchQuestionsData = { categories: [] },
-    options: BuildSearchCatalogOptions = {}
+    rows: readonly SearchCatalogRow[]
 ): SearchCatalog => {
-    const allQuestions: SearchResultQuestion[] = [];
-    const loadedCategoryKeys = new Set<string>();
-    let minId = Number.POSITIVE_INFINITY;
-    let maxId = 0;
-
-    const trackNumericId = (numericId: number) => {
-        minId = Math.min(minId, numericId);
-        maxId = Math.max(maxId, numericId);
-    };
-
-    const addCategory = (
-        category: FrenchCategory,
-        contentSource: SearchContentSource
-    ) => {
-        const registryKey = getCategoryRegistryKey(contentSource, category.id);
-        if (loadedCategoryKeys.has(registryKey)) {
-            return;
-        }
-        loadedCategoryKeys.add(registryKey);
-        appendCategoryQuestions(
-            allQuestions,
-            category,
-            contentSource,
-            trackNumericId
-        );
-    };
-
-    questionsData.categories.forEach((category) => {
-        addCategory(category, "livret");
-    });
-
-    for (const { bundle, source, optionKey } of LOCAL_SEARCH_BUNDLES) {
-        if (!isBundleIncluded(options, optionKey)) {
-            continue;
-        }
-        loadCategoriesFromBundle(bundle).forEach((category) => {
-            addCategory(category, source);
-        });
-    }
-
-    const idRange: CatalogIdRange = {
-        min: Number.isFinite(minId) ? minId : 1,
-        max: maxId > 0 ? maxId : 1,
-    };
+    const allQuestions = rows.map(toSearchResultQuestion);
+    const numericIds = allQuestions.map((q) => q.id).filter((id) => id > 0);
+    const idRange: CatalogIdRange =
+        numericIds.length > 0
+            ? { min: Math.min(...numericIds), max: Math.max(...numericIds) }
+            : { min: 1, max: 1 };
 
     const questionTokens = buildQuestionTokens(allQuestions);
 
@@ -328,9 +213,16 @@ const scoreQuestionMatch = (
         }
     }
 
-    if (categoryText && normalizeForSearch(categoryText).includes(normalizedQuery)) {
-        matchScore += 20;
-        matches.push("category");
+    const labelledTexts: Array<[string, string | undefined]> = [
+        ["category", categoryText],
+        ["section", item.sectionTitle],
+        ["keyword", item.keywords],
+    ];
+    for (const [label, text] of labelledTexts) {
+        if (text && normalizeForSearch(text).includes(normalizedQuery)) {
+            matchScore += 20;
+            matches.push(label);
+        }
     }
 
     return { matchScore, matches };

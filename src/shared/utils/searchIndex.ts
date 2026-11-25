@@ -26,13 +26,23 @@ export const buildQuestionTokens = (
         question: string;
         explanation?: string | null;
         categoryTitle?: string;
+        sectionTitle?: string;
+        keywords?: string;
     }>,
     minLength: number = 2
 ): Map<string, string[]> => {
     const map = new Map<string, string[]>();
     questions.forEach((q) => {
         const tokens = tokenize(
-            `${q.question} ${q.explanation || ""} ${q.categoryTitle || ""}`,
+            [
+                q.question,
+                q.explanation,
+                q.categoryTitle,
+                q.sectionTitle,
+                q.keywords,
+            ]
+                .filter(Boolean)
+                .join(" "),
             minLength
         );
         map.set(q.questionKey, tokens);

@@ -27,21 +27,21 @@ import type { QuestionRow, QuestionSource } from "../types";
  * @param subCategoryId Optional — drill down to a sub-category.
  * @param shuffle       If true, questions are returned in random order.
  */
+const sourcePriorityOrder = (table = ""): string => `ORDER BY
+    CASE ${table}source
+        WHEN 'livret_2026' THEN 1
+        WHEN 'new_livret'  THEN 2
+        ELSE 3
+    END ASC,
+    ${table}sort_order ASC`;
+
 export const getQuestionsByCategory = async (
     db: SQLiteDatabase,
     categoryId?: string,
     subCategoryId?: string,
     shuffle = false
 ): Promise<readonly QuestionRow[]> => {
-    const orderClause = shuffle
-        ? "ORDER BY RANDOM()"
-        : `ORDER BY
-               CASE source
-                   WHEN 'livret_2026' THEN 1
-                   WHEN 'new_livret'  THEN 2
-                   ELSE 3
-               END ASC,
-               sort_order ASC`;
+    const orderClause = shuffle ? "ORDER BY RANDOM()" : sourcePriorityOrder();
 
     if (subCategoryId) {
         return db.getAllAsync<QuestionRow>(
@@ -125,34 +125,37 @@ export const getQuestionCountByCategory = async (
     );
 };
 
-/**
- * Searches questions by keyword across question text and explanation.
- * Case-insensitive (SQLite LIKE is case-insensitive for ASCII).
- * Source-agnostic — searches the full unified question pool.
- */
-export const searchQuestions = async (
-    db: SQLiteDatabase,
-    keyword: string,
-    categoryId?: string
-): Promise<readonly QuestionRow[]> => {
-    const pattern = `%${keyword}%`;
-    if (categoryId) {
-        return db.getAllAsync<QuestionRow>(
-            `SELECT * FROM questions
-             WHERE category_id = ? AND (question LIKE ? OR explanation LIKE ?)
-             ORDER BY sort_order ASC
-             LIMIT 100`,
-            [categoryId, pattern, pattern]
-        );
-    }
-    return db.getAllAsync<QuestionRow>(
-        `SELECT * FROM questions
-         WHERE question LIKE ? OR explanation LIKE ?
-         ORDER BY category_id, sort_order ASC
-         LIMIT 100`,
-        [pattern, pattern]
-    );
-};
+/** One question with the titles and keywords the search screen matches on. */
+export interface SearchCatalogRow {
+    readonly id: string;
+    readonly question: string;
+    readonly explanation: string;
+    readonly image_path: string | null;
+    readonly source: QuestionSource;
+    readonly category_id: string;
+    readonly category_title: string;
+    readonly section_title: string | null;
+    /** Keywords of the question's section, space-separated. */
+    readonly keywords: string | null;
+}
+
+// Matching runs in memory because SQLite LIKE does not fold accents.
+export const SEARCH_CATALOG_SQL = `
+    SELECT q.id, q.question, q.explanation, q.image_path, q.source,
+           q.category_id, c.title AS category_title,
+           s.title AS section_title, k.keywords
+    FROM questions q
+    JOIN categories c ON c.id = q.category_id
+    LEFT JOIN sections s ON s.id = q.section_id
+    LEFT JOIN (SELECT section_id, group_concat(keyword, ' ') AS keywords
+               FROM section_keywords GROUP BY section_id) k
+        ON k.section_id = q.section_id
+    ${sourcePriorityOrder("q.")}`;
+
+export const getSearchCatalogRows = async (
+    db: SQLiteDatabase
+): Promise<readonly SearchCatalogRow[]> =>
+    db.getAllAsync<SearchCatalogRow>(SEARCH_CATALOG_SQL);
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Kept for backwards compatibility — internally use getQuestionsByCategory
