@@ -41,10 +41,10 @@ We follow a modular directory structure to keep the codebase maintainable and sc
 
 | Directory      | Purpose                                                              |
 | :------------- | :------------------------------------------------------------------- |
-| `src/config`   | Global settings for Firebase, Sentry, and the Icon system.           |
+| `src/config`   | Global settings for Firebase, App Check and Sentry.                  |
 | `src/shared`   | The foundation: reusable UI, global contexts, hooks, and services.   |
 | `src/database` | SQLite schema, the seed that fills it, and the read queries.         |
-| `src/theme`    | Our design system, containing color palettes and typography rules.   |
+| `src/theme`    | The light and dark color palettes.                                   |
 | `src/data`     | JSON question files the seed reads: livret 2026 and vie personnelle. |
 
 ---
@@ -55,9 +55,11 @@ Our state management is handled through a hierarchy of **React Context Providers
 
 ### Provider Hierarchy
 
-1.  **DataProvider**: Reads questions from SQLite and exposes them to the app.
-2.  **IconProvider**: Manages 3D icon variants and theme-specific iconography.
-3.  **ThemeProvider**: Handles color schemes (Light, Dark, and Custom themes).
+1.  **DatabaseProvider**: Opens and seeds the SQLite database.
+2.  **DataProvider**: Reads questions from SQLite and exposes them to the app.
+3.  **ThemeProvider**: Handles the appearance (light, dark, or the device setting).
+4.  **TextFormattingProvider**: Holds the text size and line spacing, which the text component `FormattedText` applies to all text.
+5.  **SpeechProvider**: Reads questions and answers aloud with the device voice or, when Firebase is configured, the Google cloud voice (needs Internet).
 
 ### Data Flow Pipeline
 
@@ -93,7 +95,7 @@ graph LR
 
 ### 1. Search & Indexing (`src/search`)
 
-Built for speed. It normalizes French accents and special characters to provide a "fuzzy" search experience across the entire question database.
+One screen serves the Search tab, and the search bar on Home opens the same screen. It normalizes French accents and special characters, searches questions and answers together, and can be limited to one chapter. It shows at most 50 results. The screen is in `src/search`, the hook in `src/shared/hooks/useQuestionSearch.ts` and the matching in `src/shared/utils/searchQuestions.ts`.
 
 ---
 
@@ -102,4 +104,4 @@ Built for speed. It normalizes French accents and special characters to provide 
 - **Type Safety**: 100% TypeScript coverage with strict checking.
 - **Offline Reliability**: Question data is bundled with the app and read from the local database.
 - **Performance**: Heavy use of `useMemo` and `useCallback` to prevent unnecessary re-renders in large question lists.
-- **Consistency**: All UI elements derive their style from the centralized `src/theme` system.
+- **Consistency**: Colors come from `src/theme/palette.ts`; buttons, cards, headers and segmented controls come from `src/shared/components/ui`.

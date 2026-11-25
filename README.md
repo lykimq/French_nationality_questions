@@ -13,8 +13,9 @@ A modern React Native / Expo mobile application designed to help you prepare for
 
 ### 🛠️ Advanced Tools
 
-- **Smart Search**: Find questions quickly with real-time suggestions, history, and advanced filters (chapter, search in question or explanation). A full question id such as `l26_p5_63` finds that question.
-- **Customization**: Personalize your experience with multiple color themes, 3D icons, and text formatting options.
+- **Search**: One search field that looks in questions and answers, an optional chapter filter, and recent searches (up to 50 results are shown). A full question id such as `l26_p5_63` finds that question; with a chapter selected, only that chapter is searched.
+- **Answers**: Shown as paragraphs and bullet lists; answers that list dates are bullet lists that start with the date.
+- **Customization**: Light, dark or the device appearance, text size, line spacing, and a switch for the Google voice when cloud speech is configured.
 
 ### 🌐 Technical Excellence
 
@@ -60,14 +61,14 @@ A modern React Native / Expo mobile application designed to help you prepare for
 ├── assets              # Static assets (images, icons, splash screen)
 ├── docs                # Technical documentation and architecture
 ├── src                 # Application source code
-│   ├── config          # Global configurations (Firebase, Sentry, Icons)
+│   ├── config          # Global configurations (Firebase, App Check, Sentry)
 │   ├── data            # Question JSON files the database seed reads
 │   ├── database        # SQLite schema, seed and queries
 │   ├── navigation      # Tab and Stack navigation definitions
-│   ├── search          # Advanced search feature
+│   ├── search          # Search screen
 │   ├── settings        # User preferences and app info
 │   ├── shared          # Reusable components, hooks, contexts, and utils
-│   ├── theme           # Design system and color palettes
+│   ├── theme           # Light and dark color palettes
 │   └── welcome         # Landing and chapter browsing screens
 ├── Makefile            # Project automation commands
 ├── App.tsx             # Application entry point

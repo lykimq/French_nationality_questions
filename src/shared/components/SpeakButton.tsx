@@ -31,9 +31,7 @@ const SpeakButton: React.FC<SpeakButtonProps> = ({
     const isActive = useMemo(
         () =>
             Boolean(
-                preparedText &&
-                    isSpeaking &&
-                    speakingText === preparedText
+                preparedText && isSpeaking && speakingText === preparedText
             ),
         [isSpeaking, speakingText, preparedText]
     );
@@ -59,13 +57,7 @@ const SpeakButton: React.FC<SpeakButtonProps> = ({
             <Ionicons
                 name={isActive ? "stop-circle" : "volume-high"}
                 size={size}
-                color={
-                    disabled
-                        ? theme.colors.textMuted
-                        : isActive
-                          ? theme.colors.accent
-                          : theme.colors.primary
-                }
+                color={disabled ? theme.colors.textMuted : theme.colors.primary}
             />
         </TouchableOpacity>
     );

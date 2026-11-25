@@ -15,6 +15,7 @@ const ICON_SIZE = 24;
 type ButtonProps = {
     onPress: () => void;
     accessibilityLabel: string;
+    disabled?: boolean;
     style?: StyleProp<ViewStyle>;
 } & (
     | { variant: "ghost"; label: string }
@@ -23,26 +24,27 @@ type ButtonProps = {
 
 const Button: React.FC<ButtonProps> = (props) => {
     const { theme } = useTheme();
-    const { onPress, accessibilityLabel, style } = props;
+    const { onPress, accessibilityLabel, disabled = false, style } = props;
+    const color = disabled
+        ? theme.colors.textMuted
+        : props.variant === "icon"
+          ? theme.colors.text
+          : theme.colors.primary;
 
     return (
         <TouchableOpacity
             onPress={onPress}
+            disabled={disabled}
             style={[styles.base, style]}
             activeOpacity={0.6}
             accessibilityRole="button"
             accessibilityLabel={accessibilityLabel}
+            accessibilityState={{ disabled }}
         >
             {props.variant === "icon" ? (
-                <Ionicons
-                    name={props.icon}
-                    size={ICON_SIZE}
-                    color={theme.colors.text}
-                />
+                <Ionicons name={props.icon} size={ICON_SIZE} color={color} />
             ) : (
-                <FormattedText
-                    style={{ color: theme.colors.primary, fontWeight: "600" }}
-                >
+                <FormattedText style={{ color, fontWeight: "600" }}>
                     {props.label}
                 </FormattedText>
             )}

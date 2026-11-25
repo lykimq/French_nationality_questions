@@ -9,7 +9,6 @@ import SettingsStack from "./SettingsStack";
 import { DataLoadingScreen } from "../shared/components";
 import { useData } from "../shared/contexts/DataContext";
 import { useTheme } from "../shared/contexts/ThemeContext";
-import { useIcons } from "../shared/contexts/IconContext";
 import type { TabBarIconProps } from "../types";
 
 type IoniconName = React.ComponentProps<typeof Ionicons>["name"];
@@ -25,7 +24,6 @@ const tabLabels = {
 const AppTabs = () => {
     const { isDataLoading, dataLoadingError } = useData();
     const { theme } = useTheme();
-    const { getIconName } = useIcons();
 
     if (isDataLoading || dataLoadingError) {
         return (
@@ -36,15 +34,8 @@ const AppTabs = () => {
         );
     }
 
-    const renderTabIcon = (
-        iconKey: "home" | "search" | "settings",
-        color: string
-    ) => (
-        <Ionicons
-            name={getIconName(iconKey) as IoniconName}
-            size={22}
-            color={color}
-        />
+    const renderTabIcon = (icon: IoniconName, color: string) => (
+        <Ionicons name={icon} size={22} color={color} />
     );
 
     return (

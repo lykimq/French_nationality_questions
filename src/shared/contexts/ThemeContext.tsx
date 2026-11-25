@@ -1,25 +1,21 @@
 import React, {
     createContext,
+    useCallback,
     useContext,
-    useState,
     useEffect,
+    useMemo,
+    useState,
     ReactNode,
 } from "react";
 import { useColorScheme } from "react-native";
 import { StatusBar } from "expo-status-bar";
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { useIcons } from "./IconContext";
 import { createLogger } from "../utils/logger";
-import type {
-    ThemeMode,
-    ThemePreference,
-    Theme,
-    IconMapping,
-} from "../../types";
+import type { ThemeMode, ThemePreference, Theme } from "../../types";
 import { palettes } from "../../theme/palette";
 
 interface ThemeContextType {
-    theme: Theme & { icons: IconMapping };
+    theme: Theme;
     themeMode: ThemeMode;
     themePreference: ThemePreference;
     setThemePreference: (preference: ThemePreference) => void;
@@ -35,11 +31,6 @@ export const useTheme = (): ThemeContextType => {
     return context;
 };
 
-// Theme provider component
-interface ThemeProviderProps {
-    children: ReactNode;
-}
-
 const THEME_STORAGE_KEY = "@french_app_theme";
 const THEME_PREFERENCES: readonly ThemePreference[] = [
     "light",
@@ -49,8 +40,9 @@ const THEME_PREFERENCES: readonly ThemePreference[] = [
 
 const logger = createLogger("ThemeContext");
 
-// Internal theme provider that requires IconContext
-const ThemeProviderInternal: React.FC<ThemeProviderProps> = ({ children }) => {
+export const ThemeProvider: React.FC<{ children: ReactNode }> = ({
+    children,
+}) => {
     const [themePreference, setThemePreferenceState] =
         useState<ThemePreference>("system");
     const systemScheme = useColorScheme();
@@ -60,55 +52,6 @@ const ThemeProviderInternal: React.FC<ThemeProviderProps> = ({ children }) => {
                 ? "dark"
                 : "light"
             : themePreference;
-
-    // Get icons from IconContext with better error handling
-    let icons: IconMapping;
-
-    try {
-        const iconContext = useIcons();
-        icons = iconContext.icons;
-    } catch (error) {
-        // Provide fallback icons to prevent runtime errors
-        icons = {
-            home: "home",
-            search: "search",
-            settings: "settings",
-            categories: "grid",
-            chevronDown: "chevron-down",
-            chevronUp: "chevron-up",
-            chevronForward: "chevron-forward",
-            chevronBack: "chevron-back",
-            close: "close",
-            textFormat: "text",
-            share: "share-social",
-            star: "star",
-            info: "information-circle",
-            refresh: "refresh",
-            sun: "sunny",
-            moon: "moon",
-            palette: "color-palette",
-            expand: "expand",
-            collapse: "contract",
-            analytics: "analytics",
-            helpCircle: "help-circle",
-            time: "time",
-            checkmark: "checkmark",
-            checkmarkCircle: "checkmark-circle",
-            play: "play",
-            trophy: "trophy",
-            eye: "eye",
-            bulb: "bulb",
-            alertCircle: "alert-circle",
-            trendingUp: "trending-up",
-            shuffle: "shuffle",
-            bug: "bug",
-            grid: "grid",
-            flash: "flash",
-            people: "people",
-            chatbox: "chatbox",
-            arrowBack: "arrow-back",
-        };
-    }
 
     useEffect(() => {
         const loadTheme = async () => {
@@ -128,7 +71,7 @@ const ThemeProviderInternal: React.FC<ThemeProviderProps> = ({ children }) => {
         loadTheme();
     }, []);
 
-    const setThemePreference = React.useCallback(
+    const setThemePreference = useCallback(
         async (preference: ThemePreference) => {
             setThemePreferenceState(preference);
             try {
@@ -140,18 +83,14 @@ const ThemeProviderInternal: React.FC<ThemeProviderProps> = ({ children }) => {
         []
     );
 
-    const value: ThemeContextType = React.useMemo(
+    const value: ThemeContextType = useMemo(
         () => ({
-            theme: {
-                mode: themeMode,
-                colors: palettes[themeMode],
-                icons,
-            },
+            theme: { mode: themeMode, colors: palettes[themeMode] },
             themeMode,
             themePreference,
             setThemePreference,
         }),
-        [themeMode, themePreference, icons, setThemePreference]
+        [themeMode, themePreference, setThemePreference]
     );
 
     return (
@@ -160,11 +99,6 @@ const ThemeProviderInternal: React.FC<ThemeProviderProps> = ({ children }) => {
             {children}
         </ThemeContext.Provider>
     );
-};
-
-// Wrapper that ensures IconContext is available
-export const ThemeProvider: React.FC<ThemeProviderProps> = ({ children }) => {
-    return <ThemeProviderInternal>{children}</ThemeProviderInternal>;
 };
 
 export default ThemeProvider;

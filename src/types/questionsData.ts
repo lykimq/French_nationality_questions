@@ -1,4 +1,7 @@
+import type { Ionicons } from "@expo/vector-icons";
 import type { Question } from "../welcome/types";
+
+export type IoniconName = keyof typeof Ionicons.glyphMap;
 
 /** A section heading of a chapter; grouping headings have no questions of their own. */
 export interface GroupSection {
@@ -12,7 +15,7 @@ export interface QuestionGroup {
     readonly id: string;
     readonly title: string;
     readonly description: string;
-    readonly icon: string;
+    readonly icon: IoniconName;
     /** In livret order; empty for the personal questions. */
     readonly sections: readonly GroupSection[];
     /** In reading order. */

@@ -1,7 +1,7 @@
 import React from "react";
 import { StyleSheet, View } from "react-native";
 import { useTheme } from "../../shared/contexts/ThemeContext";
-import { FormattedText } from "../../shared/components";
+import { Card, FormattedText } from "../../shared/components";
 
 interface SettingsSectionProps {
     title: string;
@@ -21,17 +21,7 @@ const SettingsSection: React.FC<SettingsSectionProps> = ({
             >
                 {title}
             </FormattedText>
-            <View
-                style={[
-                    styles.body,
-                    {
-                        backgroundColor: theme.colors.card,
-                        borderColor: theme.colors.border,
-                    },
-                ]}
-            >
-                {children}
-            </View>
+            <Card style={styles.body}>{children}</Card>
         </View>
     );
 };
@@ -47,8 +37,6 @@ const styles = StyleSheet.create({
         marginLeft: 4,
     },
     body: {
-        borderWidth: StyleSheet.hairlineWidth,
-        borderRadius: 12,
         padding: 12,
         gap: 12,
     },

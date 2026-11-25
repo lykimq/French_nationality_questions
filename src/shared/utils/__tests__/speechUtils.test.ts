@@ -1,7 +1,6 @@
 import {
     classifyVoiceGender,
     getDefaultVoiceId,
-    getVoiceGenderLabel,
     isFrenchVoice,
     prepareTextForSpeech,
     resolveSelectedVoiceId,
@@ -148,14 +147,6 @@ describe("speechUtils", () => {
 
         it("returns empty string for blank input", () => {
             expect(prepareTextForSpeech("   ")).toBe("");
-        });
-    });
-
-    describe("getVoiceGenderLabel", () => {
-        it("returns French labels", () => {
-            expect(getVoiceGenderLabel("male")).toBe("Homme");
-            expect(getVoiceGenderLabel("female")).toBe("Femme");
-            expect(getVoiceGenderLabel("unknown")).toBe("Voix");
         });
     });
 });

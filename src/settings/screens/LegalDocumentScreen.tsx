@@ -3,7 +3,7 @@ import { StyleSheet, View, ScrollView } from "react-native";
 import { useRoute, useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { useTheme } from "../../shared/contexts/ThemeContext";
-import { ScreenHeader } from "../../shared/components";
+import { Card, ScreenHeader } from "../../shared/components";
 import { sharedStyles } from "../../shared/utils";
 import { PrivacyPolicy, TermsOfService } from "../../shared/constants";
 
@@ -51,18 +51,13 @@ const LegalDocumentScreen: React.FC = () => {
                 contentContainerStyle={styles.scrollContent}
                 showsVerticalScrollIndicator={true}
             >
-                <View
-                    style={[
-                        styles.contentContainer,
-                        { backgroundColor: theme.colors.card },
-                    ]}
-                >
+                <Card style={styles.contentContainer}>
                     {type === "privacy" ? (
                         <PrivacyPolicy theme={theme} />
                     ) : (
                         <TermsOfService theme={theme} />
                     )}
-                </View>
+                </Card>
             </ScrollView>
         </View>
     );
@@ -78,8 +73,6 @@ const styles = StyleSheet.create({
     },
     contentContainer: {
         padding: 20,
-        borderRadius: 12,
-        ...sharedStyles.mediumShadow,
     },
 });
 

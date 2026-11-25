@@ -56,9 +56,6 @@ const FEMALE_IDENTIFIERS = [
     "com.apple.ttsbundle.amelie-compact",
 ];
 
-export const SPEECH_PREVIEW_TEXT =
-    "Bonjour. Ceci est un exemple de voix française.";
-
 export const DEFAULT_SPEECH_RATE = 0.95;
 
 export const isFrenchVoice = (voice: SpeechVoiceInput): boolean =>
@@ -192,15 +189,4 @@ export const prepareTextForSpeech = (text: string): string => {
         .trim();
 
     return prepared;
-};
-
-export const getVoiceGenderLabel = (gender: VoiceGender): string => {
-    switch (gender) {
-        case "male":
-            return "Homme";
-        case "female":
-            return "Femme";
-        default:
-            return "Voix";
-    }
 };

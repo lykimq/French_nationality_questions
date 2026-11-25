@@ -187,13 +187,3 @@ export const stopCloudSpeech = async (): Promise<void> => {
         currentSound = null;
     }
 };
-
-export const clearCloudSpeechCache = async (): Promise<void> => {
-    if (!FileSystem.cacheDirectory) return;
-    const info = await FileSystem.getInfoAsync(CACHE_DIR);
-    if (info.exists) {
-        await FileSystem.deleteAsync(CACHE_DIR, { idempotent: true });
-    }
-    speechFileIndex.clear();
-    cacheDirReady = false;
-};

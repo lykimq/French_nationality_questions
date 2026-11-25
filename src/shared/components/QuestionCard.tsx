@@ -5,6 +5,7 @@ import ExplanationView from "./ExplanationView";
 import FormattedText from "./FormattedText";
 import SpeakButton from "./SpeakButton";
 import QuestionNumberBadge from "./QuestionNumberBadge";
+import { Card } from "./ui";
 import { useTheme } from "../contexts/ThemeContext";
 import { QuestionCardProps } from "../../types";
 
@@ -17,7 +18,7 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
     explanation,
     alwaysExpanded = false,
 }) => {
-    const [expanded, setExpanded] = useState(alwaysExpanded);
+    const [expanded, setExpanded] = useState(false);
     const { theme } = useTheme();
     const isExpanded = alwaysExpanded || expanded;
 
@@ -33,15 +34,7 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
     const explanationText = explanation ?? "";
 
     return (
-        <View
-            style={[
-                styles.card,
-                {
-                    backgroundColor: theme.colors.card,
-                    borderColor: theme.colors.border,
-                },
-            ]}
-        >
+        <Card style={styles.card}>
             <View style={styles.header}>
                 <Pressable
                     style={styles.questionPressable}
@@ -98,15 +91,12 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
                     <ExplanationView text={explanationText} />
                 </View>
             )}
-        </View>
+        </Card>
     );
 };
 
 const styles = StyleSheet.create({
     card: {
-        borderRadius: 12,
-        borderWidth: StyleSheet.hairlineWidth,
-        padding: 16,
         marginBottom: 12,
     },
     header: {

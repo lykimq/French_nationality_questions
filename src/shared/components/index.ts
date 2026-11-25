@@ -1,7 +1,7 @@
 export { default as FormattedText } from "./FormattedText";
 export { default as SpeakButton } from "./SpeakButton";
 export { default as DataLoadingScreen } from "./DataLoadingScreen";
-export { Button, ScreenHeader, SegmentedControl } from "./ui";
+export { Button, Card, ScreenHeader, SegmentedControl } from "./ui";
 export { default as QuestionCard } from "./QuestionCard";
 export { default as QuestionNumberBadge } from "./QuestionNumberBadge";
 export type {
@@ -11,11 +11,9 @@ export type {
 export { default as QuestionListRow } from "./QuestionListRow";
 export type { QuestionListRowProps } from "./QuestionListRow";
 export { default as SlideQuestionView } from "./SlideQuestionView";
-export { default as Icon3D } from "./Icon3D";
 export { default as QuestionListModal } from "./QuestionListModal";
 export { default as GlobalSearchBar } from "./GlobalSearchBar";
 export { ErrorBoundary } from "./ErrorBoundary";
-export type { Icon3DProps } from "./Icon3D";
 export type {
     QuestionListModalProps,
     QuestionListItem,

@@ -11,15 +11,13 @@ import {
     Dimensions,
     StyleSheet,
     ScrollView,
-    TouchableOpacity,
 } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
 import { useTheme } from "../contexts/ThemeContext";
 import { useStopSpeechOnChange } from "../contexts/SpeechContext";
-import { useIcon3D } from "../hooks";
 import QuestionCard from "./QuestionCard";
 import FormattedText from "./FormattedText";
-import Icon3D from "./Icon3D";
+import { Button } from "./ui";
 import QuestionListModal, { type QuestionListItem } from "./QuestionListModal";
 import type { Question } from "../../welcome/types";
 const { width: SCREEN_WIDTH } = Dimensions.get("window");
@@ -52,15 +50,11 @@ const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
     hasPrevious,
 }) => {
     const { theme } = useTheme();
-    const { getIcon } = useIcon3D();
     const translateX = useRef(new Animated.Value(0)).current;
     const opacity = useRef(new Animated.Value(1)).current;
     const scrollViewRef = useRef<ScrollView>(null);
     const [isAnimating, setIsAnimating] = useState(false);
     const [isQuestionListVisible, setIsQuestionListVisible] = useState(false);
-
-    const chevronBackIcon = getIcon("chevronBack");
-    const chevronForwardIcon = getIcon("chevronForward");
 
     useStopSpeechOnChange(question?.id ?? null);
 
@@ -202,7 +196,6 @@ const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
 
     if (!question) return null;
 
-
     return (
         <View
             style={[
@@ -220,24 +213,13 @@ const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
                     },
                 ]}
             >
-                <TouchableOpacity
-                    style={styles.navButton}
+                <Button
+                    variant="icon"
+                    icon="chevron-back"
+                    accessibilityLabel="Question précédente"
                     onPress={handlePreviousPress}
                     disabled={!hasPrevious}
-                >
-                    <Icon3D
-                        name={chevronBackIcon.name}
-                        size={20}
-                        color={
-                            !hasPrevious
-                                ? theme.colors.textMuted
-                                : theme.colors.primary
-                        }
-                        variant={
-                            hasPrevious ? chevronBackIcon.variant : "default"
-                        }
-                    />
-                </TouchableOpacity>
+                />
                 <View style={styles.navigationInfo}>
                     {title && (
                         <FormattedText
@@ -260,45 +242,21 @@ const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
                         </FormattedText>
                     </View>
                     {totalCount > 1 && (
-                        <TouchableOpacity
-                            style={[
-                                styles.jumpButton,
-                                {
-                                    backgroundColor:
-                                        theme.colors.primary + "20",
-                                },
-                            ]}
+                        <Button
+                            variant="ghost"
+                            label="Liste des questions"
+                            accessibilityLabel="Ouvrir la liste des questions"
                             onPress={() => setIsQuestionListVisible(true)}
-                        >
-                            <FormattedText
-                                style={[
-                                    styles.jumpButtonText,
-                                    { color: theme.colors.primary },
-                                ]}
-                            >
-                                Liste des questions
-                            </FormattedText>
-                        </TouchableOpacity>
+                        />
                     )}
                 </View>
-                <TouchableOpacity
-                    style={styles.navButton}
+                <Button
+                    variant="icon"
+                    icon="chevron-forward"
+                    accessibilityLabel="Question suivante"
                     onPress={handleNextPress}
                     disabled={!hasNext}
-                >
-                    <Icon3D
-                        name={chevronForwardIcon.name}
-                        size={20}
-                        color={
-                            !hasNext
-                                ? theme.colors.textMuted
-                                : theme.colors.primary
-                        }
-                        variant={
-                            hasNext ? chevronForwardIcon.variant : "default"
-                        }
-                    />
-                </TouchableOpacity>
+                />
             </View>
 
             {/* Progress Bar */}
@@ -383,9 +341,6 @@ const styles = StyleSheet.create({
         borderBottomWidth: 1,
         zIndex: 1,
     },
-    navButton: {
-        padding: 10,
-    },
     navigationInfo: {
         flex: 1,
         alignItems: "center",
@@ -432,17 +387,6 @@ const styles = StyleSheet.create({
     progressBarFill: {
         height: "100%",
         borderRadius: 2,
-    },
-    jumpButton: {
-        marginTop: 6,
-        paddingVertical: 4,
-        paddingHorizontal: 12,
-        borderRadius: 6,
-        alignSelf: "center",
-    },
-    jumpButtonText: {
-        fontSize: 12,
-        fontWeight: "500",
     },
 });
 

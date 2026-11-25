@@ -1,8 +1,9 @@
 import React from "react";
-import { StyleSheet, TouchableOpacity } from "react-native";
+import { StyleSheet } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useTheme } from "../contexts/ThemeContext";
 import FormattedText from "./FormattedText";
+import { Card } from "./ui";
 
 interface GlobalSearchBarProps {
     onPress: () => void;
@@ -12,24 +13,16 @@ const GlobalSearchBar: React.FC<GlobalSearchBarProps> = ({ onPress }) => {
     const { theme } = useTheme();
 
     return (
-        <TouchableOpacity
-            activeOpacity={0.8}
+        <Card
             onPress={onPress}
-            accessibilityRole="search"
             accessibilityLabel="Rechercher une question"
-            style={[
-                styles.container,
-                {
-                    backgroundColor: theme.colors.card,
-                    borderColor: theme.colors.border,
-                },
-            ]}
+            style={styles.container}
         >
             <Ionicons name="search" size={20} color={theme.colors.textMuted} />
             <FormattedText style={{ color: theme.colors.textMuted }}>
                 Rechercher une question
             </FormattedText>
-        </TouchableOpacity>
+        </Card>
     );
 };
 
@@ -38,10 +31,8 @@ const styles = StyleSheet.create({
         flexDirection: "row",
         alignItems: "center",
         gap: 10,
-        paddingHorizontal: 14,
         minHeight: 48,
-        borderRadius: 12,
-        borderWidth: StyleSheet.hairlineWidth,
+        paddingVertical: 12,
         marginBottom: 20,
     },
 });

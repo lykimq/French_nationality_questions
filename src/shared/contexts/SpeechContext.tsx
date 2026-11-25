@@ -27,7 +27,6 @@ import {
     resolveSelectedVoiceId,
     resolveSpeechVoiceParam,
     selectCuratedVoices,
-    SPEECH_PREVIEW_TEXT,
     type CuratedSpeechVoice,
 } from "../utils/speechUtils";
 import { formatCallableError } from "../utils/callableErrorUtils";
@@ -124,7 +123,9 @@ type DeviceVoice = Awaited<
 const fetchDeviceVoices = async (): Promise<DeviceVoice[]> => {
     let voices = await Speech.getAvailableVoicesAsync();
     if (voices.length === 0) {
-        await new Promise((resolve) => setTimeout(resolve, VOICE_RETRY_DELAY_MS));
+        await new Promise((resolve) =>
+            setTimeout(resolve, VOICE_RETRY_DELAY_MS)
+        );
         voices = await Speech.getAvailableVoicesAsync();
     }
     return voices;
@@ -160,10 +161,8 @@ interface SpeechContextType {
     hasFrenchVoices: boolean;
     isCloudSpeechEnabled: boolean;
     setSpeechEngine: (engine: SpeechEngine) => void;
-    setSelectedVoiceId: (voiceId: string) => void;
     speak: (text: string) => void;
     stop: () => void;
-    previewVoice: () => void;
 }
 
 const SpeechContext = createContext<SpeechContextType | undefined>(undefined);
@@ -251,7 +250,10 @@ export const SpeechProvider: React.FC<{ children: React.ReactNode }> = ({
     }, []);
 
     const saveSettings = useCallback(async (newSettings: SpeechSettings) => {
-        const normalized = normalizeSettings(newSettings, deviceVoicesRef.current);
+        const normalized = normalizeSettings(
+            newSettings,
+            deviceVoicesRef.current
+        );
         try {
             await AsyncStorage.setItem(STORAGE_KEY, JSON.stringify(normalized));
         } catch (error) {
@@ -426,20 +428,6 @@ export const SpeechProvider: React.FC<{ children: React.ReactNode }> = ({
         [saveSettings]
     );
 
-    const setSelectedVoiceId = useCallback(
-        (voiceId: string) => {
-            void saveSettings({
-                ...settingsRef.current,
-                selectedVoiceId: voiceId,
-            });
-        },
-        [saveSettings]
-    );
-
-    const previewVoice = useCallback(() => {
-        speak(SPEECH_PREVIEW_TEXT);
-    }, [speak]);
-
     useEffect(() => {
         return () => {
             void Speech.stop();
@@ -460,14 +448,14 @@ export const SpeechProvider: React.FC<{ children: React.ReactNode }> = ({
                 : deviceVoices.length > 0,
         isCloudSpeechEnabled: isCloudSpeechAvailable(),
         setSpeechEngine,
-        setSelectedVoiceId,
         speak,
         stop,
-        previewVoice,
     };
 
     return (
-        <SpeechContext.Provider value={value}>{children}</SpeechContext.Provider>
+        <SpeechContext.Provider value={value}>
+            {children}
+        </SpeechContext.Provider>
     );
 };
 

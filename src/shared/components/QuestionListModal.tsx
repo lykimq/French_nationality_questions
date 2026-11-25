@@ -7,9 +7,8 @@ import {
     TouchableOpacity,
 } from "react-native";
 import { useTheme } from "../contexts/ThemeContext";
-import { useIcon3D } from "../hooks";
 import FormattedText from "./FormattedText";
-import Icon3D from "./Icon3D";
+import { Button } from "./ui";
 import QuestionNumberBadge from "./QuestionNumberBadge";
 
 export interface QuestionListItem {
@@ -38,9 +37,7 @@ const QuestionListModal: React.FC<QuestionListModalProps> = ({
     title = "Liste des questions",
 }) => {
     const { theme } = useTheme();
-    const { getIcon } = useIcon3D();
     const questionListRef = useRef<FlatList>(null);
-    const closeIcon = getIcon("close");
 
     useEffect(() => {
         if (visible && questionListRef.current && questions.length > 0) {
@@ -154,17 +151,12 @@ const QuestionListModal: React.FC<QuestionListModalProps> = ({
                         >
                             {title} ({totalCount})
                         </FormattedText>
-                        <TouchableOpacity
+                        <Button
+                            variant="icon"
+                            icon="close"
+                            accessibilityLabel="Fermer la liste"
                             onPress={onClose}
-                            style={styles.closeButton}
-                        >
-                            <Icon3D
-                                name={closeIcon.name}
-                                size={24}
-                                color={theme.colors.text}
-                                variant={closeIcon.variant}
-                            />
-                        </TouchableOpacity>
+                        />
                     </View>
                     <FlatList
                         ref={questionListRef}
@@ -218,9 +210,6 @@ const styles = StyleSheet.create({
     modalTitle: {
         fontSize: 18,
         fontWeight: "600",
-    },
-    closeButton: {
-        padding: 4,
     },
     questionList: {
         flex: 1,
