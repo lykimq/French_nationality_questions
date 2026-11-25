@@ -4,18 +4,12 @@
  */
 
 import type {
-    CategoryRow,
     ChapterRow,
     QuestionRow,
     SectionKeywordRow,
     SectionRow,
 } from "../types";
 import { normalizeQuestionText } from "../utils/fingerprint";
-import {
-    CANONICAL_CATEGORIES,
-    CHAPTER_TO_CATEGORY_MAP,
-    PERSONAL_CATEGORY_ID,
-} from "./categories";
 import {
     LIVRET_QA_DIRECTORY,
     loadSeedSources,
@@ -25,7 +19,6 @@ import {
 } from "./sources";
 
 export interface SeedRows {
-    readonly categories: readonly CategoryRow[];
     readonly chapters: readonly ChapterRow[];
     readonly sections: readonly SectionRow[];
     readonly sectionKeywords: readonly SectionKeywordRow[];
@@ -88,7 +81,6 @@ const personalQuestionRows = (
         checkText(q, PERSONAL_QUESTIONS_FILE);
         return {
             id: q.id,
-            category_id: PERSONAL_CATEGORY_ID,
             section_id: null,
             question: q.question,
             explanation: q.explanation,
@@ -128,7 +120,6 @@ const checkKeywords = (
 const livretSectionQuestionRows = (
     section: SectionRow,
     qa: LivretQaSection,
-    categoryId: string,
     fingerprints: Fingerprints
 ): QuestionRow[] =>
     qa.questions.map((q, i) => {
@@ -145,7 +136,6 @@ const livretSectionQuestionRows = (
         }
         return {
             id: q.id,
-            category_id: categoryId,
             section_id: section.id,
             question: q.question,
             explanation: q.explanation,
@@ -168,10 +158,6 @@ const livretRows = (
     const questions: QuestionRow[] = [];
     const keywords: SectionKeywordRow[] = [];
     for (const [chapterId, file] of Object.entries(sources.livretQa)) {
-        const categoryId = CHAPTER_TO_CATEGORY_MAP[chapterId];
-        if (categoryId === undefined) {
-            throw new Error(`Q&A file for unknown chapter "${chapterId}"`);
-        }
         for (const [sectionId, qa] of Object.entries(file.sections)) {
             const section = sectionsById.get(sectionId);
             if (section?.chapter_id !== chapterId || section.body === null) {
@@ -187,12 +173,7 @@ const livretRows = (
                 }))
             );
             questions.push(
-                ...livretSectionQuestionRows(
-                    section,
-                    qa,
-                    categoryId,
-                    fingerprints
-                )
+                ...livretSectionQuestionRows(section, qa, fingerprints)
             );
         }
     }
@@ -234,7 +215,6 @@ export const buildSeedRows = (
     checkUnique(questions, (q) => q.id, "id");
     checkUnique(questions, (q) => q.content_fingerprint, "text");
     return {
-        categories: CANONICAL_CATEGORIES,
         chapters: sources.structure.chapters,
         sections: sources.structure.sections,
         sectionKeywords: livret.keywords,

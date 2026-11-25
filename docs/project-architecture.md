@@ -29,7 +29,8 @@ graph TD
 
     %% Key Screens
     HomeStack --> HomeScreen[HomeScreen]
-    HomeStack --> CatScreen[CategoryQuestions]
+    HomeStack --> GroupScreen[Group]
+    GroupScreen --> GroupQuestions[GroupQuestions]
 ```
 
 ---

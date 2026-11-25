@@ -1,5 +1,5 @@
 /**
- * Schema creation and upgrades from v1 and v2, run on an in-memory SQLite.
+ * Schema creation and upgrades from v1 to v3, run on an in-memory SQLite.
  */
 
 import Database from "better-sqlite3";
@@ -46,21 +46,38 @@ const V2_SQL = `
         'f.json',NULL,NULL,1,0,'fp-old');
 `;
 
+// Schema v3 questions table, which v4 rebuilt without category_id (commit 544cfe8).
+const V3_SQL = `
+    CREATE TABLE categories (id TEXT PRIMARY KEY, title TEXT NOT NULL, icon TEXT,
+        description TEXT, sort_order INTEGER NOT NULL DEFAULT 0);
+    CREATE TABLE questions (
+        id TEXT PRIMARY KEY, category_id TEXT NOT NULL REFERENCES categories(id),
+        section_id TEXT, question TEXT NOT NULL, explanation TEXT NOT NULL,
+        source TEXT NOT NULL CHECK(source IN ('livret_2026','vie_personnelle')),
+        source_file TEXT NOT NULL, source_page_start INTEGER, source_page_end INTEGER,
+        sort_order INTEGER NOT NULL DEFAULT 0, content_fingerprint TEXT NOT NULL);
+    CREATE TABLE db_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+    INSERT INTO db_meta VALUES ('schema_version','3'), ('seeded_at','2026-11-25'),
+        ('seed_version','4');
+    INSERT INTO categories VALUES ('c','C',NULL,NULL,0);
+    INSERT INTO questions VALUES ('old','c',NULL,'Q','E','livret_2026',
+        'f.json',NULL,NULL,0,'fp-old');
+`;
+
 const insertQuestion = (
     db: Database.Database,
     pages: [number | null, number | null]
 ): void => {
     db.prepare(
-        `INSERT INTO questions (id, category_id, question, explanation, source,
+        `INSERT INTO questions (id, question, explanation, source,
              source_file, source_page_start, source_page_end, content_fingerprint)
-         VALUES (?, 'c', 'Q', 'E', 'livret_2026', 'p-06.md', ?, ?, ?)`
+         VALUES (?, 'Q', 'E', 'livret_2026', 'p-06.md', ?, ?, ?)`
     ).run(`q${pages.join("-")}`, pages[0], pages[1], `fp${pages.join("-")}`);
 };
 
-const openWithCategory = (): Database.Database => {
+const openWithSchema = (): Database.Database => {
     const db = new Database(":memory:");
     applySchema(db);
-    db.exec("INSERT INTO categories (id, title) VALUES ('c', 'C')");
     return db;
 };
 
@@ -68,6 +85,7 @@ describe("schema upgrade", () => {
     it.each([
         ["v1", V1_SQL],
         ["v2", V2_SQL],
+        ["v3", V3_SQL],
     ])(
         "rebuilds %s content tables and marks the database for re-seed",
         (_, oldSql) => {
@@ -75,12 +93,11 @@ describe("schema upgrade", () => {
             db.exec(oldSql);
 
             applySchema(db);
-            db.exec("INSERT INTO categories (id, title) VALUES ('c', 'C')");
             insertQuestion(db, [6, 6]);
             db.prepare(
-                `INSERT INTO questions (id, category_id, question, explanation, source,
+                `INSERT INTO questions (id, question, explanation, source,
                  source_file, content_fingerprint)
-             VALUES ('vp', 'c', 'Q2', 'E', 'vie_personnelle', 'v.json', 'fp-vp')`
+             VALUES ('vp', 'Q2', 'E', 'vie_personnelle', 'v.json', 'fp-vp')`
             ).run();
 
             const meta = Object.fromEntries(
@@ -107,12 +124,12 @@ describe("questions page check", () => {
         [80, LIVRET_LAST_PAGE + 1],
         [6, null],
     ])("rejects source pages %p-%p", (start, end) => {
-        const db = openWithCategory();
+        const db = openWithSchema();
         expect(() => insertQuestion(db, [start, end])).toThrow(/CHECK/);
     });
 
     it("accepts a page range inside the livret or no pages", () => {
-        const db = openWithCategory();
+        const db = openWithSchema();
         insertQuestion(db, [LIVRET_LAST_PAGE, LIVRET_LAST_PAGE]);
         insertQuestion(db, [null, null]);
         expect(db.prepare("SELECT COUNT(*) AS n FROM questions").get()).toEqual(

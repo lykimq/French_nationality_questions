@@ -34,14 +34,14 @@ const QuestionSearchScreen = () => {
                 <View style={styles.resultHeader}>
                     <FormattedText
                         style={[
-                            styles.categoryTag,
+                            styles.groupTag,
                             {
                                 color: theme.colors.primary,
                                 backgroundColor: theme.colors.primary + "15",
                             },
                         ]}
                     >
-                        {item.categoryTitle}
+                        {item.groupTitle}
                     </FormattedText>
                 </View>
                 <QuestionCard
@@ -209,7 +209,7 @@ const styles = StyleSheet.create({
         alignItems: "center",
         marginBottom: 8,
     },
-    categoryTag: {
+    groupTag: {
         fontSize: 11,
         fontWeight: "bold",
         paddingHorizontal: 8,

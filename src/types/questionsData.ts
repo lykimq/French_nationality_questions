@@ -1,23 +1,25 @@
 import type { Question } from "../welcome/types";
-// French question - simple string-based question
-export interface FrenchQuestion extends Omit<
-    Question,
-    "question" | "explanation"
-> {
-    readonly question: string;
-    readonly explanation: string;
-}
 
-// French category - contains French questions
-export interface FrenchCategory {
+/** A section heading of a chapter and the number of questions written from it. */
+export interface GroupSection {
     readonly id: string;
     readonly title: string;
-    readonly icon: string;
-    readonly description: string;
-    readonly questions: readonly FrenchQuestion[];
+    readonly level: number;
+    readonly questionCount: number;
 }
 
-// French questions data structure
-export interface FrenchQuestionsData {
-    readonly categories: readonly FrenchCategory[];
+/** A livret chapter, or the personal interview questions. */
+export interface QuestionGroup {
+    readonly id: string;
+    readonly title: string;
+    readonly description: string;
+    readonly icon: string;
+    /** In livret order; empty for the personal questions. */
+    readonly sections: readonly GroupSection[];
+    /** In reading order. */
+    readonly questions: readonly Question[];
+}
+
+export interface QuestionsData {
+    readonly groups: readonly QuestionGroup[];
 }

@@ -29,7 +29,7 @@ export const SearchSuggestions: React.FC<SearchSuggestionsProps> = ({
 
     const getIconForSuggestion = (type: string) => {
         switch (type) {
-            case "category":
+            case "group":
                 return categoriesIcon?.name || "folder";
             case "id":
                 return helpIcon?.name || "help-circle";

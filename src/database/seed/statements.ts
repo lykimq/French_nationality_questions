@@ -6,7 +6,7 @@
 import type { SeedRows } from "./plan";
 
 /** Bump when the seeded content changes, so installed apps re-seed. */
-export const SEED_VERSION = 4;
+export const SEED_VERSION = 5;
 
 export type SeedValue = string | number | null;
 
@@ -22,7 +22,6 @@ const CONTENT_TABLES = [
     "questions",
     "sections",
     "chapters",
-    "categories",
 ] as const;
 
 const insertInto = <T extends object>(
@@ -50,11 +49,6 @@ export const seedStatements = (
         sql: `DELETE FROM ${table}`,
         params: [[]],
     })),
-    insertInto(
-        "categories",
-        ["id", "title", "icon", "description", "sort_order"],
-        rows.categories
-    ),
     insertInto(
         "chapters",
         ["id", "title", "sort_order", "page_start", "page_end"],
@@ -85,7 +79,6 @@ export const seedStatements = (
         "questions",
         [
             "id",
-            "category_id",
             "section_id",
             "question",
             "explanation",

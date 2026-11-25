@@ -1,64 +1,15 @@
 /**
  * Unit tests for question data processing utilities
  *
- * Purpose: Tests critical question data transformation and formatting functions:
- * - Sorting questions by ID (handles numeric and string IDs)
- * - Formatting question explanations with proper line breaks and special markers
- *
- * These utilities ensure question data is correctly processed and displayed throughout the app.
+ * Purpose: finding a question in a list and formatting explanations.
  */
 import {
-    sortQuestionsById,
     findQuestionIndexById,
     resolveQuestionIndex,
     formatExplanation,
 } from "../questionUtils";
 
 describe("questionUtils", () => {
-    describe("sortQuestionsById", () => {
-        it("should sort questions by numeric ID in ascending order", () => {
-            const questions = [
-                { id: 3, question: "Question 3" },
-                { id: 1, question: "Question 1" },
-                { id: 2, question: "Question 2" },
-            ];
-
-            const sorted = sortQuestionsById(questions);
-
-            expect(sorted[0].id).toBe(1);
-            expect(sorted[1].id).toBe(2);
-            expect(sorted[2].id).toBe(3);
-        });
-
-        it("should handle string IDs with numeric extraction", () => {
-            const questions = [
-                { id: "formation_3", question: "Question 3" },
-                { id: "formation_1", question: "Question 1" },
-                { id: "formation_2", question: "Question 2" },
-            ];
-
-            const sorted = sortQuestionsById(questions);
-
-            expect(sorted[0].id).toBe("formation_1");
-            expect(sorted[1].id).toBe("formation_2");
-            expect(sorted[2].id).toBe("formation_3");
-        });
-
-        it("should handle mixed numeric and string IDs", () => {
-            const questions = [
-                { id: 5, question: "Question 5" },
-                { id: "livret_2", question: "Question 2" },
-                { id: 1, question: "Question 1" },
-            ];
-
-            const sorted = sortQuestionsById(questions);
-
-            expect(sorted[0].id).toBe(1);
-            expect(sorted[1].id).toBe("livret_2");
-            expect(sorted[2].id).toBe(5);
-        });
-    });
-
     describe("resolveQuestionIndex", () => {
         it("prefers question id over initial index", () => {
             const questions = [
@@ -76,14 +27,14 @@ describe("questionUtils", () => {
     });
 
     describe("findQuestionIndexById", () => {
-        it("returns the sorted index for a matching question id", () => {
+        it("returns the list index, not the order of the id numbers", () => {
             const questions = [
                 { id: "rh_l_10", question: "Ten" },
                 { id: "rh_l_2", question: "Two" },
                 { id: "rh_l_1", question: "One" },
             ];
 
-            expect(findQuestionIndexById(questions, "rh_l_2")).toBe(1);
+            expect(findQuestionIndexById(questions, "rh_l_10")).toBe(0);
         });
 
         it("returns -1 when the question id is not found", () => {

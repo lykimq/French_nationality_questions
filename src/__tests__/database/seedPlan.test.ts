@@ -72,7 +72,6 @@ describe("buildSeedRows", () => {
             expect.objectContaining({
                 id: "vpi_l_1",
                 source: "vie_personnelle",
-                category_id: "vivre_en_france",
                 section_id: null,
                 source_page_start: null,
             }),

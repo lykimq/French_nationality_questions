@@ -3,10 +3,10 @@ import { View, Pressable, StyleSheet } from "react-native";
 import { useTheme } from "../shared/contexts/ThemeContext";
 import { useIcons } from "../shared/contexts/IconContext";
 import { FormattedText, Icon3D } from "../shared/components";
-import { CategoryCardProps } from "../types";
+import { GroupCardProps } from "../types";
 import { sharedStyles } from "../shared/utils";
 
-const CategoryCard: React.FC<CategoryCardProps> = ({
+const GroupCard: React.FC<GroupCardProps> = ({
     title,
     description,
     icon,
@@ -122,7 +122,7 @@ const CategoryCard: React.FC<CategoryCardProps> = ({
     );
 };
 
-export default CategoryCard;
+export default GroupCard;
 
 const styles = StyleSheet.create({
     card: {

@@ -7,14 +7,6 @@
 // Row types (what comes back from the DB)
 // ─────────────────────────────────────────────────────────────
 
-export interface CategoryRow {
-    readonly id: string;
-    readonly title: string;
-    readonly icon: string | null;
-    readonly description: string | null;
-    readonly sort_order: number;
-}
-
 export interface ChapterRow {
     readonly id: string;
     readonly title: string;
@@ -52,7 +44,6 @@ export type QuestionSource = "livret_2026" | "vie_personnelle";
 
 export interface QuestionRow {
     readonly id: string;
-    readonly category_id: string;
     readonly section_id: string | null;
     readonly question: string;
     readonly explanation: string;

@@ -10,7 +10,7 @@ import { createLogger } from "../utils/logger";
 import { getErrorMessage } from "../utils/errorUtils";
 import { useDatabase } from "./DatabaseContext";
 import type {
-    FrenchQuestionsData,
+    QuestionsData,
     DataContextType,
     DataProviderProps,
 } from "../../types";
@@ -18,15 +18,15 @@ import type {
 const logger = createLogger("DataContext");
 
 const DataContext = createContext<DataContextType>({
-    questionsData: { categories: [] } as FrenchQuestionsData,
+    questionsData: { groups: [] },
     isDataLoading: true,
     dataLoadingError: null,
 });
 
 export const DataProvider: React.FC<DataProviderProps> = ({ children }) => {
-    const [questionsData, setQuestionsData] = useState<FrenchQuestionsData>({
-        categories: [],
-    } as FrenchQuestionsData);
+    const [questionsData, setQuestionsData] = useState<QuestionsData>({
+        groups: [],
+    });
     const [isDataLoading, setIsDataLoading] = useState(true);
     const [dataLoadingError, setDataLoadingError] = useState<string | null>(
         null
@@ -48,7 +48,7 @@ export const DataProvider: React.FC<DataProviderProps> = ({ children }) => {
             try {
                 logger.info("Loading question data from database");
                 const frenchData = await loadAllQuestionsFromDb(db);
-                if (frenchData.categories.length === 0) {
+                if (frenchData.groups.length === 0) {
                     throw new Error("The database has no questions");
                 }
                 if (isMountedRef.current) {

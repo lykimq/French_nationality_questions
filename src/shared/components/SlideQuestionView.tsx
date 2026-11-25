@@ -242,7 +242,7 @@ const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
                     {title && (
                         <FormattedText
                             style={[
-                                styles.categoryTitle,
+                                styles.sectionTitle,
                                 { color: theme.colors.text },
                             ]}
                         >
@@ -390,7 +390,7 @@ const styles = StyleSheet.create({
         flex: 1,
         alignItems: "center",
     },
-    categoryTitle: {
+    sectionTitle: {
         fontSize: 16,
         fontWeight: "600",
         textAlign: "center",

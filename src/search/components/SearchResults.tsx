@@ -32,16 +32,14 @@ export const SearchResults: React.FC<SearchResultsProps> = ({
         ({ item: result }) => {
             return (
                 <View style={styles.resultItem}>
-                    <View style={styles.categoryLabel}>
+                    <View style={styles.groupLabel}>
                         <FormattedText
                             style={[
-                                styles.categoryLabelText,
+                                styles.groupLabelText,
                                 { color: theme.colors.primary },
                             ]}
                         >
-                            {result.categoryTitle ||
-                                result.categoryId ||
-                                "Sans catégorie"}
+                            {result.groupTitle}
                         </FormattedText>
                     </View>
                     <QuestionCard
@@ -184,13 +182,13 @@ const styles = StyleSheet.create({
     resultItem: {
         marginBottom: 16,
     },
-    categoryLabel: {
+    groupLabel: {
         flexDirection: "row",
         alignItems: "center",
         marginBottom: 8,
         gap: 6,
     },
-    categoryLabelText: {
+    groupLabelText: {
         fontSize: 13,
         fontWeight: "600",
         textTransform: "uppercase",

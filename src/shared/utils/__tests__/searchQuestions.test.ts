@@ -13,7 +13,6 @@ import {
 } from "../searchQuestions";
 
 const SEED_SQL = `
-    INSERT INTO categories (id, title) VALUES ('valeurs', 'Principes et valeurs');
     INSERT INTO chapters (id, title, sort_order, page_start, page_end)
         VALUES ('partie_1', 'Partie 1', 1, 6, 20);
     INSERT INTO sections (id, chapter_id, level, title, body, page_start,
@@ -21,14 +20,14 @@ const SEED_SQL = `
         VALUES ('partie_1.1', 'partie_1', 1, 'La Marseillaise', 'Texte', 8, 8, 1);
     INSERT INTO section_keywords (section_id, keyword)
         VALUES ('partie_1.1', 'Rouget de Lisle');
-    INSERT INTO questions (id, category_id, section_id, question, explanation,
+    INSERT INTO questions (id, section_id, question, explanation,
             source, source_file, source_page_start, source_page_end,
             content_fingerprint)
-        VALUES ('p1_l_1', 'valeurs', 'partie_1.1', 'Quel est l’hymne national ?',
+        VALUES ('p1_l_1', 'partie_1.1', 'Quel est l’hymne national ?',
             'L’hymne national.', 'livret_2026', 'p-08.md', 8, 8, 'fp1');
-    INSERT INTO questions (id, category_id, question, explanation, source,
+    INSERT INTO questions (id, question, explanation, source,
             source_file, content_fingerprint)
-        VALUES ('vpi_l_127', 'valeurs', 'Qu’est-ce qu’une devise ?',
+        VALUES ('vpi_l_127', 'Qu’est-ce qu’une devise ?',
             'Liberté, Égalité, Fraternité.', 'vie_personnelle', 'vp.json', 'fp2');
 `;
 

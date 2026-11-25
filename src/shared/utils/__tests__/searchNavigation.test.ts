@@ -1,67 +1,58 @@
 import {
     openSearchResult,
-    buildCategoryQuestionsParams,
+    buildGroupQuestionsParams,
     type SearchResultNavigator,
 } from "../searchNavigation";
 import type { SearchResultQuestion } from "../searchQuestions";
-import type { FrenchQuestionsData } from "../../../types/questionsData";
+import type { QuestionsData } from "../../../types/questionsData";
 
 const livretItem: SearchResultQuestion = {
     id: 1,
-    rawQuestionId: "livret_1",
+    rawQuestionId: "l26_p1_1",
     question: "Test?",
     explanation: "Exp",
-    categoryId: "cat-a",
-    categoryTitle: "Cat A",
+    groupId: "partie_1",
+    groupTitle: "Partie 1",
     contentSource: "livret_2026",
 };
 
-const questionsData: FrenchQuestionsData = {
-    categories: [
+const questionsData: QuestionsData = {
+    groups: [
         {
-            id: "cat-a",
-            title: "Cat A",
-            icon: "book",
+            id: "partie_1",
+            title: "Partie 1",
             description: "",
+            icon: "book",
+            sections: [],
             questions: [
-                {
-                    id: "livret_1",
-                    question: "Q1",
-                    explanation: "E1",
-                    categoryId: "cat-a",
-                },
-                {
-                    id: "livret_2",
-                    question: "Q2",
-                    explanation: "E2",
-                    categoryId: "cat-a",
-                },
+                { id: "l26_p1_1", question: "Q1", explanation: "E1" },
+                { id: "l26_p1_2", question: "Q2", explanation: "E2" },
             ],
         },
     ],
 };
 
 describe("searchNavigation", () => {
-    it("buildCategoryQuestionsParams resolves index by question id", () => {
+    it("buildGroupQuestionsParams resolves index by question id", () => {
         expect(
-            buildCategoryQuestionsParams(questionsData, "cat-a", "livret_2")
+            buildGroupQuestionsParams(questionsData, "partie_1", "l26_p1_2")
         ).toEqual({
-            categoryId: "cat-a",
-            questionId: "livret_2",
+            groupId: "partie_1",
+            questionId: "l26_p1_2",
             initialIndex: 1,
         });
     });
 
-    it("openSearchResult pushes CategoryQuestions from home stack for livret", () => {
+    it("openSearchResult pushes GroupQuestions from home stack for livret", () => {
         const push = jest.fn();
         const navigate = jest.fn();
         const navigation = { navigate, push, getParent: jest.fn() };
 
         openSearchResult(navigation, livretItem, questionsData, "homeStack");
 
-        expect(push).toHaveBeenCalledWith("CategoryQuestions", {
-            categoryId: "cat-a",
-            questionId: "livret_1",
+        expect(push).toHaveBeenCalledWith("GroupQuestions", {
+            groupId: "partie_1",
+            questionId: "l26_p1_1",
             initialIndex: 0,
         });
         expect(navigate).not.toHaveBeenCalled();
@@ -77,7 +68,7 @@ describe("searchNavigation", () => {
 
         openSearchResult(
             navigation as SearchResultNavigator,
-            { ...livretItem, rawQuestionId: "livret_2" },
+            { ...livretItem, rawQuestionId: "l26_p1_2" },
             questionsData,
             "tabRoot"
         );
@@ -87,10 +78,10 @@ describe("searchNavigation", () => {
                 routes: [
                     { name: "Home" },
                     {
-                        name: "CategoryQuestions",
+                        name: "GroupQuestions",
                         params: {
-                            categoryId: "cat-a",
-                            questionId: "livret_2",
+                            groupId: "partie_1",
+                            questionId: "l26_p1_2",
                             initialIndex: 1,
                         },
                     },

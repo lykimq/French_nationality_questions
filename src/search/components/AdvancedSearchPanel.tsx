@@ -3,39 +3,39 @@ import { StyleSheet, View, ScrollView, TouchableOpacity } from "react-native";
 import { FormattedText } from "../../shared/components";
 import { useTheme } from "../../shared/contexts/ThemeContext";
 
-interface Category {
+interface FilterGroup {
     id: string;
     title: string;
     count: number;
 }
 
 interface SearchFilters {
-    categories: string[];
+    groups: string[];
     questionRange: { min: number; max: number };
     searchIn: ("question" | "explanation" | "both")[];
 }
 
 interface AdvancedSearchPanelProps {
     filters: SearchFilters;
-    availableCategories: Category[];
+    availableGroups: FilterGroup[];
     onFilterChange: (filters: SearchFilters) => void;
     onResetFilters: () => void;
 }
 
 export const AdvancedSearchPanel: React.FC<AdvancedSearchPanelProps> = ({
     filters,
-    availableCategories,
+    availableGroups,
     onFilterChange,
     onResetFilters,
 }) => {
     const { theme } = useTheme();
 
-    const toggleCategoryFilter = (categoryId: string) => {
+    const toggleGroupFilter = (groupId: string) => {
         onFilterChange({
             ...filters,
-            categories: filters.categories.includes(categoryId)
-                ? filters.categories.filter((id) => id !== categoryId)
-                : [...filters.categories, categoryId],
+            groups: filters.groups.includes(groupId)
+                ? filters.groups.filter((id) => id !== groupId)
+                : [...filters.groups, groupId],
         });
     };
 
@@ -91,39 +91,37 @@ export const AdvancedSearchPanel: React.FC<AdvancedSearchPanelProps> = ({
                 <FormattedText
                     style={[styles.filterLabel, { color: theme.colors.text }]}
                 >
-                    Catégories:
+                    Chapitres :
                 </FormattedText>
                 <ScrollView
                     horizontal
                     showsHorizontalScrollIndicator={false}
-                    style={styles.categoryTags}
+                    style={styles.groupTags}
                 >
-                    {availableCategories.map((category) => (
+                    {availableGroups.map((group) => (
                         <TouchableOpacity
-                            key={category.id}
+                            key={group.id}
                             style={[
-                                styles.categoryTag,
+                                styles.groupTag,
                                 { borderColor: theme.colors.border },
-                                filters.categories.includes(category.id) && {
+                                filters.groups.includes(group.id) && {
                                     backgroundColor: theme.colors.primary,
                                     borderColor: theme.colors.primary,
                                 },
                             ]}
-                            onPress={() => toggleCategoryFilter(category.id)}
+                            onPress={() => toggleGroupFilter(group.id)}
                         >
                             <FormattedText
                                 style={[
-                                    styles.categoryTagText,
+                                    styles.groupTagText,
                                     {
-                                        color: filters.categories.includes(
-                                            category.id
-                                        )
+                                        color: filters.groups.includes(group.id)
                                             ? theme.colors.buttonText
                                             : theme.colors.text,
                                     },
                                 ]}
                             >
-                                {category.title} ({category.count})
+                                {group.title} ({group.count})
                             </FormattedText>
                         </TouchableOpacity>
                     ))}
@@ -212,10 +210,10 @@ const styles = StyleSheet.create({
         fontWeight: "600",
         marginBottom: 8,
     },
-    categoryTags: {
+    groupTags: {
         marginHorizontal: -5,
     },
-    categoryTag: {
+    groupTag: {
         paddingVertical: 8,
         paddingHorizontal: 12,
         borderWidth: 1,
@@ -223,7 +221,7 @@ const styles = StyleSheet.create({
         marginHorizontal: 5,
         marginVertical: 3,
     },
-    categoryTagText: {
+    groupTagText: {
         fontSize: 12,
         fontWeight: "500",
     },

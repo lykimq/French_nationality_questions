@@ -1,7 +1,7 @@
 import * as React from "react";
 import { TextProps } from "react-native";
 import type { Question } from "../welcome/types";
-import type { FrenchQuestionsData } from "./questionsData";
+import type { QuestionsData } from "./questionsData";
 // Base props for components with title and description
 export interface TitleProps {
     readonly title: string;
@@ -61,8 +61,8 @@ export interface QuestionCardProps {
     readonly alwaysExpanded?: boolean;
 }
 
-// Category card component props
-export interface CategoryCardProps
+// Question group card component props
+export interface GroupCardProps
     extends TitleProps, InteractiveProps, VisualProps {
     readonly count: number;
 }
@@ -75,7 +75,7 @@ export interface QuestionSlideViewProps {
 }
 // Data context type (provides questions data, not language switching)
 export interface DataContextType {
-    readonly questionsData: FrenchQuestionsData;
+    readonly questionsData: QuestionsData;
     readonly isDataLoading: boolean;
     readonly dataLoadingError: string | null;
 }

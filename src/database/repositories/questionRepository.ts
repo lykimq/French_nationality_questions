@@ -1,27 +1,61 @@
 /**
- * Read queries against the `questions` table.
+ * Read queries for the questions and the livret chapters and sections.
  */
 
 import type { SQLiteDatabase } from "expo-sqlite";
-import type { QuestionRow, QuestionSource } from "../types";
+import type {
+    ChapterRow,
+    QuestionRow,
+    QuestionSource,
+    SectionRow,
+} from "../types";
 
-/** Livret questions first, then the personal interview questions. */
-const sourcePriorityOrder = (table = ""): string => `ORDER BY
-    CASE ${table}source
+// sections.sort_order runs through the whole livret, so it also orders chapters.
+const READING_ORDER = `ORDER BY
+    CASE q.source
         WHEN 'livret_2026' THEN 1
         ELSE 2
     END ASC,
-    ${table}sort_order ASC`;
+    s.sort_order ASC,
+    q.sort_order ASC`;
 
-/** Returns the questions of one category, livret questions first. */
-export const getQuestionsByCategory = async (
-    db: SQLiteDatabase,
-    categoryId: string
-): Promise<readonly QuestionRow[]> =>
-    db.getAllAsync<QuestionRow>(
-        `SELECT * FROM questions WHERE category_id = ? ${sourcePriorityOrder()}`,
-        [categoryId]
-    );
+export const CHAPTERS_SQL = "SELECT * FROM chapters ORDER BY sort_order ASC";
+
+/** A section without its text, as the question lists show it. */
+export type SectionHeadingRow = Pick<
+    SectionRow,
+    "id" | "chapter_id" | "level" | "title"
+>;
+
+export const SECTION_HEADINGS_SQL = `
+    SELECT id, chapter_id, level, title FROM sections ORDER BY sort_order ASC`;
+
+/** A question with its section's chapter and title; both NULL without a section. */
+export interface OrderedQuestionRow extends QuestionRow {
+    readonly chapter_id: string | null;
+    readonly section_title: string | null;
+}
+
+export const ORDERED_QUESTIONS_SQL = `
+    SELECT q.*, s.chapter_id, s.title AS section_title
+    FROM questions q
+    LEFT JOIN sections s ON s.id = q.section_id
+    ${READING_ORDER}`;
+
+export const getChapters = (
+    db: SQLiteDatabase
+): Promise<readonly ChapterRow[]> => db.getAllAsync<ChapterRow>(CHAPTERS_SQL);
+
+export const getSectionHeadings = (
+    db: SQLiteDatabase
+): Promise<readonly SectionHeadingRow[]> =>
+    db.getAllAsync<SectionHeadingRow>(SECTION_HEADINGS_SQL);
+
+/** Returns every question in reading order: the livret, then personal ones. */
+export const getOrderedQuestions = (
+    db: SQLiteDatabase
+): Promise<readonly OrderedQuestionRow[]> =>
+    db.getAllAsync<OrderedQuestionRow>(ORDERED_QUESTIONS_SQL);
 
 /** One question with the titles and keywords the search screen matches on. */
 export interface SearchCatalogRow {
@@ -29,8 +63,8 @@ export interface SearchCatalogRow {
     readonly question: string;
     readonly explanation: string;
     readonly source: QuestionSource;
-    readonly category_id: string;
-    readonly category_title: string;
+    readonly chapter_id: string | null;
+    readonly chapter_title: string | null;
     readonly section_title: string | null;
     /** Keywords of the question's section, space-separated. */
     readonly keywords: string | null;
@@ -39,15 +73,15 @@ export interface SearchCatalogRow {
 // Matching runs in memory because SQLite LIKE does not fold accents.
 export const SEARCH_CATALOG_SQL = `
     SELECT q.id, q.question, q.explanation, q.source,
-           q.category_id, c.title AS category_title,
+           s.chapter_id, c.title AS chapter_title,
            s.title AS section_title, k.keywords
     FROM questions q
-    JOIN categories c ON c.id = q.category_id
     LEFT JOIN sections s ON s.id = q.section_id
+    LEFT JOIN chapters c ON c.id = s.chapter_id
     LEFT JOIN (SELECT section_id, group_concat(keyword, ' ') AS keywords
                FROM section_keywords GROUP BY section_id) k
         ON k.section_id = q.section_id
-    ${sourcePriorityOrder("q.")}`;
+    ${READING_ORDER}`;
 
 export const getSearchCatalogRows = async (
     db: SQLiteDatabase

@@ -1,10 +1,10 @@
 import React from "react";
 import { StyleSheet, View, ScrollView, TouchableOpacity } from "react-native";
-import CategoryCard from "./CategoryCard";
+import GroupCard from "./GroupCard";
 import { useNavigation } from "@react-navigation/native";
 import { Ionicons } from "@expo/vector-icons";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
-import { HomeStackParamList, FrenchCategory } from "../types";
+import { HomeStackParamList } from "../types";
 import { useData } from "../shared/contexts/DataContext";
 import { useTheme } from "../shared/contexts/ThemeContext";
 import {
@@ -22,27 +22,22 @@ const HomeScreen = () => {
     const { theme } = useTheme();
     const { questionsData } = useData();
     const scrollRef = React.useRef<ScrollView>(null);
-    const categoriesSectionOffsetY = React.useRef(0);
+    const groupsSectionOffsetY = React.useRef(0);
 
-    const categories = React.useMemo(() => {
-        const cats = questionsData?.categories || [];
-        return [...cats].sort((a, b) => a.id.localeCompare(b.id));
-    }, [questionsData?.categories]);
-
-    const catalogQuestions = React.useMemo(
-        () => categories.flatMap((c) => c.questions || []),
-        [categories]
+    const groups = questionsData.groups;
+    const questionCount = groups.reduce(
+        (sum, g) => sum + g.questions.length,
+        0
     );
 
-
-    const scrollToCategories = () => {
-        if (categories.length === 0) return;
-        const y = Math.max(0, categoriesSectionOffsetY.current - 12);
+    const scrollToGroups = () => {
+        if (groups.length === 0) return;
+        const y = Math.max(0, groupsSectionOffsetY.current - 12);
         scrollRef.current?.scrollTo({ y, animated: true });
     };
 
-    const navigateToCategory = (categoryId: string) => {
-        navigation.navigate("CategoryDetail", { categoryId });
+    const navigateToGroup = (groupId: string) => {
+        navigation.navigate("Group", { groupId });
     };
 
     const navigateToSearch = () => {
@@ -109,7 +104,7 @@ const HomeScreen = () => {
                                     { color: theme.colors.text },
                                 ]}
                             >
-                                {categories.length}
+                                {groups.length}
                             </FormattedText>
                             <FormattedText
                                 style={[
@@ -117,7 +112,7 @@ const HomeScreen = () => {
                                     { color: theme.colors.textSecondary },
                                 ]}
                             >
-                                Thématiques
+                                Chapitres
                             </FormattedText>
                         </View>
                         <View
@@ -146,7 +141,7 @@ const HomeScreen = () => {
                                     { color: theme.colors.text },
                                 ]}
                             >
-                                {catalogQuestions.length}
+                                {questionCount}
                             </FormattedText>
                             <FormattedText
                                 style={[
@@ -167,7 +162,7 @@ const HomeScreen = () => {
                         { marginTop: 25, marginBottom: 15 },
                     ]}
                     onLayout={(e) => {
-                        categoriesSectionOffsetY.current =
+                        groupsSectionOffsetY.current =
                             e.nativeEvent.layout.y;
                     }}
                 >
@@ -177,13 +172,13 @@ const HomeScreen = () => {
                             { color: theme.colors.text, marginBottom: 0 },
                         ]}
                     >
-                        Catégories
+                        Chapitres
                     </FormattedText>
-                    {categories.length > 0 ? (
+                    {groups.length > 0 ? (
                         <TouchableOpacity
-                            onPress={scrollToCategories}
+                            onPress={scrollToGroups}
                             accessibilityRole="button"
-                            accessibilityLabel="Faire défiler jusqu'à la liste des catégories"
+                            accessibilityLabel="Faire défiler jusqu'à la liste des chapitres"
                         >
                             <FormattedText
                                 style={{
@@ -197,16 +192,16 @@ const HomeScreen = () => {
                     ) : null}
                 </View>
 
-                {categories.length > 0 ? (
-                    <View style={styles.categoriesGrid}>
-                        {categories.map((category: FrenchCategory) => (
-                            <CategoryCard
-                                key={category.id}
-                                title={category.title}
-                                description={category.description}
-                                icon={category.icon}
-                                count={category.questions?.length || 0}
-                                onPress={() => navigateToCategory(category.id)}
+                {groups.length > 0 ? (
+                    <View style={styles.groupsGrid}>
+                        {groups.map((group) => (
+                            <GroupCard
+                                key={group.id}
+                                title={group.title}
+                                description={group.description}
+                                icon={group.icon}
+                                count={group.questions.length}
+                                onPress={() => navigateToGroup(group.id)}
                             />
                         ))}
                     </View>
@@ -218,7 +213,7 @@ const HomeScreen = () => {
                                 { color: theme.colors.textMuted },
                             ]}
                         >
-                            Chargement des catégories...
+                            Chargement des chapitres...
                         </FormattedText>
                     </View>
                 )}
@@ -280,7 +275,7 @@ const styles = StyleSheet.create({
         alignItems: "center",
         marginBottom: 8,
     },
-    categoriesGrid: {
+    groupsGrid: {
         marginTop: 10,
         paddingBottom: 80, // Space for floating tab bar
     },

@@ -1,57 +1,91 @@
 /**
- * DB → existing UI type adapters.
- *
- * Converts SQLite repository rows into the FrenchCategory / FrenchQuestionsData
- * shape that the existing DataContext and all downstream UI components expect.
- *
- * All questions of a category are listed together, whatever their source.
+ * Builds the question groups the screens list from the database rows.
  */
 
 import type { SQLiteDatabase } from "expo-sqlite";
-import { getQuestionsByCategory } from "../../database/repositories/questionRepository";
-import { getAllCategories } from "../../database/repositories/categoryRepository";
-import type { QuestionRow, CategoryRow } from "../../database/types";
-import type { FrenchCategory, FrenchQuestionsData } from "../../types/questionsData";
+import {
+    getChapters,
+    getOrderedQuestions,
+    getSectionHeadings,
+    type OrderedQuestionRow,
+    type SectionHeadingRow,
+} from "../../database/repositories/questionRepository";
+import type { ChapterRow } from "../../database/types";
+import type { QuestionGroup, QuestionsData } from "../../types/questionsData";
+import type { Question } from "../../welcome/types";
+import { groupIdOf, PERSONAL_GROUP } from "./questionGroups";
 
-// ─────────────────────────────────────────────────────────────────────────────
-// Row → FrenchCategory
-// ─────────────────────────────────────────────────────────────────────────────
-
-const rowToFrenchQuestion = (row: QuestionRow) => ({
+const toQuestion = (row: OrderedQuestionRow): Question => ({
     id: row.id,
     question: row.question,
     explanation: row.explanation,
+    sectionId: row.section_id ?? undefined,
+    sectionTitle: row.section_title ?? undefined,
 });
 
-const buildFrenchCategory = (
-    cat: CategoryRow,
-    questions: readonly QuestionRow[]
-): FrenchCategory => ({
-    id: cat.id,
-    title: cat.title,
-    icon: cat.icon ?? "book",
-    description: cat.description ?? "",
-    questions: questions.map(rowToFrenchQuestion),
-});
+const countBy = <T>(items: readonly T[], keyOf: (item: T) => string) => {
+    const counts = new Map<string, number>();
+    for (const item of items) {
+        counts.set(keyOf(item), (counts.get(keyOf(item)) ?? 0) + 1);
+    }
+    return counts;
+};
 
-// ─────────────────────────────────────────────────────────────────────────────
-// Load every question, grouped by category
-// ─────────────────────────────────────────────────────────────────────────────
+const chapterGroup = (
+    chapter: ChapterRow,
+    sections: readonly SectionHeadingRow[],
+    questions: readonly Question[]
+): QuestionGroup => {
+    const perSection = countBy(questions, (q) => q.sectionId ?? "");
+    return {
+        id: chapter.id,
+        title: chapter.title,
+        description: `Livret, pages ${chapter.page_start} à ${chapter.page_end}`,
+        icon: "book",
+        sections: sections
+            .filter((s) => s.chapter_id === chapter.id)
+            .map((s) => ({
+                id: s.id,
+                title: s.title,
+                level: s.level,
+                questionCount: perSection.get(s.id) ?? 0,
+            })),
+        questions,
+    };
+};
 
-/** Returns every question in the database, grouped by category. */
+/** Returns one group per chapter in livret order, then the personal group. */
+export const buildQuestionsData = (
+    chapters: readonly ChapterRow[],
+    sections: readonly SectionHeadingRow[],
+    rows: readonly OrderedQuestionRow[]
+): QuestionsData => {
+    const byGroup = new Map<string, Question[]>();
+    for (const row of rows) {
+        const groupId = groupIdOf(row);
+        const list = byGroup.get(groupId);
+        if (list) list.push(toQuestion(row));
+        else byGroup.set(groupId, [toQuestion(row)]);
+    }
+    const groups: QuestionGroup[] = [
+        ...chapters.map((c) =>
+            chapterGroup(c, sections, byGroup.get(c.id) ?? [])
+        ),
+        {
+            ...PERSONAL_GROUP,
+            sections: [],
+            questions: byGroup.get(PERSONAL_GROUP.id) ?? [],
+        },
+    ];
+    return { groups: groups.filter((g) => g.questions.length > 0) };
+};
+
+/** Returns every question in the database, grouped by chapter. */
 export const loadAllQuestionsFromDb = async (
     db: SQLiteDatabase
-): Promise<FrenchQuestionsData> => {
-    const categories = await getAllCategories(db);
-    const frenchCategories: FrenchCategory[] = [];
-
-    for (const cat of categories) {
-        // getQuestionsByCategory returns livret questions first, then personal ones
-        const questions = await getQuestionsByCategory(db, cat.id);
-        if (questions.length > 0) {
-            frenchCategories.push(buildFrenchCategory(cat, questions));
-        }
-    }
-
-    return { categories: frenchCategories };
-};
+): Promise<QuestionsData> =>
+    buildQuestionsData(
+        await getChapters(db),
+        await getSectionHeadings(db),
+        await getOrderedQuestions(db)
+    );

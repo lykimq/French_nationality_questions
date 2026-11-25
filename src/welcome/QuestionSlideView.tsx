@@ -70,6 +70,7 @@ const QuestionSlideView: React.FC<QuestionSlideViewProps> = ({
         <SlideQuestionView
             key={String(currentQuestion?.id ?? currentIndex)}
             question={currentQuestion}
+            title={currentQuestion?.sectionTitle}
             currentIndex={currentIndex}
             totalCount={questions.length}
             questions={questions}

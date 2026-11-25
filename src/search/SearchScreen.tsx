@@ -38,7 +38,7 @@ const SearchScreen = () => {
         setFilters,
         searchHistory,
         setSearchHistory,
-        availableCategories,
+        availableGroups,
         getSearchStats,
         performSearch,
         resetFilters,
@@ -154,7 +154,7 @@ const SearchScreen = () => {
                 {showAdvancedSearch && (
                     <AdvancedSearchPanel
                         filters={filters}
-                        availableCategories={availableCategories}
+                        availableGroups={availableGroups}
                         onFilterChange={setFilters}
                         onResetFilters={resetFilters}
                     />
@@ -164,7 +164,7 @@ const SearchScreen = () => {
                     totalQuestions={totalQuestions}
                     livretQuestions={livretQuestions}
                     personalQuestions={personalQuestions}
-                    hasActiveFilters={filters.categories.length > 0}
+                    hasActiveFilters={filters.groups.length > 0}
                 />
             </View>
 

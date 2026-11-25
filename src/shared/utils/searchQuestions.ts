@@ -1,6 +1,7 @@
 import type { SearchCatalogRow } from "../../database/repositories/questionRepository";
 import type { QuestionSource } from "../../database/types";
 import { extractNumericId } from "./idUtils";
+import { groupIdOf, PERSONAL_GROUP } from "./questionGroups";
 import {
     buildQuestionTokens,
     scoreTokens,
@@ -14,8 +15,8 @@ export interface SearchResultQuestion {
     rawQuestionId: string;
     question: string;
     explanation: string;
-    categoryId: string;
-    categoryTitle?: string;
+    groupId: string;
+    groupTitle: string;
     sectionTitle?: string;
     keywords?: string;
     matchScore?: number;
@@ -24,7 +25,7 @@ export interface SearchResultQuestion {
 }
 
 export interface SearchFilters {
-    categories: string[];
+    groups: string[];
     questionRange: { min: number; max: number };
     searchIn: ("question" | "explanation" | "both")[];
 }
@@ -36,7 +37,7 @@ export interface CatalogIdRange {
 
 export interface SearchSuggestion {
     text: string;
-    type: "keyword" | "category" | "id" | "question";
+    type: "keyword" | "group" | "id" | "question";
     count?: number;
 }
 
@@ -56,7 +57,7 @@ export const MAX_SEARCH_RESULTS = 50;
 export const createDefaultSearchFilters = (
     idRange: CatalogIdRange
 ): SearchFilters => ({
-    categories: [],
+    groups: [],
     questionRange: { min: idRange.min, max: idRange.max },
     searchIn: ["both"],
 });
@@ -74,8 +75,8 @@ const toSearchResultQuestion = (
     rawQuestionId: row.id,
     question: row.question,
     explanation: row.explanation,
-    categoryId: row.category_id,
-    categoryTitle: row.category_title,
+    groupId: groupIdOf(row),
+    groupTitle: row.chapter_title ?? PERSONAL_GROUP.title,
     sectionTitle: row.section_title ?? undefined,
     keywords: row.keywords ?? undefined,
     contentSource: row.source,
@@ -103,9 +104,9 @@ const filterQuestionsByAdvancedFilters = (
 ): SearchResultQuestion[] => {
     let filtered = questions;
 
-    if (filters.categories.length > 0) {
-        const categorySet = new Set(filters.categories);
-        filtered = filtered.filter((q) => categorySet.has(q.categoryId));
+    if (filters.groups.length > 0) {
+        const groupSet = new Set(filters.groups);
+        filtered = filtered.filter((q) => groupSet.has(q.groupId));
     }
 
     if (isQuestionRangeFilterActive(filters.questionRange, catalogRange)) {
@@ -136,7 +137,6 @@ const scoreQuestionMatch = (
 
     const questionText = item.question || "";
     const explanationText = item.explanation || "";
-    const categoryText = item.categoryTitle || "";
 
     if (searchInQuestion) {
         const questionMatch = textContainsQuery(questionText, trimmedQuery);
@@ -191,7 +191,7 @@ const scoreQuestionMatch = (
     }
 
     const labelledTexts: Array<[string, string | undefined]> = [
-        ["category", categoryText],
+        ["group", item.groupTitle],
         ["section", item.sectionTitle],
         ["keyword", item.keywords],
     ];
@@ -312,41 +312,40 @@ const scoreSuggestionMatch = (text: string, normalizedQuery: string): number => 
 export const generateSearchSuggestions = (
     catalog: SearchCatalog,
     query: string,
-    availableCategories: Array<{ id: string; title: string; count: number }>
+    availableGroups: Array<{ id: string; title: string; count: number }>
 ): SearchSuggestion[] => {
     if (query.length < 2) return [];
 
     const suggestions: SearchSuggestion[] = [];
     const normalizedQuery = normalizeForSearch(query);
 
-    const categorySuggestions: Array<{
+    const groupSuggestions: Array<{
         text: string;
-        type: "category";
+        type: "group";
         count: number;
         score: number;
     }> = [];
 
-    for (const cat of availableCategories) {
-        if (!cat.title) continue;
-        const score = scoreSuggestionMatch(cat.title, normalizedQuery);
+    for (const group of availableGroups) {
+        const score = scoreSuggestionMatch(group.title, normalizedQuery);
         if (score > 0) {
-            categorySuggestions.push({
-                text: cat.title || cat.id || "",
-                type: "category",
-                count: cat.count,
+            groupSuggestions.push({
+                text: group.title,
+                type: "group",
+                count: group.count,
                 score,
             });
         }
     }
 
-    categorySuggestions
+    groupSuggestions
         .sort((a, b) => b.score - a.score)
         .slice(0, 3)
-        .forEach((cat) => {
+        .forEach((group) => {
             suggestions.push({
-                text: cat.text,
-                type: cat.type,
-                count: cat.count,
+                text: group.text,
+                type: group.type,
+                count: group.count,
             });
         });
 

@@ -15,9 +15,3 @@ export interface TitledEntity extends BaseEntity {
 export interface VisualEntity {
     readonly icon?: string;
 }
-
-// Categorizable entity - for items that belong to categories
-export interface CategorizableEntity {
-    readonly categoryId?: string;
-    readonly categoryTitle?: string;
-}

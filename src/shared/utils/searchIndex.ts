@@ -18,7 +18,7 @@ export const buildQuestionTokens = (
         rawQuestionId: string;
         question: string;
         explanation?: string | null;
-        categoryTitle?: string;
+        groupTitle?: string;
         sectionTitle?: string;
         keywords?: string;
     }>,
@@ -30,7 +30,7 @@ export const buildQuestionTokens = (
             [
                 q.question,
                 q.explanation,
-                q.categoryTitle,
+                q.groupTitle,
                 q.sectionTitle,
                 q.keywords,
             ]

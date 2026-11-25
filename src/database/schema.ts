@@ -4,7 +4,7 @@
  * schemaUpgradeSql with the steps from the previous version.
  */
 
-export const SCHEMA_VERSION = 3;
+export const SCHEMA_VERSION = 4;
 
 export const DB_NAME = "french_questions.db";
 
@@ -12,7 +12,7 @@ export const DB_NAME = "french_questions.db";
 export const LIVRET_LAST_PAGE = 83;
 
 /**
- * Content tables dropped when upgrading from v1 or v2; they hold only seeded
+ * Content tables dropped when upgrading from v1 to v3; they hold only seeded
  * data (progress is in AsyncStorage) and SQLite cannot ALTER a CHECK.
  */
 export const DROP_CONTENT_TABLES_SQL: readonly string[] = [
@@ -66,22 +66,12 @@ export const CREATE_TABLES_SQL: readonly string[] = [
     `CREATE INDEX IF NOT EXISTS idx_section_keywords_keyword
         ON section_keywords(keyword)`,
 
-    // ─── Categories ───────────────────────────────────────────────────────
-    `CREATE TABLE IF NOT EXISTS categories (
-        id          TEXT PRIMARY KEY,
-        title       TEXT NOT NULL,
-        icon        TEXT,
-        description TEXT,
-        sort_order  INTEGER NOT NULL DEFAULT 0
-    )`,
-
     // ─── Questions ────────────────────────────────────────────────────────
     // content_fingerprint is SHA-256(normalise(question_text)); the seed
     // fails on two equal texts.
     // The page CHECK spells out IS NOT NULL because SQLite passes a NULL CHECK.
     `CREATE TABLE IF NOT EXISTS questions (
         id                  TEXT PRIMARY KEY,
-        category_id         TEXT NOT NULL REFERENCES categories(id) ON DELETE CASCADE,
         section_id          TEXT REFERENCES sections(id) ON DELETE SET NULL,
         question            TEXT NOT NULL,
         explanation         TEXT NOT NULL,
@@ -103,10 +93,6 @@ export const CREATE_TABLES_SQL: readonly string[] = [
 
     `CREATE INDEX IF NOT EXISTS idx_questions_section
         ON questions(section_id)`,
-
-    // Index for fast per-category queries (most common access pattern)
-    `CREATE INDEX IF NOT EXISTS idx_questions_category
-        ON questions(category_id, source)`,
 
     // Index for dedup lookups during seeding
     `CREATE UNIQUE INDEX IF NOT EXISTS idx_questions_fingerprint
@@ -135,7 +121,7 @@ export const storedSchemaVersion = (
 ): number => (row ? Number(row.value) : 0);
 
 /** Databases below this version have content tables of an older shape. */
-const CONTENT_TABLES_VERSION = 3;
+const CONTENT_TABLES_VERSION = 4;
 
 /**
  * Returns the statements that bring a database at `storedVersion` to

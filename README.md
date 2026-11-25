@@ -8,12 +8,12 @@ A modern React Native / Expo mobile application designed to help you prepare for
 
 ### 📖 Learning & Discovery
 
-- **Category Browsing**: Explore questions by theme: history, geography, culture, politics, and more.
+- **Browsing by Chapter**: Read the questions in the order of the 2026 livret du citoyen, chapter by chapter and section by section, plus the personal interview questions.
 - **Detailed Explanations**: Understand the "why" behind every answer with context-rich explanations.
 
 ### 🛠️ Advanced Tools
 
-- **Smart Search**: Find questions quickly with real-time suggestions, history, and advanced filters (category, question range, search in question or explanation).
+- **Smart Search**: Find questions quickly with real-time suggestions, history, and advanced filters (chapter, question range, search in question or explanation).
 - **Customization**: Personalize your experience with multiple color themes, 3D icons, and text formatting options.
 
 ### 🌐 Technical Excellence
@@ -68,7 +68,7 @@ A modern React Native / Expo mobile application designed to help you prepare for
 │   ├── settings        # User preferences and app info
 │   ├── shared          # Reusable components, hooks, contexts, and utils
 │   ├── theme           # Design system and color palettes
-│   └── welcome         # Landing and category browsing screens
+│   └── welcome         # Landing and chapter browsing screens
 ├── Makefile            # Project automation commands
 ├── App.tsx             # Application entry point
 └── package.json        # Dependencies and scripts

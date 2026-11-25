@@ -115,32 +115,31 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
         return { searchResults: results, totalMatchCount: totalCount };
     }, [catalog, debouncedQuery, effectiveFilters]);
 
-    const availableCategories = useMemo(() => {
+    // Groups keep the catalog's reading order: chapters, then personal questions.
+    const availableGroups = useMemo(() => {
         if (!features.filters && !features.suggestions) {
             return [];
         }
 
-        const categories = new Map<
+        const groups = new Map<
             string,
             { id: string; title: string; count: number }
         >();
 
         catalog.allQuestions.forEach((q) => {
-            const existing = categories.get(q.categoryId);
+            const existing = groups.get(q.groupId);
             if (existing) {
                 existing.count++;
             } else {
-                categories.set(q.categoryId, {
-                    id: q.categoryId,
-                    title: q.categoryTitle || q.categoryId,
+                groups.set(q.groupId, {
+                    id: q.groupId,
+                    title: q.groupTitle,
                     count: 1,
                 });
             }
         });
 
-        return Array.from(categories.values()).sort(
-            (a, b) => b.count - a.count
-        );
+        return Array.from(groups.values());
     }, [catalog.allQuestions, features.filters, features.suggestions]);
 
     const recordSearchHistory = useCallback((query: string) => {
@@ -215,7 +214,7 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
                 generateSearchSuggestions(
                     catalog,
                     searchQuery,
-                    availableCategories
+                    availableGroups
                 )
             );
         }, suggestionsDebounceMs);
@@ -228,7 +227,7 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
     }, [
         searchQuery,
         catalog,
-        availableCategories,
+        availableGroups,
         features.suggestions,
         suggestionsDebounceMs,
     ]);
@@ -254,7 +253,7 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
         setFilters,
         searchHistory,
         setSearchHistory,
-        availableCategories,
+        availableGroups,
         getSearchStats,
         performSearch,
         resetFilters,

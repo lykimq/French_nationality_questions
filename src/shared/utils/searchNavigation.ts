@@ -1,5 +1,5 @@
 import type { NavigationProp, ParamListBase } from "@react-navigation/native";
-import type { FrenchQuestionsData } from "../../types/questionsData";
+import type { QuestionsData } from "../../types/questionsData";
 import { findQuestionIndexById } from "./questionUtils";
 import type { SearchResultQuestion } from "./searchQuestions";
 
@@ -12,29 +12,26 @@ export type SearchResultNavigator = Pick<
 
 export type SearchResultNavigationOrigin = "homeStack" | "tabRoot";
 
-export type CategoryQuestionsParams = {
-    categoryId: string;
+export type GroupQuestionsParams = {
+    groupId: string;
     questionId: string | number;
     initialIndex: number;
 };
 
-export const buildCategoryQuestionsParams = (
-    questionsData: FrenchQuestionsData,
-    categoryId: string,
+export const buildGroupQuestionsParams = (
+    questionsData: QuestionsData,
+    groupId: string,
     questionId: string | number
-): CategoryQuestionsParams | null => {
-    const category = questionsData.categories.find((c) => c.id === categoryId);
-    if (!category) {
+): GroupQuestionsParams | null => {
+    const group = questionsData.groups.find((g) => g.id === groupId);
+    if (!group) {
         return null;
     }
 
-    const questionIndex = findQuestionIndexById(
-        category.questions || [],
-        questionId
-    );
+    const questionIndex = findQuestionIndexById(group.questions, questionId);
 
     return {
-        categoryId,
+        groupId,
         questionId,
         initialIndex: questionIndex >= 0 ? questionIndex : 0,
     };
@@ -43,13 +40,13 @@ export const buildCategoryQuestionsParams = (
 export const openSearchResult = (
     navigation: SearchResultNavigator,
     item: SearchResultQuestion,
-    questionsData: FrenchQuestionsData,
+    questionsData: QuestionsData,
     origin: SearchResultNavigationOrigin
 ): void => {
     const tabNavigation = navigation.getParent?.();
-    const params = buildCategoryQuestionsParams(
+    const params = buildGroupQuestionsParams(
         questionsData,
-        item.categoryId,
+        item.groupId,
         item.rawQuestionId
     );
     if (!params) {
@@ -58,9 +55,9 @@ export const openSearchResult = (
 
     if (origin === "homeStack") {
         if (navigation.push) {
-            navigation.push("CategoryQuestions", params);
+            navigation.push("GroupQuestions", params);
         } else {
-            navigation.navigate("CategoryQuestions", params);
+            navigation.navigate("GroupQuestions", params);
         }
         return;
     }
@@ -69,7 +66,7 @@ export const openSearchResult = (
         state: {
             routes: [
                 { name: "Home" },
-                { name: "CategoryQuestions", params },
+                { name: "GroupQuestions", params },
             ],
             index: 1,
         },

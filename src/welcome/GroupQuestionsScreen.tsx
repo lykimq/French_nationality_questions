@@ -4,51 +4,41 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { Ionicons } from "@expo/vector-icons";
 import { RouteProp, useNavigation, useRoute } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
-import { HomeStackParamList, Question } from "../types";
+import { HomeStackParamList } from "../types";
 import { useData } from "../shared/contexts/DataContext";
 import { useTheme } from "../shared/contexts/ThemeContext";
-import {
-    resolveQuestionIndex,
-    sortQuestionsById,
-} from "../shared/utils/questionUtils";
+import { resolveQuestionIndex } from "../shared/utils/questionUtils";
 import QuestionSlideView from "./QuestionSlideView";
 import { FormattedText } from "../shared/components";
 
-type CategoryQuestionsRouteProp = RouteProp<
+type GroupQuestionsRouteProp = RouteProp<HomeStackParamList, "GroupQuestions">;
+type GroupQuestionsNavigationProp = NativeStackNavigationProp<
     HomeStackParamList,
-    "CategoryQuestions"
->;
-type CategoryQuestionsNavigationProp = NativeStackNavigationProp<
-    HomeStackParamList,
-    "CategoryQuestions"
+    "GroupQuestions"
 >;
 
-const CategoryQuestionsScreen = () => {
-    const route = useRoute<CategoryQuestionsRouteProp>();
-    const navigation = useNavigation<CategoryQuestionsNavigationProp>();
+const GroupQuestionsScreen = () => {
+    const route = useRoute<GroupQuestionsRouteProp>();
+    const navigation = useNavigation<GroupQuestionsNavigationProp>();
     const { theme } = useTheme();
-    const { categoryId, initialIndex = 0, questionId } = route.params;
+    const { groupId, initialIndex = 0, questionId } = route.params;
     const { questionsData } = useData();
 
-    const category = questionsData.categories.find((c) => c.id === categoryId);
-
-    const sortedQuestions = useMemo(() => {
-        if (!category?.questions) return [];
-        return sortQuestionsById(category.questions);
-    }, [category?.questions]);
+    const group = questionsData.groups.find((g) => g.id === groupId);
+    const questions = group?.questions ?? [];
 
     const activeIndex = useMemo(
         () =>
-            resolveQuestionIndex(sortedQuestions, {
+            resolveQuestionIndex(questions, {
                 questionId,
                 initialIndex,
             }),
-        [sortedQuestions, questionId, initialIndex]
+        [questions, questionId, initialIndex]
     );
 
-    const slideViewKey = `${categoryId}-${String(questionId)}`;
+    const slideViewKey = `${groupId}-${String(questionId)}`;
 
-    if (!category) {
+    if (!group) {
         return (
             <View
                 style={[
@@ -57,14 +47,14 @@ const CategoryQuestionsScreen = () => {
                 ]}
             >
                 <FormattedText style={{ color: theme.colors.text }}>
-                    Category not found
+                    Chapitre non trouvé : {groupId}
                 </FormattedText>
             </View>
         );
     }
 
-    const displayTitle = category.title;
-    const questionsCount = `${sortedQuestions.length} questions`;
+    const displayTitle = group.title;
+    const questionsCount = `${questions.length} questions`;
 
     return (
         <View
@@ -119,7 +109,7 @@ const CategoryQuestionsScreen = () => {
 
             <QuestionSlideView
                 key={slideViewKey}
-                questions={sortedQuestions as Question[]}
+                questions={questions}
                 initialIndex={activeIndex}
                 focusQuestionId={questionId}
             />
@@ -127,7 +117,7 @@ const CategoryQuestionsScreen = () => {
     );
 };
 
-export default CategoryQuestionsScreen;
+export default GroupQuestionsScreen;
 
 const styles = StyleSheet.create({
     container: {
