@@ -2,7 +2,7 @@ import type { LineSpacing, TextFormattingSettings } from "../../types";
 
 export const FONT_SIZE_MIN = 12;
 export const FONT_SIZE_MAX = 24;
-export const FONT_SIZE_STEP = 2;
+export const FONT_SIZE_STEP = 1;
 
 export const LINE_SPACING_FACTORS: Record<LineSpacing, number> = {
     compact: 1.3,
