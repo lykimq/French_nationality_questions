@@ -12,9 +12,4 @@ jest.mock("./src/config/firebaseConfig", () => ({
     default: null,
 }));
 
-jest.mock("./src/shared/config/dataMaps", () => {
-    const actualDataMaps = jest.requireActual("./src/shared/config/dataMaps");
-    return actualDataMaps;
-});
-
 global.fetch = jest.fn();

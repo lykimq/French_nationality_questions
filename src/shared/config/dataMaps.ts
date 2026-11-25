@@ -1,29 +1,4 @@
 import type { ImageSourcePropType } from "react-native";
-import type { FrenchQuestionsData } from "../../types/questionsData";
-
-/**
- * Maps Firebase paths to local requires (static requires for React Native, offline fallback).
- */
-export const LOCAL_DATA_MAP: Record<
-    string,
-    FrenchQuestionsData | Record<string, unknown>
-> = {
-    "knowledge/new_livret/administration_locale.json": require("../../data/knowledge/new_livret/administration_locale.json"),
-    "knowledge/new_livret/arts_culture_sports.json": require("../../data/knowledge/new_livret/arts_culture_sports.json"),
-    "knowledge/new_livret/ddhc.json": require("../../data/knowledge/new_livret/ddhc.json"),
-    "knowledge/new_livret/democratie_politique.json": require("../../data/knowledge/new_livret/democratie_politique.json"),
-    "knowledge/new_livret/droits_devoirs.json": require("../../data/knowledge/new_livret/droits_devoirs.json"),
-    "knowledge/new_livret/france_europe_monde.json": require("../../data/knowledge/new_livret/france_europe_monde.json"),
-    "knowledge/new_livret/geographie_sites.json": require("../../data/knowledge/new_livret/geographie_sites.json"),
-    "knowledge/new_livret/principes_valeurs.json": require("../../data/knowledge/new_livret/principes_valeurs.json"),
-    "knowledge/new_livret/reperes_historiques.json": require("../../data/knowledge/new_livret/reperes_historiques.json"),
-    "knowledge/new_livret/vie_personnelle_integration.json": require("../../data/knowledge/new_livret/vie_personnelle_integration.json"),
-    "knowledge/formation/principes_et_valeurs.json": require("../../data/knowledge/formation/principes_et_valeurs.json"),
-    "knowledge/formation/histoire_geographie_et_culture.json": require("../../data/knowledge/formation/histoire_geographie_et_culture.json"),
-    "knowledge/formation/droits_et_devoirs.json": require("../../data/knowledge/formation/droits_et_devoirs.json"),
-    "knowledge/formation/system_et_politique.json": require("../../data/knowledge/formation/system_et_politique.json"),
-    "knowledge/formation/vivre_dans_la_societe_francaise.json": require("../../data/knowledge/formation/vivre_dans_la_societe_francaise.json"),
-};
 
 /**
  * Maps image paths to local requires (static requires, offline access).
