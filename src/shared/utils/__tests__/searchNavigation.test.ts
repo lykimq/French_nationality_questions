@@ -1,5 +1,4 @@
 import {
-    getSearchResultNavigationTarget,
     openSearchResult,
     buildCategoryQuestionsParams,
     type SearchResultNavigator,
@@ -18,14 +17,6 @@ const livretItem: SearchResultQuestion = {
     categoryTitle: "Cat A",
     contentSource: "livret",
     hasImage: false,
-};
-
-const formationItem: SearchResultQuestion = {
-    ...livretItem,
-    questionKey: "formation-1",
-    rawQuestionId: "hgc_f_2",
-    contentSource: "formation",
-    categoryId: "histoire",
 };
 
 const questionsData: FrenchQuestionsData = {
@@ -56,15 +47,6 @@ const questionsData: FrenchQuestionsData = {
 };
 
 describe("searchNavigation", () => {
-    it("getSearchResultNavigationTarget maps content sources", () => {
-        expect(getSearchResultNavigationTarget(livretItem).type).toBe("livret");
-        expect(getSearchResultNavigationTarget(formationItem)).toEqual({
-            type: "formation",
-            categoryId: "histoire",
-            rawQuestionId: "hgc_f_2",
-        });
-    });
-
     it("buildCategoryQuestionsParams resolves index by question id", () => {
         expect(
             buildCategoryQuestionsParams(questionsData, "cat-a", "livret_2")
@@ -119,30 +101,6 @@ describe("searchNavigation", () => {
                     },
                 ],
                 index: 1,
-            },
-        });
-    });
-
-    it("openSearchResult navigates to FlashCard with question id for formation", () => {
-        const tabNavigate = jest.fn();
-        const navigation = {
-            navigate: jest.fn(),
-            push: jest.fn(),
-            getParent: () => ({ navigate: tabNavigate }),
-        };
-
-        openSearchResult(
-            navigation as SearchResultNavigator,
-            formationItem,
-            questionsData,
-            "homeStack"
-        );
-
-        expect(tabNavigate).toHaveBeenCalledWith("FlashCardTab", {
-            screen: "FlashCard",
-            params: {
-                categoryId: "histoire",
-                questionId: "hgc_f_2",
             },
         });
     });

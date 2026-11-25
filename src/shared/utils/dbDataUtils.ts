@@ -44,7 +44,7 @@ const buildFrenchCategory = (
  * Loads ALL questions from the DB (all sources, deduplicated), grouped by
  * the five canonical categories.
  *
- * This is the primary data function for the question list and flashcard screens.
+ * This is the primary data function for the question list screens.
  * There is no source filtering — the user sees one unified knowledge base.
  */
 export const loadAllQuestionsFromDb = async (

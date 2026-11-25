@@ -3,7 +3,6 @@ import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 
 import HomeStack from "./HomeStack";
 import SearchScreen from "../search/SearchScreen";
-import FlashCardStack from "../flashcard/navigation/FlashCardStack";
 import SettingsStack from "./SettingsStack";
 import { DataLoadingScreen, Icon3D } from "../shared/components";
 import { useData } from "../shared/contexts/DataContext";
@@ -16,7 +15,6 @@ const Tab = createBottomTabNavigator();
 const tabLabels = {
     home: "Accueil",
     search: "Rechercher",
-    flashcard: "Cartes Flash",
     settings: "Paramètres",
 };
 
@@ -106,21 +104,6 @@ const AppTabs = () => {
                     lazy: true,
                     tabBarIcon: ({ focused, color }: TabBarIconProps) =>
                         renderTabIcon("search", focused, color),
-                }}
-            />
-            <Tab.Screen
-                name="FlashCardTab"
-                component={FlashCardStack}
-                options={{
-                    title: tabLabels.flashcard,
-                    tabBarIcon: ({ focused, color }: TabBarIconProps) => (
-                        <Icon3D
-                            name="school"
-                            size={18}
-                            color={color}
-                            variant={focused ? "gradient" : "default"}
-                        />
-                    ),
                 }}
             />
             <Tab.Screen

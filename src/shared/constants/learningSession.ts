@@ -1,5 +1,2 @@
-/**
- * Size of the prioritized "recommended" flashcard session (home + FlashCard flow).
- * Kept in sync with mastery daily goal defaults in storage.
- */
+/** Default daily goal of the mastery tracker, in questions. */
 export const RECOMMENDED_SESSION_QUESTION_COUNT = 20;

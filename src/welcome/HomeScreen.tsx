@@ -13,7 +13,7 @@ import {
     Icon3D,
     GlobalSearchBar,
 } from "../shared/components";
-import { sharedStyles, navigateToFlashCardCategory } from "../shared/utils";
+import { sharedStyles } from "../shared/utils";
 
 type HomeScreenNavigationProp = NativeStackNavigationProp<HomeStackParamList>;
 
@@ -42,11 +42,7 @@ const HomeScreen = () => {
     };
 
     const navigateToCategory = (categoryId: string) => {
-        if (categoryId === "recommended") {
-            navigateToFlashCardCategory(navigation, categoryId);
-        } else {
-            navigation.navigate("CategoryDetail", { categoryId });
-        }
+        navigation.navigate("CategoryDetail", { categoryId });
     };
 
     const navigateToSearch = () => {

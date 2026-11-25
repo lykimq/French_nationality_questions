@@ -3,10 +3,6 @@ import type { FrenchQuestionsData } from "../../types/questionsData";
 import { findQuestionIndexById } from "./questionUtils";
 import type { SearchResultQuestion } from "./searchQuestions";
 
-export type SearchResultNavigationTarget =
-    | { type: "livret"; categoryId: string; rawQuestionId: string }
-    | { type: "formation"; categoryId: string; rawQuestionId: string };
-
 export type SearchResultNavigator = Pick<
     NavigationProp<ParamListBase>,
     "navigate" | "getParent"
@@ -20,25 +16,6 @@ export type CategoryQuestionsParams = {
     categoryId: string;
     questionId: string | number;
     initialIndex: number;
-};
-
-export const getSearchResultNavigationTarget = (
-    item: SearchResultQuestion
-): SearchResultNavigationTarget => {
-    switch (item.contentSource) {
-        case "formation":
-            return {
-                type: "formation",
-                categoryId: item.categoryId,
-                rawQuestionId: item.rawQuestionId,
-            };
-        default:
-            return {
-                type: "livret",
-                categoryId: item.categoryId,
-                rawQuestionId: item.rawQuestionId,
-            };
-    }
 };
 
 export const buildCategoryQuestionsParams = (
@@ -63,44 +40,17 @@ export const buildCategoryQuestionsParams = (
     };
 };
 
-export const navigateToFlashCardCategory = (
-    navigation: SearchResultNavigator,
-    categoryId: string,
-    questionId?: string | number
-): void => {
-    navigation.getParent?.()?.navigate("FlashCardTab", {
-        screen: "FlashCard",
-        params: {
-            categoryId,
-            ...(questionId != null && questionId !== ""
-                ? { questionId }
-                : {}),
-        },
-    });
-};
-
 export const openSearchResult = (
     navigation: SearchResultNavigator,
     item: SearchResultQuestion,
     questionsData: FrenchQuestionsData,
     origin: SearchResultNavigationOrigin
 ): void => {
-    const target = getSearchResultNavigationTarget(item);
     const tabNavigation = navigation.getParent?.();
-
-    if (target.type === "formation") {
-        navigateToFlashCardCategory(
-            navigation,
-            target.categoryId,
-            target.rawQuestionId
-        );
-        return;
-    }
-
     const params = buildCategoryQuestionsParams(
         questionsData,
-        target.categoryId,
-        target.rawQuestionId
+        item.categoryId,
+        item.rawQuestionId
     );
     if (!params) {
         return;

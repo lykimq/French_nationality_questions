@@ -1,6 +1,5 @@
 import React, { useMemo } from "react";
-import { View, StyleSheet, TouchableOpacity, FlatList } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { View, StyleSheet, FlatList } from "react-native";
 import { RouteProp, useNavigation, useRoute } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { HomeStackParamList, Question } from "../types";
@@ -12,7 +11,7 @@ import {
     AppHeader,
     QuestionListRow,
 } from "../shared/components";
-import { sharedStyles, navigateToFlashCardCategory } from "../shared/utils";
+import { sharedStyles } from "../shared/utils";
 
 type CategoryDetailRouteProp = RouteProp<HomeStackParamList, "CategoryDetail">;
 type CategoryDetailNavigationProp =
@@ -50,10 +49,6 @@ const CategoryDetailScreen = () => {
             </View>
         );
     }
-
-    const startTraining = () => {
-        navigateToFlashCardCategory(navigation, categoryId);
-    };
 
     const renderQuestionItem = ({
         item,
@@ -95,35 +90,6 @@ const CategoryDetailScreen = () => {
             />
 
             <View style={styles.content}>
-
-                {/* Primary Action */}
-                <TouchableOpacity
-                    style={[
-                        sharedStyles.primaryButton,
-                        {
-                            backgroundColor: theme.colors.primary,
-                            marginBottom: 20,
-                        },
-                    ]}
-                    onPress={startTraining}
-                >
-                    <Ionicons
-                        name="play"
-                        size={20}
-                        color="#FFF"
-                        style={{ marginRight: 8 }}
-                    />
-                    <FormattedText
-                        style={{
-                            color: "#FFF",
-                            fontWeight: "bold",
-                            fontSize: 16,
-                        }}
-                    >
-                        Démarrer l'entraînement
-                    </FormattedText>
-                </TouchableOpacity>
-
                 <FormattedText
                     style={[
                         sharedStyles.sectionTitle,
