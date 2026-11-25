@@ -89,5 +89,6 @@ export const loadSeedSources = (): SeedSources => ({
         partie_3: require("../../data/knowledge/livret_2026/qa/partie_3.json"),
         partie_4: require("../../data/knowledge/livret_2026/qa/partie_4.json"),
         partie_5: require("../../data/knowledge/livret_2026/qa/partie_5.json"),
+        annexes: require("../../data/knowledge/livret_2026/qa/annexes.json"),
     },
 });

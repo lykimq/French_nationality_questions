@@ -1,0 +1,694 @@
+{
+    "sections": {
+        "annexes.I.art_01": {
+            "keywords": [
+                "libres et égaux en droits",
+                "distinctions sociales",
+                "utilité commune"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_1",
+                    "question": "Selon l'article 1er de la Déclaration des droits de l'homme et du citoyen de 1789, comment les hommes naissent-ils et demeurent-ils ?",
+                    "explanation": "Les hommes naissent et demeurent libres et égaux en droits.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_2",
+                    "question": "Selon l'article 1er de la Déclaration de 1789, sur quoi les distinctions sociales peuvent-elles être fondées ?",
+                    "explanation": "Les distinctions sociales ne peuvent être fondées que sur l'utilité commune.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_02": {
+            "keywords": [
+                "association politique",
+                "droits naturels et imprescriptibles",
+                "sûreté",
+                "résistance à l'oppression"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_3",
+                    "question": "Selon l'article 2 de la Déclaration de 1789, quel est le but de toute association politique ?",
+                    "explanation": "Le but de toute association politique est la conservation des droits naturels et imprescriptibles de l'Homme.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_4",
+                    "question": "Quels sont les droits naturels et imprescriptibles de l'Homme selon l'article 2 de la Déclaration de 1789 ?",
+                    "explanation": "La liberté, la propriété, la sûreté et la résistance à l'oppression.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_03": {
+            "keywords": ["souveraineté", "Nation", "autorité"],
+            "questions": [
+                {
+                    "id": "l26_an_5",
+                    "question": "Selon l'article 3 de la Déclaration de 1789, où réside le principe de toute souveraineté ?",
+                    "explanation": "Le principe de toute souveraineté réside essentiellement dans la Nation.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_6",
+                    "question": "Selon l'article 3 de la Déclaration de 1789, d'où doit venir toute autorité exercée par un corps ou un individu ?",
+                    "explanation": "Nul corps, nul individu ne peut exercer d'autorité qui n'émane expressément de la Nation.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_04": {
+            "keywords": ["ne nuit pas à autrui", "bornes", "jouissance"],
+            "questions": [
+                {
+                    "id": "l26_an_7",
+                    "question": "En quoi consiste la liberté selon l'article 4 de la Déclaration de 1789 ?",
+                    "explanation": "La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_8",
+                    "question": "Selon l'article 4 de la Déclaration de 1789, quelles sont les limites des droits naturels de chaque homme ?",
+                    "explanation": "L'exercice des droits naturels de chaque homme n'a de bornes que celles qui assurent aux autres membres de la société la jouissance de ces mêmes droits.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_9",
+                    "question": "Selon l'article 4 de la Déclaration de 1789, qui peut fixer les bornes de la liberté ?",
+                    "explanation": "Ces bornes ne peuvent être déterminées que par la loi.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_05": {
+            "keywords": ["actions nuisibles", "défendu", "contraint"],
+            "questions": [
+                {
+                    "id": "l26_an_10",
+                    "question": "Selon l'article 5 de la Déclaration de 1789, quelles actions la loi a-t-elle le droit d'interdire ?",
+                    "explanation": "La loi n'a le droit de défendre (interdire) que les actions nuisibles à la société.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_11",
+                    "question": "Selon l'article 5 de la Déclaration de 1789, peut-on empêcher ce que la loi n'interdit pas ?",
+                    "explanation": "Non. Tout ce qui n'est pas défendu par la loi ne peut être empêché, et nul ne peut être contraint à faire ce qu'elle n'ordonne pas.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_06": {
+            "keywords": [
+                "volonté générale",
+                "représentants",
+                "emplois publics",
+                "vertus",
+                "talents"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_12",
+                    "question": "Qu'est-ce que la loi selon l'article 6 de la Déclaration de 1789 ?",
+                    "explanation": "La loi est l'expression de la volonté générale.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_13",
+                    "question": "Selon l'article 6 de la Déclaration de 1789, comment les citoyens participent-ils à la formation de la loi ?",
+                    "explanation": "Tous les citoyens ont le droit de concourir à sa formation, personnellement ou par leurs représentants.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_14",
+                    "question": "Selon l'article 6 de la Déclaration de 1789, la loi est-elle la même pour tous ?",
+                    "explanation": "Oui. Elle doit être la même pour tous, soit qu'elle protège, soit qu'elle punisse.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_15",
+                    "question": "Selon l'article 6 de la Déclaration de 1789, qui peut accéder aux emplois publics ?",
+                    "explanation": "Tous les citoyens, égaux aux yeux de la loi, sont également admissibles à toutes dignités, places et emplois publics, selon leur capacité, sans autre distinction que celle de leurs vertus et de leurs talents.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_07": {
+            "keywords": ["accusé", "détenu", "ordres arbitraires", "obéir"],
+            "questions": [
+                {
+                    "id": "l26_an_16",
+                    "question": "Selon l'article 7 de la Déclaration de 1789, dans quels cas une personne peut-elle être accusée, arrêtée ou détenue ?",
+                    "explanation": "Seulement dans les cas déterminés par la loi, et selon les formes qu'elle a prescrites.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_17",
+                    "question": "Que prévoit l'article 7 de la Déclaration de 1789 contre ceux qui donnent ou exécutent des ordres arbitraires ?",
+                    "explanation": "Ceux qui sollicitent, expédient, exécutent ou font exécuter des ordres arbitraires doivent être punis.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_18",
+                    "question": "Selon l'article 7 de la Déclaration de 1789, que doit faire un citoyen appelé ou saisi en vertu de la loi ?",
+                    "explanation": "Il doit obéir à l'instant : s'il résiste, il se rend coupable.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_08": {
+            "keywords": [
+                "strictement et évidemment nécessaires",
+                "antérieurement au délit"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_19",
+                    "question": "Selon l'article 8 de la Déclaration de 1789, quelles peines la loi peut-elle établir ?",
+                    "explanation": "La loi ne doit établir que des peines strictement et évidemment nécessaires.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_20",
+                    "question": "Selon l'article 8 de la Déclaration de 1789, peut-on être puni en vertu d'une loi adoptée après les faits ?",
+                    "explanation": "Non. Nul ne peut être puni qu'en vertu d'une loi établie et promulguée antérieurement au délit, et légalement appliquée.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_09": {
+            "keywords": ["présumé innocent", "rigueur"],
+            "questions": [
+                {
+                    "id": "l26_an_21",
+                    "question": "Quel principe l'article 9 de la Déclaration de 1789 pose-t-il pour toute personne poursuivie ?",
+                    "explanation": "Tout homme est présumé innocent jusqu'à ce qu'il ait été déclaré coupable.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_22",
+                    "question": "Selon l'article 9 de la Déclaration de 1789, que prévoit la loi lorsque l'arrestation d'une personne est jugée indispensable ?",
+                    "explanation": "Toute rigueur qui ne serait pas nécessaire pour s'assurer de sa personne doit être sévèrement réprimée par la loi.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_10": {
+            "keywords": ["opinions", "religieuses", "ordre public"],
+            "questions": [
+                {
+                    "id": "l26_an_23",
+                    "question": "Selon l'article 10 de la Déclaration de 1789, peut-on être inquiété pour ses opinions, même religieuses ?",
+                    "explanation": "Non, pourvu que leur manifestation ne trouble pas l'ordre public établi par la loi.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_11": {
+            "keywords": ["libre communication des pensées", "imprimer", "abus"],
+            "questions": [
+                {
+                    "id": "l26_an_24",
+                    "question": "Quel droit l'article 11 de la Déclaration de 1789 présente-t-il comme un des plus précieux de l'Homme ?",
+                    "explanation": "La libre communication des pensées et des opinions.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_25",
+                    "question": "Selon l'article 11 de la Déclaration de 1789, que peut faire tout citoyen, et dans quelle limite ?",
+                    "explanation": "Tout citoyen peut parler, écrire, imprimer librement, sauf à répondre de l'abus de cette liberté dans les cas déterminés par la loi.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_12": {
+            "keywords": [
+                "force publique",
+                "avantage de tous",
+                "utilité particulière"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_26",
+                    "question": "Selon l'article 12 de la Déclaration de 1789, pourquoi une force publique est-elle nécessaire ?",
+                    "explanation": "La garantie des droits de l'Homme et du Citoyen nécessite une force publique.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_27",
+                    "question": "Selon l'article 12 de la Déclaration de 1789, dans quel intérêt la force publique est-elle instituée ?",
+                    "explanation": "Pour l'avantage de tous, et non pour l'utilité particulière de ceux auxquels elle est confiée.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_13": {
+            "keywords": [
+                "contribution commune",
+                "dépenses d'administration",
+                "facultés"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_28",
+                    "question": "Selon l'article 13 de la Déclaration de 1789, pourquoi une contribution commune est-elle indispensable ?",
+                    "explanation": "Pour l'entretien de la force publique et pour les dépenses d'administration.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_29",
+                    "question": "Selon l'article 13 de la Déclaration de 1789, comment la contribution commune doit-elle être répartie ?",
+                    "explanation": "Elle doit être également répartie entre tous les citoyens, en raison de leurs facultés.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_14": {
+            "keywords": [
+                "contribution publique",
+                "consentir librement",
+                "recouvrement"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_30",
+                    "question": "Selon l'article 14 de la Déclaration de 1789, quels droits les citoyens ont-ils sur la contribution publique ?",
+                    "explanation": "Ils ont le droit de constater, par eux-mêmes ou par leurs représentants, la nécessité de la contribution publique, de la consentir librement, d'en suivre l'emploi, et d'en déterminer la quotité, l'assiette, le recouvrement et la durée.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_15": {
+            "keywords": ["demander compte", "agent public"],
+            "questions": [
+                {
+                    "id": "l26_an_31",
+                    "question": "Selon l'article 15 de la Déclaration de 1789, que peut demander la société à tout agent public ?",
+                    "explanation": "La société a le droit de demander compte à tout agent public de son administration.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_16": {
+            "keywords": ["garantie des droits", "séparation des pouvoirs"],
+            "questions": [
+                {
+                    "id": "l26_an_32",
+                    "question": "Selon l'article 16 de la Déclaration de 1789, à quelles conditions une société a-t-elle une Constitution ?",
+                    "explanation": "La garantie des droits doit y être assurée et la séparation des pouvoirs déterminée. Sinon, la société n'a point de Constitution.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.I.art_17": {
+            "keywords": [
+                "inviolable et sacré",
+                "nécessité publique",
+                "indemnité"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_33",
+                    "question": "Comment l'article 17 de la Déclaration de 1789 qualifie-t-il le droit de propriété ?",
+                    "explanation": "La propriété est un droit inviolable et sacré.",
+                    "page_start": 78,
+                    "page_end": 78
+                },
+                {
+                    "id": "l26_an_34",
+                    "question": "Selon l'article 17 de la Déclaration de 1789, dans quel cas peut-on être privé de sa propriété ?",
+                    "explanation": "Seulement lorsque la nécessité publique, légalement constatée, l'exige évidemment, et sous la condition d'une juste et préalable indemnité.",
+                    "page_start": 78,
+                    "page_end": 78
+                }
+            ]
+        },
+        "annexes.II": {
+            "keywords": ["drapeau tricolore"],
+            "questions": [
+                {
+                    "id": "l26_an_35",
+                    "question": "Comment la Charte des droits et devoirs du citoyen français est-elle présentée dans le livret du citoyen ?",
+                    "explanation": "Elle est reproduite sur fond de drapeau tricolore, avec en en-tête « République française » et en pied « Liberté Égalité Fraternité ».",
+                    "page_start": 79,
+                    "page_end": 79
+                }
+            ]
+        },
+        "annexes.II.charte_droits_devoirs_citoyen_francais": {
+            "keywords": [
+                "article 21-24 du code civil",
+                "principes et valeurs essentiels"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_36",
+                    "question": "En application de quel texte la Charte des droits et devoirs du citoyen français est-elle établie ?",
+                    "explanation": "En application de l'article 21-24 du code civil.",
+                    "page_start": 79,
+                    "page_end": 79
+                },
+                {
+                    "id": "l26_an_37",
+                    "question": "Que contient la Charte des droits et devoirs du citoyen français ?",
+                    "explanation": "Elle rappelle les principes et valeurs essentiels de la République et énonce les droits et devoirs du citoyen, résultant de la Constitution ou de la loi.",
+                    "page_start": 79,
+                    "page_end": 79
+                }
+            ]
+        },
+        "annexes.II.charte_droits_devoirs_citoyen_francais.principes_valeurs_symboles_republique": {
+            "keywords": [
+                "symboles républicains",
+                "Marianne",
+                "indivisible",
+                "laïque",
+                "démocratique",
+                "sociale",
+                "référendum",
+                "liberté de conscience",
+                "suffrage",
+                "Union européenne"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_38",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, dans quoi le peuple français se reconnaît-il ?",
+                    "explanation": "Dans la Déclaration des droits de l'homme et du citoyen du 26 août 1789 et dans les principes démocratiques hérités de son histoire.",
+                    "page_start": 79,
+                    "page_end": 79
+                },
+                {
+                    "id": "l26_an_39",
+                    "question": "Quels symboles de la République la Charte des droits et devoirs du citoyen français rappelle-t-elle ?",
+                    "explanation": "L'emblème national est le drapeau tricolore, bleu, blanc, rouge ; l'hymne national est La Marseillaise ; la devise est « Liberté, Égalité, Fraternité » ; la fête nationale est le 14 juillet ; « Marianne » est la représentation symbolique de la République. La langue de la République est le français.",
+                    "page_start": 79,
+                    "page_end": 79
+                },
+                {
+                    "id": "l26_an_40",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, quelles sont les quatre caractéristiques de la République ?",
+                    "explanation": "La France est une République indivisible, laïque, démocratique et sociale, dont les principes sont fixés par la Constitution du 4 octobre 1958.",
+                    "page_start": 79,
+                    "page_end": 79
+                },
+                {
+                    "id": "l26_an_41",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, que signifie que la République est indivisible ?",
+                    "explanation": "La souveraineté nationale appartient au peuple, qui l'exerce par ses représentants élus et par la voie du référendum. Aucune partie du peuple, ni aucun individu, ne peut s'en attribuer l'exercice.",
+                    "page_start": 79,
+                    "page_end": 79
+                },
+                {
+                    "id": "l26_an_42",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, que signifie que la République est laïque ?",
+                    "explanation": "La République assure la liberté de conscience et respecte toutes les croyances. Chacun est libre de croire, de ne pas croire, de changer de religion. Elle garantit le libre exercice des cultes mais n'en reconnaît, n'en salarie ni n'en subventionne aucun. L'État et les religions sont séparés.",
+                    "page_start": 79,
+                    "page_end": 79
+                },
+                {
+                    "id": "l26_an_43",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, que signifie que la République est démocratique ?",
+                    "explanation": "Son principe est : gouvernement du peuple, par le peuple et pour le peuple. Direct ou indirect, le suffrage est toujours universel, égal et secret. La loi étant l'expression de la volonté générale, tout citoyen doit la respecter, et nul ne peut être contraint à faire ce que la loi n'ordonne pas.",
+                    "page_start": 79,
+                    "page_end": 79
+                },
+                {
+                    "id": "l26_an_44",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, au nom de qui la justice est-elle rendue ?",
+                    "explanation": "La justice est rendue au nom du peuple français. Elle est indépendante.",
+                    "page_start": 79,
+                    "page_end": 79
+                },
+                {
+                    "id": "l26_an_45",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, quel est le rôle de la force publique ?",
+                    "explanation": "La force publique garantit le respect de la loi et des décisions de justice.",
+                    "page_start": 79,
+                    "page_end": 79
+                },
+                {
+                    "id": "l26_an_46",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, que signifie que la République est sociale ?",
+                    "explanation": "La Nation assure à l'individu et à la famille les conditions nécessaires à leur développement.",
+                    "page_start": 79,
+                    "page_end": 79
+                },
+                {
+                    "id": "l26_an_47",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, quelle sécurité la République garantit-elle à tous ?",
+                    "explanation": "La République garantit à tous la sécurité des personnes et des biens.",
+                    "page_start": 79,
+                    "page_end": 79
+                },
+                {
+                    "id": "l26_an_48",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, comment la France participe-t-elle à l'Union européenne ?",
+                    "explanation": "La République participe à l'Union européenne, constituée d'États qui ont choisi librement d'exercer en commun certaines de leurs compétences.",
+                    "page_start": 79,
+                    "page_end": 79
+                }
+            ]
+        },
+        "annexes.II.charte_droits_devoirs_citoyen_francais.droits_devoirs_citoyen_francais": {
+            "keywords": [
+                "droits inaliénables",
+                "défense nationale",
+                "jurys d'assises"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_49",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, qui possède des droits inaliénables ?",
+                    "explanation": "Tout être humain, sans distinction de race, de religion ni de croyance. Sur le territoire de la République, ces droits sont garantis à chacun et chacun a le devoir de les respecter.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_50",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, quels droits et devoirs particuliers s'attachent à la qualité de citoyen français ?",
+                    "explanation": "Par exemple le droit de participer à l'élection des représentants du peuple, et le devoir de concourir à la défense nationale ou de participer aux jurys d'assises.",
+                    "page_start": 80,
+                    "page_end": 80
+                }
+            ]
+        },
+        "annexes.II.charte_droits_devoirs_citoyen_francais.droits_devoirs_citoyen_francais.liberte": {
+            "keywords": [
+                "dignité",
+                "corps humain",
+                "vie privée",
+                "présumé innocent",
+                "association",
+                "action syndicale",
+                "électeur",
+                "devoir civique"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_51",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, que protège le respect dû à la personne ?",
+                    "explanation": "Le respect dû à la personne interdit toute atteinte à sa dignité. Le corps humain est inviolable.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_52",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, la vie privée est-elle protégée ?",
+                    "explanation": "Oui, chacun a droit au respect de sa vie privée.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_53",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, jusqu'à quand une personne est-elle présumée innocente ?",
+                    "explanation": "Chacun est présumé innocent tant qu'il n'a pas été jugé coupable. Nul ne peut être accusé, arrêté ni détenu que dans les cas et dans les formes déterminés par la loi.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_54",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, quelles libertés chacun a-t-il pour s'associer et défendre ses intérêts ?",
+                    "explanation": "Chacun a la liberté de créer une association ou de participer à celles de son choix. Il peut adhérer librement aux partis ou groupements politiques et défendre ses droits et ses intérêts par l'action syndicale.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_55",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, qui est électeur ?",
+                    "explanation": "Tout citoyen français âgé de dix-huit ans et jouissant de ses droits civiques. Chaque électeur peut faire acte de candidature dans les conditions prévues par la loi.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_56",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, voter est-il seulement un droit ?",
+                    "explanation": "Non. Voter est un droit, c'est aussi un devoir civique.",
+                    "page_start": 80,
+                    "page_end": 80
+                }
+            ]
+        },
+        "annexes.II.charte_droits_devoirs_citoyen_francais.droits_devoirs_citoyen_francais.egalite": {
+            "keywords": [
+                "égaux devant la loi",
+                "mêmes droits",
+                "mandats électoraux",
+                "conjoints",
+                "autorité parentale",
+                "instruction est obligatoire",
+                "emploi public"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_57",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, les citoyens sont-ils égaux devant la loi ?",
+                    "explanation": "Oui, tous les citoyens sont égaux devant la loi, sans distinction de sexe, d'origine, de race ou de religion. La loi est la même pour tous, soit qu'elle protège, soit qu'elle punisse.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_58",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, que prévoit la République pour l'égalité entre les femmes et les hommes ?",
+                    "explanation": "L'homme et la femme ont dans tous les domaines les mêmes droits. La République favorise l'égal accès des femmes et des hommes aux mandats électoraux et fonctions électives, ainsi qu'aux responsabilités professionnelles et sociales.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_59",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, un conjoint peut-il travailler et disposer librement de ses revenus ?",
+                    "explanation": "Oui. Chacun des conjoints peut librement exercer une profession, percevoir ses revenus et en disposer comme il l'entend après avoir contribué aux charges communes.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_60",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, qui exerce l'autorité parentale ?",
+                    "explanation": "Les parents exercent en commun l'autorité parentale. Ils pourvoient à l'éducation des enfants et préparent leur avenir.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_61",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, jusqu'à quel âge l'instruction est-elle obligatoire ?",
+                    "explanation": "L'instruction est obligatoire pour les enfants des deux sexes jusqu'à seize ans. L'organisation de l'enseignement public gratuit et laïque à tous les degrés est un devoir de l'État.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_62",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, qui peut accéder à un emploi public ?",
+                    "explanation": "Les citoyens français étant égaux, ils peuvent accéder à tout emploi public selon leurs capacités.",
+                    "page_start": 80,
+                    "page_end": 80
+                }
+            ]
+        },
+        "annexes.II.charte_droits_devoirs_citoyen_francais.droits_devoirs_citoyen_francais.fraternite": {
+            "keywords": [
+                "cohésion de la Nation",
+                "déchue de la nationalité",
+                "impôts",
+                "cotisations sociales",
+                "protection de la santé",
+                "moyens convenables d'existence"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_63",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, à quoi concourt tout citoyen français ?",
+                    "explanation": "Tout citoyen français concourt à la défense et à la cohésion de la Nation.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_64",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, dans quels cas une personne devenue française peut-elle être déchue de la nationalité française ?",
+                    "explanation": "Si elle s'est soustraite à ses obligations de défense, ou si elle s'est livrée à des actes contraires aux intérêts fondamentaux de la France.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_65",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, comment chacun contribue-t-il aux dépenses de la Nation ?",
+                    "explanation": "Chacun a le devoir d'y contribuer, selon ses capacités financières, par le paiement d'impôts et de cotisations sociales.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_66",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, quelles protections la Nation garantit-elle à tous ?",
+                    "explanation": "La protection de la santé, la sécurité matérielle et le droit à des congés.",
+                    "page_start": 80,
+                    "page_end": 80
+                },
+                {
+                    "id": "l26_an_67",
+                    "question": "Selon la Charte des droits et devoirs du citoyen français, quel droit a une personne qui ne peut pas travailler ?",
+                    "explanation": "Toute personne qui, en raison de son âge, de son état physique ou mental, de la situation économique, se trouve dans l'incapacité de travailler a le droit d'obtenir de la collectivité des moyens convenables d'existence.",
+                    "page_start": 80,
+                    "page_end": 80
+                }
+            ]
+        },
+        "annexes.III": {
+            "keywords": [
+                "préambule de la Constitution de 1946",
+                "Constitution de la Vème République",
+                "Charte de l'environnement",
+                "examen civique",
+                "arrêté du 10 octobre 2025"
+            ],
+            "questions": [
+                {
+                    "id": "l26_an_68",
+                    "question": "Quels textes constitutionnels le livret du citoyen recommande-t-il de consulter ?",
+                    "explanation": "Le préambule de la Constitution de 1946, la Constitution de la Vème République et la Charte de l'environnement de 2004, disponibles sur le site du Conseil constitutionnel.",
+                    "page_start": 81,
+                    "page_end": 81
+                },
+                {
+                    "id": "l26_an_69",
+                    "question": "Où se trouve le référentiel de l'examen civique ?",
+                    "explanation": "Dans l'annexe I de l'arrêté du 10 octobre 2025 relatif au programme, aux épreuves et aux modalités d'organisation de l'examen civique, publié sur Légifrance.",
+                    "page_start": 81,
+                    "page_end": 81
+                }
+            ]
+        }
+    }
+}
