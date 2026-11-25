@@ -31,7 +31,6 @@ const chapterGroup = (
     id: chapter.id,
     title: chapter.title,
     description: `Livret, pages ${chapter.page_start} à ${chapter.page_end}`,
-    icon: "book",
     sections: sections
         .filter((s) => s.chapter_id === chapter.id)
         .map((s) => ({ id: s.id, title: s.title, level: s.level })),

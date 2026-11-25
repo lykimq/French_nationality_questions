@@ -3,7 +3,7 @@ import { View, StyleSheet } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useTheme } from "../shared/contexts/ThemeContext";
 import { Card, FormattedText } from "../shared/components";
-import type { IoniconName } from "../types";
+import { getChapterAccent } from "../theme/chapterAccents";
 
 const TITLE_SCALE = 1.1;
 const CAPTION_SCALE = 0.85;
@@ -12,7 +12,7 @@ const ICON_CIRCLE = 44;
 interface GroupCardProps {
     title: string;
     description: string;
-    icon: IoniconName;
+    groupId: string;
     count: number;
     onPress: () => void;
 }
@@ -20,11 +20,12 @@ interface GroupCardProps {
 const GroupCard: React.FC<GroupCardProps> = ({
     title,
     description,
-    icon,
+    groupId,
     count,
     onPress,
 }) => {
-    const { theme } = useTheme();
+    const { theme, themeMode } = useTheme();
+    const { icon } = getChapterAccent(groupId, themeMode);
     const countLabel = `${count} ${count === 1 ? "question" : "questions"}`;
 
     return (

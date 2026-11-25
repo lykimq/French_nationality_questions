@@ -21,7 +21,6 @@ const questionsData: QuestionsData = {
             id: "partie_1",
             title: "Partie 1",
             description: "",
-            icon: "book",
             sections: [],
             questions: [
                 { id: "l26_p1_1", question: "Q1", explanation: "E1" },

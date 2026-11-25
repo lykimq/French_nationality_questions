@@ -2,6 +2,11 @@ import * as React from "react";
 import { TextProps } from "react-native";
 import type { Question } from "../welcome/types";
 import type { QuestionsData } from "./questionsData";
+import type { Ionicons } from "@expo/vector-icons";
+
+/** A valid Ionicons glyph name. */
+export type IoniconName = keyof typeof Ionicons.glyphMap;
+
 // Formatted text component props - extends TextProps for full type safety
 export interface FormattedTextProps extends TextProps {
     readonly children: React.ReactNode;

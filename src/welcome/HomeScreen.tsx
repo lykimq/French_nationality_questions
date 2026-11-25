@@ -60,7 +60,7 @@ const HomeScreen = () => {
                                 key={group.id}
                                 title={group.title}
                                 description={group.description}
-                                icon={group.icon}
+                                groupId={group.id}
                                 count={group.questions.length}
                                 onPress={() =>
                                     navigation.navigate("Group", {

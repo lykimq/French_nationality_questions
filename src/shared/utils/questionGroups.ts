@@ -9,7 +9,6 @@ export const PERSONAL_GROUP = {
     id: "vie_personnelle",
     title: "Vie personnelle et intégration",
     description: "Votre parcours, votre vie en France et votre intégration",
-    icon: "person",
 } as const;
 
 /** Returns the group id of a question: its chapter, or the personal group. */
