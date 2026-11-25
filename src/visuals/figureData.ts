@@ -22,6 +22,45 @@ export const FIGURE_FOCUS_KEYS = {
         "intercommunalities",
         "overseas",
     ],
+    historyTimeline: [
+        "movenage",
+        "ancienRegime",
+        "revolution",
+        "premiereRepublique",
+        "premierEmpire",
+        "restauration",
+        "monarchieJuillet",
+        "deuxiemeRepublique",
+        "secondEmpire",
+        "troisiemeRepublique",
+        "vichy",
+        "gouvernementProvisoire",
+        "quatriemeRepublique",
+        "cinquiemeRepublique",
+    ],
+    agesLadder: [
+        "schoolStart",
+        "elementary",
+        "middleSchool",
+        "highSchool",
+        "digital",
+        "census",
+        "adulthood",
+        "volunteerService",
+        "majority1974",
+    ],
+    symbols: [
+        "motto",
+        "liberty",
+        "equality",
+        "fraternity",
+        "flag",
+        "marianne",
+        "rooster",
+        "anthem",
+        "nationalDay",
+    ],
+    euFlag: ["euFlag"],
 } as const;
 
 export type FigureId = keyof typeof FIGURE_FOCUS_KEYS;
@@ -29,6 +68,8 @@ export type FigureId = keyof typeof FIGURE_FOCUS_KEYS;
 export interface QuestionVisual {
     readonly figure: FigureId;
     readonly focus: readonly string[];
+    /** False highlights the parts without opening their detail lines. */
+    readonly expand?: boolean;
 }
 
 /** The figure shown under the answer of each question that has one, by question id. */

@@ -22,7 +22,7 @@ const VisualFigure: React.FC<VisualFigureProps> = ({ questionId }) => {
     const figure = getQuestionFigure(questionId);
 
     if (!figure) return null;
-    const { Component, title, focus } = figure;
+    const { Component, title, focus, expand } = figure;
 
     return (
         <View
@@ -46,7 +46,7 @@ const VisualFigure: React.FC<VisualFigureProps> = ({ questionId }) => {
                 accessibilityRole="button"
                 accessibilityLabel={`Agrandir le schéma : ${title}`}
             >
-                <Component focus={focus} />
+                <Component focus={focus} expand={expand} />
             </Pressable>
 
             <Modal
@@ -78,7 +78,7 @@ const VisualFigure: React.FC<VisualFigureProps> = ({ questionId }) => {
                         />
                     </View>
                     <ScrollView contentContainerStyle={styles.modalContent}>
-                        <Component focus={focus} />
+                        <Component focus={focus} expand={expand} />
                     </ScrollView>
                 </SafeAreaView>
             </Modal>

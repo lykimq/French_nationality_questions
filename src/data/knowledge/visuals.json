@@ -3,13 +3,22 @@
         "figure": "institutions",
         "focus": ["legislative", "executive", "judicial"]
     },
-    "l26_p2_9": { "figure": "institutions", "focus": ["deputies", "senate"] },
+    "l26_p2_9": {
+        "figure": "institutions",
+        "focus": ["deputies", "senate"]
+    },
     "l26_p2_10": {
         "figure": "institutions",
         "focus": ["primeMinister", "ministers"]
     },
-    "l26_p2_11": { "figure": "institutions", "focus": ["judicial"] },
-    "l26_p2_14": { "figure": "institutions", "focus": ["president"] },
+    "l26_p2_11": {
+        "figure": "institutions",
+        "focus": ["judicial"]
+    },
+    "l26_p2_14": {
+        "figure": "institutions",
+        "focus": ["president"]
+    },
     "l26_p2_15": {
         "figure": "institutions",
         "focus": ["president", "citizens"]
@@ -18,45 +27,563 @@
         "figure": "institutions",
         "focus": ["president", "ministers"]
     },
-    "l26_p2_17": { "figure": "institutions", "focus": ["primeMinister"] },
-    "l26_p2_18": { "figure": "institutions", "focus": ["legislative"] },
+    "l26_p2_17": {
+        "figure": "institutions",
+        "focus": ["primeMinister"]
+    },
+    "l26_p2_18": {
+        "figure": "institutions",
+        "focus": ["legislative"]
+    },
     "l26_p2_19": {
         "figure": "institutions",
         "focus": ["deputies", "citizens"]
     },
-    "l26_p2_20": { "figure": "institutions", "focus": ["senate"] },
-    "l26_p2_22": { "figure": "institutions", "focus": ["judicial"] },
-    "l26_p2_23": { "figure": "institutions", "focus": ["judicial"] },
+    "l26_p2_20": {
+        "figure": "institutions",
+        "focus": ["senate"]
+    },
+    "l26_p2_22": {
+        "figure": "institutions",
+        "focus": ["judicial"]
+    },
+    "l26_p2_23": {
+        "figure": "institutions",
+        "focus": ["judicial"]
+    },
     "l26_p2_24": {
         "figure": "institutions",
         "focus": ["constitutionalCouncil"]
     },
-    "l26_p2_38": { "figure": "institutions", "focus": ["senate"] },
+    "l26_p2_38": {
+        "figure": "institutions",
+        "focus": ["senate"]
+    },
     "l26_p2_39": {
         "figure": "institutions",
         "focus": ["president", "primeMinister"]
     },
-    "l26_p2_40": { "figure": "institutions", "focus": ["citizens"] },
-    "l26_p2_41": { "figure": "territorialLevels", "focus": ["state"] },
+    "l26_p2_40": {
+        "figure": "institutions",
+        "focus": ["citizens"]
+    },
+    "l26_p2_41": {
+        "figure": "territorialLevels",
+        "focus": ["state"]
+    },
     "l26_p2_42": {
         "figure": "territorialLevels",
         "focus": ["regions", "departments", "communes", "overseas"]
     },
-    "l26_p2_43": { "figure": "territorialLevels", "focus": ["state"] },
-    "l26_p2_44": { "figure": "territorialLevels", "focus": ["communes"] },
-    "l26_p2_45": { "figure": "territorialLevels", "focus": ["communes"] },
-    "l26_p2_46": { "figure": "territorialLevels", "focus": ["communes"] },
-    "l26_p2_47": { "figure": "territorialLevels", "focus": ["communes"] },
-    "l26_p2_48": { "figure": "territorialLevels", "focus": ["communes"] },
+    "l26_p2_43": {
+        "figure": "territorialLevels",
+        "focus": ["state"]
+    },
+    "l26_p2_44": {
+        "figure": "territorialLevels",
+        "focus": ["communes"]
+    },
+    "l26_p2_45": {
+        "figure": "territorialLevels",
+        "focus": ["communes"]
+    },
+    "l26_p2_46": {
+        "figure": "territorialLevels",
+        "focus": ["communes"]
+    },
+    "l26_p2_47": {
+        "figure": "territorialLevels",
+        "focus": ["communes"]
+    },
+    "l26_p2_48": {
+        "figure": "territorialLevels",
+        "focus": ["communes"]
+    },
     "l26_p2_49": {
         "figure": "territorialLevels",
         "focus": ["intercommunalities"]
     },
-    "l26_p2_50": { "figure": "territorialLevels", "focus": ["departments"] },
-    "l26_p2_51": { "figure": "territorialLevels", "focus": ["departments"] },
-    "l26_p2_52": { "figure": "territorialLevels", "focus": ["departments"] },
-    "l26_p2_53": { "figure": "territorialLevels", "focus": ["departments"] },
-    "l26_p2_54": { "figure": "territorialLevels", "focus": ["regions"] },
-    "l26_p2_55": { "figure": "territorialLevels", "focus": ["regions"] },
-    "l26_p2_56": { "figure": "territorialLevels", "focus": ["regions"] }
+    "l26_p2_50": {
+        "figure": "territorialLevels",
+        "focus": ["departments"]
+    },
+    "l26_p2_51": {
+        "figure": "territorialLevels",
+        "focus": ["departments"]
+    },
+    "l26_p2_52": {
+        "figure": "territorialLevels",
+        "focus": ["departments"]
+    },
+    "l26_p2_53": {
+        "figure": "territorialLevels",
+        "focus": ["departments"]
+    },
+    "l26_p2_54": {
+        "figure": "territorialLevels",
+        "focus": ["regions"]
+    },
+    "l26_p2_55": {
+        "figure": "territorialLevels",
+        "focus": ["regions"]
+    },
+    "l26_p2_56": {
+        "figure": "territorialLevels",
+        "focus": ["regions"]
+    },
+    "l26_p4_2": {
+        "figure": "historyTimeline",
+        "focus": []
+    },
+    "l26_p4_3": {
+        "figure": "historyTimeline",
+        "focus": [
+            "premiereRepublique",
+            "deuxiemeRepublique",
+            "troisiemeRepublique",
+            "quatriemeRepublique",
+            "cinquiemeRepublique"
+        ],
+        "expand": false
+    },
+    "l26_p4_4": {
+        "figure": "historyTimeline",
+        "focus": ["vichy", "gouvernementProvisoire", "quatriemeRepublique"],
+        "expand": false
+    },
+    "l26_p4_5": {
+        "figure": "historyTimeline",
+        "focus": ["revolution", "premierEmpire", "cinquiemeRepublique"],
+        "expand": false
+    },
+    "l26_p4_6": {
+        "figure": "historyTimeline",
+        "focus": ["movenage"]
+    },
+    "l26_p4_7": {
+        "figure": "historyTimeline",
+        "focus": ["movenage"]
+    },
+    "l26_p4_8": {
+        "figure": "historyTimeline",
+        "focus": ["movenage"]
+    },
+    "l26_p4_9": {
+        "figure": "historyTimeline",
+        "focus": ["movenage"]
+    },
+    "l26_p4_10": {
+        "figure": "historyTimeline",
+        "focus": ["movenage"]
+    },
+    "l26_p4_11": {
+        "figure": "historyTimeline",
+        "focus": ["ancienRegime"]
+    },
+    "l26_p4_12": {
+        "figure": "historyTimeline",
+        "focus": ["ancienRegime"]
+    },
+    "l26_p4_13": {
+        "figure": "historyTimeline",
+        "focus": ["ancienRegime"]
+    },
+    "l26_p4_14": {
+        "figure": "historyTimeline",
+        "focus": ["ancienRegime"]
+    },
+    "l26_p4_15": {
+        "figure": "historyTimeline",
+        "focus": ["ancienRegime"]
+    },
+    "l26_p4_16": {
+        "figure": "historyTimeline",
+        "focus": ["ancienRegime"]
+    },
+    "l26_p4_17": {
+        "figure": "historyTimeline",
+        "focus": ["ancienRegime"]
+    },
+    "l26_p4_18": {
+        "figure": "historyTimeline",
+        "focus": ["ancienRegime"]
+    },
+    "l26_p4_19": {
+        "figure": "historyTimeline",
+        "focus": ["ancienRegime"]
+    },
+    "l26_p4_20": {
+        "figure": "historyTimeline",
+        "focus": ["ancienRegime"]
+    },
+    "l26_p4_21": {
+        "figure": "historyTimeline",
+        "focus": ["ancienRegime"]
+    },
+    "l26_p4_22": {
+        "figure": "historyTimeline",
+        "focus": ["revolution"]
+    },
+    "l26_p4_23": {
+        "figure": "historyTimeline",
+        "focus": ["revolution"]
+    },
+    "l26_p4_24": {
+        "figure": "historyTimeline",
+        "focus": ["revolution"]
+    },
+    "l26_p4_25": {
+        "figure": "historyTimeline",
+        "focus": ["revolution"]
+    },
+    "l26_p4_26": {
+        "figure": "historyTimeline",
+        "focus": ["revolution"]
+    },
+    "l26_p4_27": {
+        "figure": "historyTimeline",
+        "focus": ["revolution", "premiereRepublique"]
+    },
+    "l26_p4_28": {
+        "figure": "historyTimeline",
+        "focus": ["premiereRepublique"]
+    },
+    "l26_p4_29": {
+        "figure": "historyTimeline",
+        "focus": ["premiereRepublique"]
+    },
+    "l26_p4_30": {
+        "figure": "historyTimeline",
+        "focus": ["premiereRepublique"]
+    },
+    "l26_p4_31": {
+        "figure": "historyTimeline",
+        "focus": ["premiereRepublique", "premierEmpire"]
+    },
+    "l26_p4_32": {
+        "figure": "historyTimeline",
+        "focus": ["premierEmpire"]
+    },
+    "l26_p4_33": {
+        "figure": "historyTimeline",
+        "focus": ["premierEmpire"]
+    },
+    "l26_p4_34": {
+        "figure": "historyTimeline",
+        "focus": ["premierEmpire"]
+    },
+    "l26_p4_35": {
+        "figure": "historyTimeline",
+        "focus": ["premierEmpire"]
+    },
+    "l26_p4_36": {
+        "figure": "historyTimeline",
+        "focus": ["premierEmpire"]
+    },
+    "l26_p4_37": {
+        "figure": "historyTimeline",
+        "focus": ["restauration"]
+    },
+    "l26_p4_38": {
+        "figure": "historyTimeline",
+        "focus": ["restauration"]
+    },
+    "l26_p4_39": {
+        "figure": "historyTimeline",
+        "focus": ["restauration"]
+    },
+    "l26_p4_40": {
+        "figure": "historyTimeline",
+        "focus": ["monarchieJuillet"]
+    },
+    "l26_p4_41": {
+        "figure": "historyTimeline",
+        "focus": ["monarchieJuillet"]
+    },
+    "l26_p4_42": {
+        "figure": "historyTimeline",
+        "focus": ["monarchieJuillet"]
+    },
+    "l26_p4_43": {
+        "figure": "historyTimeline",
+        "focus": ["restauration", "monarchieJuillet", "deuxiemeRepublique"],
+        "expand": false
+    },
+    "l26_p4_44": {
+        "figure": "historyTimeline",
+        "focus": ["deuxiemeRepublique"]
+    },
+    "l26_p4_45": {
+        "figure": "historyTimeline",
+        "focus": ["deuxiemeRepublique"]
+    },
+    "l26_p4_52": {
+        "figure": "historyTimeline",
+        "focus": ["secondEmpire"]
+    },
+    "l26_p4_53": {
+        "figure": "historyTimeline",
+        "focus": ["secondEmpire"]
+    },
+    "l26_p4_54": {
+        "figure": "historyTimeline",
+        "focus": ["secondEmpire"]
+    },
+    "l26_p4_55": {
+        "figure": "historyTimeline",
+        "focus": ["troisiemeRepublique"]
+    },
+    "l26_p4_56": {
+        "figure": "historyTimeline",
+        "focus": ["troisiemeRepublique"]
+    },
+    "l26_p4_57": {
+        "figure": "historyTimeline",
+        "focus": ["troisiemeRepublique"]
+    },
+    "l26_p4_58": {
+        "figure": "historyTimeline",
+        "focus": ["troisiemeRepublique"]
+    },
+    "l26_p4_59": {
+        "figure": "historyTimeline",
+        "focus": ["troisiemeRepublique"]
+    },
+    "l26_p4_60": {
+        "figure": "historyTimeline",
+        "focus": ["troisiemeRepublique"]
+    },
+    "l26_p4_61": {
+        "figure": "historyTimeline",
+        "focus": ["troisiemeRepublique"]
+    },
+    "l26_p4_62": {
+        "figure": "historyTimeline",
+        "focus": ["troisiemeRepublique"]
+    },
+    "l26_p4_63": {
+        "figure": "historyTimeline",
+        "focus": ["troisiemeRepublique"]
+    },
+    "l26_p4_64": {
+        "figure": "historyTimeline",
+        "focus": ["troisiemeRepublique"]
+    },
+    "l26_p4_65": {
+        "figure": "historyTimeline",
+        "focus": ["vichy"]
+    },
+    "l26_p4_66": {
+        "figure": "historyTimeline",
+        "focus": ["vichy"]
+    },
+    "l26_p4_68": {
+        "figure": "historyTimeline",
+        "focus": ["vichy"]
+    },
+    "l26_p4_69": {
+        "figure": "historyTimeline",
+        "focus": ["vichy"]
+    },
+    "l26_p4_70": {
+        "figure": "historyTimeline",
+        "focus": ["vichy"]
+    },
+    "l26_p4_71": {
+        "figure": "historyTimeline",
+        "focus": ["vichy"]
+    },
+    "l26_p4_72": {
+        "figure": "historyTimeline",
+        "focus": ["vichy"]
+    },
+    "l26_p4_73": {
+        "figure": "historyTimeline",
+        "focus": ["vichy"]
+    },
+    "l26_p4_74": {
+        "figure": "historyTimeline",
+        "focus": ["vichy"]
+    },
+    "l26_p4_75": {
+        "figure": "historyTimeline",
+        "focus": ["vichy"]
+    },
+    "l26_p4_76": {
+        "figure": "historyTimeline",
+        "focus": ["vichy"]
+    },
+    "l26_p4_77": {
+        "figure": "historyTimeline",
+        "focus": ["gouvernementProvisoire"]
+    },
+    "l26_p4_78": {
+        "figure": "historyTimeline",
+        "focus": ["cinquiemeRepublique"]
+    },
+    "l26_p4_79": {
+        "figure": "historyTimeline",
+        "focus": ["quatriemeRepublique"]
+    },
+    "l26_p4_80": {
+        "figure": "historyTimeline",
+        "focus": ["quatriemeRepublique"]
+    },
+    "l26_p4_81": {
+        "figure": "historyTimeline",
+        "focus": ["quatriemeRepublique", "cinquiemeRepublique"]
+    },
+    "l26_p4_82": {
+        "figure": "historyTimeline",
+        "focus": ["cinquiemeRepublique"]
+    },
+    "l26_p4_83": {
+        "figure": "historyTimeline",
+        "focus": ["cinquiemeRepublique"]
+    },
+    "l26_p4_84": {
+        "figure": "historyTimeline",
+        "focus": ["cinquiemeRepublique"]
+    },
+    "l26_p4_87": {
+        "figure": "historyTimeline",
+        "focus": ["quatriemeRepublique"]
+    },
+    "l26_p4_88": {
+        "figure": "historyTimeline",
+        "focus": ["cinquiemeRepublique"]
+    },
+    "l26_p4_89": {
+        "figure": "historyTimeline",
+        "focus": ["cinquiemeRepublique"]
+    },
+    "l26_p4_90": {
+        "figure": "agesLadder",
+        "focus": ["majority1974", "adulthood"]
+    },
+    "l26_p4_91": {
+        "figure": "historyTimeline",
+        "focus": ["cinquiemeRepublique"]
+    },
+    "l26_p4_94": {
+        "figure": "historyTimeline",
+        "focus": ["cinquiemeRepublique"]
+    },
+    "l26_p4_96": {
+        "figure": "historyTimeline",
+        "focus": ["cinquiemeRepublique"]
+    },
+    "l26_p3_83": {
+        "figure": "agesLadder",
+        "focus": ["census"]
+    },
+    "l26_p3_84": {
+        "figure": "agesLadder",
+        "focus": ["census"]
+    },
+    "l26_p3_85": {
+        "figure": "agesLadder",
+        "focus": ["volunteerService"]
+    },
+    "l26_p3_90": {
+        "figure": "agesLadder",
+        "focus": ["schoolStart", "census"]
+    },
+    "l26_p1_70": {
+        "figure": "agesLadder",
+        "focus": ["adulthood"]
+    },
+    "l26_p5_124": {
+        "figure": "agesLadder",
+        "focus": ["schoolStart", "elementary", "middleSchool", "highSchool"],
+        "expand": false
+    },
+    "l26_p5_126": {
+        "figure": "agesLadder",
+        "focus": ["digital"]
+    },
+    "l26_p1_1": {
+        "figure": "symbols",
+        "focus": ["motto"]
+    },
+    "l26_p1_2": {
+        "figure": "symbols",
+        "focus": ["motto"]
+    },
+    "l26_p1_3": {
+        "figure": "symbols",
+        "focus": ["liberty"]
+    },
+    "l26_p1_4": {
+        "figure": "symbols",
+        "focus": ["liberty"]
+    },
+    "l26_p1_5": {
+        "figure": "symbols",
+        "focus": ["liberty"]
+    },
+    "l26_p1_6": {
+        "figure": "symbols",
+        "focus": ["equality"]
+    },
+    "l26_p1_7": {
+        "figure": "symbols",
+        "focus": ["equality"]
+    },
+    "l26_p1_8": {
+        "figure": "symbols",
+        "focus": ["equality"]
+    },
+    "l26_p1_20": {
+        "figure": "symbols",
+        "focus": ["fraternity"]
+    },
+    "l26_p1_21": {
+        "figure": "symbols",
+        "focus": [
+            "motto",
+            "flag",
+            "marianne",
+            "rooster",
+            "anthem",
+            "nationalDay"
+        ],
+        "expand": false
+    },
+    "l26_p1_22": {
+        "figure": "symbols",
+        "focus": ["nationalDay"]
+    },
+    "l26_p1_23": {
+        "figure": "symbols",
+        "focus": ["nationalDay"]
+    },
+    "l26_p1_24": {
+        "figure": "symbols",
+        "focus": ["anthem"]
+    },
+    "l26_p1_29": {
+        "figure": "symbols",
+        "focus": ["anthem"]
+    },
+    "l26_p1_30": {
+        "figure": "symbols",
+        "focus": ["anthem"]
+    },
+    "l26_p1_26": {
+        "figure": "symbols",
+        "focus": ["marianne"]
+    },
+    "l26_p1_27": {
+        "figure": "symbols",
+        "focus": ["flag"]
+    },
+    "l26_p1_28": {
+        "figure": "symbols",
+        "focus": ["rooster"]
+    },
+    "l26_p2_65": {
+        "figure": "euFlag",
+        "focus": ["euFlag"]
+    }
 }

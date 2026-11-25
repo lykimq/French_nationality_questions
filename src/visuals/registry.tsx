@@ -1,5 +1,9 @@
 import type React from "react";
+import AgesLadder from "./AgesLadder";
+import EuFlagFigure from "./EuFlagFigure";
+import HistoryTimeline from "./HistoryTimeline";
 import InstitutionsDiagram from "./InstitutionsDiagram";
+import SymbolsFigure from "./SymbolsFigure";
 import TerritorialLevelsDiagram from "./TerritorialLevelsDiagram";
 import { QUESTION_VISUALS, type FigureId } from "./figureData";
 import type { FigureProps } from "./types";
@@ -18,10 +22,27 @@ const FIGURES: Readonly<Record<FigureId, Figure>> = {
         title: "Les niveaux territoriaux",
         Component: TerritorialLevelsDiagram,
     },
+    historyTimeline: {
+        title: "La frise de l'histoire de France",
+        Component: HistoryTimeline,
+    },
+    agesLadder: {
+        title: "Les âges à connaître",
+        Component: AgesLadder,
+    },
+    symbols: {
+        title: "Les symboles de la République",
+        Component: SymbolsFigure,
+    },
+    euFlag: {
+        title: "Le drapeau européen",
+        Component: EuFlagFigure,
+    },
 };
 
 export interface QuestionFigure extends Figure {
     readonly focus: readonly string[];
+    readonly expand: boolean;
 }
 
 /** The figure of a question with its highlighted parts, or null when it has none. */
@@ -36,5 +57,5 @@ export const getQuestionFigure = (
             `Question "${questionId}" uses the unknown figure "${visual.figure}"`
         );
     }
-    return { ...figure, focus: visual.focus };
+    return { ...figure, focus: visual.focus, expand: visual.expand ?? true };
 };

@@ -1,4 +1,4 @@
-import React from "react";
+import React, { createContext, useContext, useMemo } from "react";
 import { StyleSheet, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useTheme } from "../shared/contexts/ThemeContext";
@@ -10,14 +10,49 @@ const NOTE_SCALE = 0.9;
 const FOCUS_BORDER_WIDTH = 3;
 const FOCUS_BACKGROUND_ALPHA = "1A";
 
+interface FigureState {
+    focus: readonly string[];
+    /** Whether a highlighted block shows its detail lines. */
+    expand: boolean;
+    /** Whether blocks show their details when nothing is highlighted. */
+    idleDetails: boolean;
+}
+
+const FigureContext = createContext<FigureState>({
+    focus: [],
+    expand: true,
+    idleDetails: true,
+});
+
+interface FigureRootProps extends Partial<FigureState> {
+    children: React.ReactNode;
+}
+
+/** Tells the blocks of one figure which parts a question highlights. */
+export const FigureRoot: React.FC<FigureRootProps> = ({
+    focus = [],
+    expand = true,
+    idleDetails = true,
+    children,
+}) => {
+    const value = useMemo(
+        () => ({ focus, expand, idleDetails }),
+        [focus, expand, idleDetails]
+    );
+    return (
+        <FigureContext.Provider value={value}>
+            {children}
+        </FigureContext.Provider>
+    );
+};
+
 interface FigureBlockProps {
     /** Key a question can highlight. */
     id: string;
-    focus: readonly string[];
     title: string;
     /** One short line under the title, such as the role of the block. */
     note?: string;
-    /** Detail lines; shown only when no part is highlighted or this block is. */
+    /** Detail lines; see `FigureRoot` for when they show. */
     lines?: React.ReactNode;
     /** Nested blocks; always shown. */
     children?: React.ReactNode;
@@ -26,7 +61,6 @@ interface FigureBlockProps {
 /** A labeled box of a diagram; it gets the chapter color when a question highlights it. */
 const FigureBlock: React.FC<FigureBlockProps> = ({
     id,
-    focus,
     title,
     note,
     lines,
@@ -34,13 +68,16 @@ const FigureBlock: React.FC<FigureBlockProps> = ({
 }) => {
     const { theme } = useTheme();
     const accent = useAccent();
+    const { focus, expand, idleDetails } = useContext(FigureContext);
     const focused = focus.includes(id);
-    const showDetails = focus.length === 0 || focused;
+    const showDetails = focused ? expand : focus.length === 0 && idleDetails;
+    const collapsed = !showDetails && !children;
 
     return (
         <View
             style={[
                 styles.block,
+                collapsed && styles.collapsed,
                 {
                     backgroundColor: focused
                         ? accent.tint + FOCUS_BACKGROUND_ALPHA
@@ -121,6 +158,9 @@ export const FigureArrow: React.FC<{ label?: string }> = ({ label }) => {
 };
 
 const styles = StyleSheet.create({
+    list: {
+        gap: 8,
+    },
     arrow: {
         flexDirection: "row",
         alignItems: "center",
@@ -132,6 +172,9 @@ const styles = StyleSheet.create({
         borderRadius: 12,
         padding: 12,
         gap: 4,
+    },
+    collapsed: {
+        paddingVertical: 8,
     },
     title: {
         fontWeight: "700",
@@ -149,3 +192,35 @@ const styles = StyleSheet.create({
 });
 
 export default FigureBlock;
+
+export interface BlockItem {
+    readonly id: string;
+    readonly title: string;
+    readonly note?: string;
+    readonly lines?: readonly string[];
+}
+
+/** Blocks built from data: one block per item, with its detail lines. */
+export const FigureBlockList: React.FC<{ items: readonly BlockItem[] }> = ({
+    items,
+}) => (
+    <View style={styles.list}>
+        {items.map((item) => (
+            <FigureBlock
+                key={item.id}
+                id={item.id}
+                title={item.title}
+                note={item.note}
+                lines={
+                    item.lines ? (
+                        <>
+                            {item.lines.map((line) => (
+                                <FigureLine key={line}>{line}</FigureLine>
+                            ))}
+                        </>
+                    ) : undefined
+                }
+            />
+        ))}
+    </View>
+);
