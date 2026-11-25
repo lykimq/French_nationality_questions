@@ -5,20 +5,24 @@ import React, {
     useEffect,
     ReactNode,
 } from "react";
+import { useColorScheme } from "react-native";
 import { StatusBar } from "expo-status-bar";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { useIcons } from "./IconContext";
 import { createLogger } from "../utils/logger";
-import type { ThemeMode, ColorTheme, Theme, IconMapping } from "../../types";
-import { colorThemes, colorThemeInfo } from "../../theme/colorThemes";
+import type {
+    ThemeMode,
+    ThemePreference,
+    Theme,
+    IconMapping,
+} from "../../types";
+import { palettes } from "../../theme/palette";
 
 interface ThemeContextType {
     theme: Theme & { icons: IconMapping };
     themeMode: ThemeMode;
-    colorTheme: ColorTheme;
-    setThemeMode: (mode: ThemeMode) => void;
-    setColorTheme: (colorTheme: ColorTheme) => void;
-    toggleTheme: () => void;
+    themePreference: ThemePreference;
+    setThemePreference: (preference: ThemePreference) => void;
 }
 
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
@@ -37,15 +41,25 @@ interface ThemeProviderProps {
 }
 
 const THEME_STORAGE_KEY = "@french_app_theme";
-const COLOR_THEME_STORAGE_KEY = "@french_app_color_theme";
+const THEME_PREFERENCES: readonly ThemePreference[] = [
+    "light",
+    "dark",
+    "system",
+];
 
 const logger = createLogger("ThemeContext");
 
 // Internal theme provider that requires IconContext
 const ThemeProviderInternal: React.FC<ThemeProviderProps> = ({ children }) => {
-    const [themeMode, setThemeModeState] = useState<ThemeMode>("light");
-    const [colorTheme, setColorThemeState] = useState<ColorTheme>("classic");
-    const [, setIsLoading] = useState(true);
+    const [themePreference, setThemePreferenceState] =
+        useState<ThemePreference>("system");
+    const systemScheme = useColorScheme();
+    const themeMode: ThemeMode =
+        themePreference === "system"
+            ? systemScheme === "dark"
+                ? "dark"
+                : "light"
+            : themePreference;
 
     // Get icons from IconContext with better error handling
     let icons: IconMapping;
@@ -99,90 +113,45 @@ const ThemeProviderInternal: React.FC<ThemeProviderProps> = ({ children }) => {
     useEffect(() => {
         const loadTheme = async () => {
             try {
-                const savedTheme =
-                    await AsyncStorage.getItem(THEME_STORAGE_KEY);
-                const savedColorTheme = await AsyncStorage.getItem(
-                    COLOR_THEME_STORAGE_KEY
-                );
-
+                const saved = await AsyncStorage.getItem(THEME_STORAGE_KEY);
                 if (
-                    savedTheme &&
-                    (savedTheme === "light" || savedTheme === "dark")
+                    saved &&
+                    THEME_PREFERENCES.includes(saved as ThemePreference)
                 ) {
-                    setThemeModeState(savedTheme);
-                }
-
-                if (
-                    savedColorTheme &&
-                    Object.keys(colorThemes).includes(savedColorTheme)
-                ) {
-                    setColorThemeState(savedColorTheme as ColorTheme);
+                    setThemePreferenceState(saved as ThemePreference);
                 }
             } catch (error) {
                 logger.error("Error loading theme:", error);
-            } finally {
-                setIsLoading(false);
             }
         };
 
         loadTheme();
     }, []);
 
-    const setThemeMode = React.useCallback(async (mode: ThemeMode) => {
-        try {
-            await AsyncStorage.setItem(THEME_STORAGE_KEY, mode);
-            setThemeModeState(mode);
-        } catch (error) {
-            logger.error("Error saving theme:", error);
-            setThemeModeState(mode);
-        }
-    }, []);
-
-    const setColorTheme = React.useCallback(async (theme: ColorTheme) => {
-        try {
-            await AsyncStorage.setItem(COLOR_THEME_STORAGE_KEY, theme);
-            setColorThemeState(theme);
-        } catch (error) {
-            logger.error("Error saving color theme:", error);
-            setColorThemeState(theme);
-        }
-    }, []);
-
-    const toggleTheme = React.useCallback(() => {
-        const newMode = themeMode === "light" ? "dark" : "light";
-        setThemeMode(newMode);
-    }, [themeMode, setThemeMode]);
-
-    const currentTheme: Theme = React.useMemo(() => {
-        const currentColors = colorThemes[colorTheme][themeMode];
-        return {
-            mode: themeMode,
-            colorTheme,
-            colors: currentColors,
-        };
-    }, [themeMode, colorTheme]);
+    const setThemePreference = React.useCallback(
+        async (preference: ThemePreference) => {
+            setThemePreferenceState(preference);
+            try {
+                await AsyncStorage.setItem(THEME_STORAGE_KEY, preference);
+            } catch (error) {
+                logger.error("Error saving theme:", error);
+            }
+        },
+        []
+    );
 
     const value: ThemeContextType = React.useMemo(
         () => ({
             theme: {
-                ...currentTheme,
-                icons, // Include icons from IconContext
+                mode: themeMode,
+                colors: palettes[themeMode],
+                icons,
             },
             themeMode,
-            colorTheme,
-            setThemeMode,
-            setColorTheme,
-            toggleTheme,
+            themePreference,
+            setThemePreference,
         }),
-        [
-            currentTheme,
-            icons,
-            themeMode,
-            colorTheme,
-            setThemeMode,
-            setColorTheme,
-            toggleTheme,
-        ]
+        [themeMode, themePreference, icons, setThemePreference]
     );
 
     return (
@@ -197,7 +166,5 @@ const ThemeProviderInternal: React.FC<ThemeProviderProps> = ({ children }) => {
 export const ThemeProvider: React.FC<ThemeProviderProps> = ({ children }) => {
     return <ThemeProviderInternal>{children}</ThemeProviderInternal>;
 };
-
-export { colorThemeInfo };
 
 export default ThemeProvider;

@@ -71,7 +71,7 @@ const AppTabs = () => {
                     left: 12,
                     right: 12,
                     borderRadius: 24,
-                    backgroundColor: theme.colors.surface + "F0", // Slight transparency
+                    backgroundColor: theme.colors.card,
                     borderTopWidth: 0,
                     paddingTop: 8,
                     paddingBottom: 8,

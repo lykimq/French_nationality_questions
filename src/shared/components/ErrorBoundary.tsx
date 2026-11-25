@@ -4,7 +4,7 @@ import FormattedText from "./FormattedText";
 import { useTheme } from "../contexts/ThemeContext";
 import { createLogger } from "../utils/logger";
 import { Sentry } from "../../config/sentryConfig";
-import { colorThemes } from "../../theme/colorThemes";
+import { palettes } from "../../theme/palette";
 
 const logger = createLogger("ErrorBoundary");
 
@@ -90,7 +90,7 @@ const ErrorFallback: React.FC<ErrorFallbackProps> = ({ error, onReset }) => {
         const themeContext = useTheme();
         colors = themeContext.theme.colors;
     } catch {
-        colors = colorThemes.classic.light;
+        colors = palettes.light;
     }
 
     return (

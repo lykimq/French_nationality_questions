@@ -46,7 +46,7 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
                 sharedStyles.mediumShadow,
                 {
                     backgroundColor: theme.colors.card,
-                    borderColor: theme.colors.questionCardBorder,
+                    borderColor: theme.colors.border,
                     borderWidth: 1,
                 },
                 isExpanded && styles.cardExpanded,
@@ -57,10 +57,7 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
             ]}
         >
             <View
-                style={[
-                    styles.header,
-                    { backgroundColor: theme.colors.questionCardBackground },
-                ]}
+                style={[styles.header, { backgroundColor: theme.colors.card }]}
             >
                 <Pressable
                     style={({ pressed }) => [
@@ -68,7 +65,10 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
                         pressed &&
                             !alwaysExpanded && [
                                 styles.headerPressed,
-                                { backgroundColor: theme.colors.primary + "10" },
+                                {
+                                    backgroundColor:
+                                        theme.colors.primary + "10",
+                                },
                             ],
                     ]}
                     onPress={toggleExpand}
@@ -128,8 +128,7 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
                     style={[
                         styles.expandedContent,
                         {
-                            backgroundColor:
-                                theme.colors.questionCardBackground,
+                            backgroundColor: theme.colors.card,
                         },
                     ]}
                 >
@@ -205,7 +204,6 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
                     }}
                 />
             )}
-
         </View>
     );
 };

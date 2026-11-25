@@ -1,83 +1,42 @@
-// Light or dark mode selection
+// Resolved appearance used for colors
 export type ThemeMode = "light" | "dark";
 
-// Available color theme schemes
-export type ColorTheme =
-    | "classic"
-    | "ocean"
-    | "sunset"
-    | "forest"
-    | "lavender"
-    | "coral"
-    | "midnight"
-    | "neon";
+// What the user picks in Settings; "system" follows the device appearance
+export type ThemePreference = ThemeMode | "system";
 
-// Complete color palette for UI components
-// Used by ThemeContext to provide colors throughout the app
+// Color palette for UI components, provided by ThemeContext
 export interface ThemeColors {
     background: string;
-    surface: string;
     card: string;
     text: string;
     textSecondary: string;
     textMuted: string;
     primary: string;
     primaryLight: string;
-    primaryDark: string;
     accent: string;
-    accentLight: string;
     border: string;
     divider: string;
-    overlay: string;
     success: string;
     warning: string;
     error: string;
     info: string;
-    buttonBackground: string;
     buttonText: string;
     switchTrack: string;
     switchThumb: string;
-    questionCardBackground: string;
-    questionCardBorder: string;
-    questionIdBackground: string;
     headerBackground: string;
     headerText: string;
-    modalBackground: string;
-    modalOverlay: string;
-    vibrant1: string;
-    vibrant2: string;
-    vibrant3: string;
-    gradient1: string;
-    gradient2: string;
 }
 
-// Metadata for color theme selection UI
-// Contains display name, description, and preview colors for theme picker
-export interface ColorThemeInfo {
-    id: ColorTheme;
-    name: string;
-    description: string;
-    primaryColor: string;
-    accentColor: string;
-    isGradient?: boolean;
-}
-
-// Complete theme configuration combining mode, color scheme, and color values
-// Used by ThemeContext as the main theme object provided to components
+// Resolved theme provided to components by ThemeContext
 export interface Theme {
     mode: ThemeMode;
-    colorTheme: ColorTheme;
     colors: ThemeColors;
 }
 
 // Visual style variants for 3D icon rendering
 // Used by Icon3D component to apply different visual effects
 export type Icon3DVariant =
-    | "default"
-    | "gradient"
-    | "elevated"
-    | "neon"
-    | "glass";
+    "default" | "gradient" | "elevated" | "neon" | "glass";
 
 // Icon name mapping for UI elements (navigation, actions, features)
 // Maps icon keys to Ionicons names, used by IconContext to provide icons throughout the app
