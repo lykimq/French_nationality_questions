@@ -82,5 +82,7 @@ export const loadSeedSources = (): SeedSources => ({
             "vie_personnelle_integration.json": require("../../data/knowledge/new_livret/vie_personnelle_integration.json"),
         },
     },
-    livretQa: {},
+    livretQa: {
+        avant_propos: require("../../data/knowledge/livret_2026/qa/avant_propos.json"),
+    },
 });

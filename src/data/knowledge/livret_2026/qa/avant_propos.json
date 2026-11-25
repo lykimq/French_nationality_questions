@@ -1,0 +1,76 @@
+{
+    "sections": {
+        "avant_propos.avant_propos": {
+            "keywords": [
+                "nationalité française",
+                "communauté nationale",
+                "assimilation",
+                "niveau B2",
+                "examen civique",
+                "entretien",
+                "préfecture",
+                "consulat",
+                "droits et devoirs du citoyen",
+                "principes et valeurs de la République"
+            ],
+            "questions": [
+                {
+                    "id": "l26_ap_1",
+                    "question": "Que manifestez-vous en déposant une demande d'acquisition de la nationalité française ?",
+                    "explanation": "Vous manifestez votre volonté de rejoindre la communauté nationale, de respecter ses valeurs et de l'enrichir.",
+                    "page_start": 3,
+                    "page_end": 3
+                },
+                {
+                    "id": "l26_ap_2",
+                    "question": "Qu'implique l'assimilation à la communauté française ?",
+                    "explanation": "Elle implique une maîtrise de la langue française au niveau B2 à l'oral et à l'écrit, une connaissance suffisante de l'histoire, de la culture et de la société françaises, ainsi qu'une adhésion aux principes et valeurs de la République.",
+                    "page_start": 3,
+                    "page_end": 3
+                },
+                {
+                    "id": "l26_ap_3",
+                    "question": "Quel niveau de langue française est exigé pour acquérir la nationalité française ?",
+                    "explanation": "Le niveau B2, à l'oral et à l'écrit, du cadre européen commun de référence pour les langues.",
+                    "page_start": 3,
+                    "page_end": 3
+                },
+                {
+                    "id": "l26_ap_4",
+                    "question": "À quel examen participez-vous pour constituer votre dossier de naturalisation ?",
+                    "explanation": "À un examen civique, qui évalue vos connaissances.",
+                    "page_start": 3,
+                    "page_end": 3
+                },
+                {
+                    "id": "l26_ap_5",
+                    "question": "Où se déroule l'entretien de naturalisation ?",
+                    "explanation": "Si votre dossier est recevable, vous êtes convié(e) à un entretien en préfecture, en sous-préfecture ou en consulat.",
+                    "page_start": 3,
+                    "page_end": 3
+                },
+                {
+                    "id": "l26_ap_6",
+                    "question": "À quoi sert l'entretien en préfecture ?",
+                    "explanation": "Il évalue votre degré d'assimilation à la communauté nationale. C'est l'occasion d'échanger sur votre connaissance des droits et devoirs du citoyen et d'apprécier votre adhésion aux principes et valeurs de la République.",
+                    "page_start": 3,
+                    "page_end": 3
+                },
+                {
+                    "id": "l26_ap_7",
+                    "question": "Comment s'exprime l'adhésion aux principes et valeurs de la République ?",
+                    "explanation": "Par leur respect et leur mise en œuvre dans la vie quotidienne, au sein de la famille ou de la société.",
+                    "page_start": 3,
+                    "page_end": 3
+                },
+                {
+                    "id": "l26_ap_8",
+                    "question": "Le livret du citoyen contient-il tout ce qu'il faut savoir ?",
+                    "explanation": "Non, il n'est pas exhaustif : il illustre le niveau de connaissances attendu de tout(e) candidat(e) à la naturalisation. Il est conseillé de l'étudier avant l'examen civique et l'entretien.",
+                    "page_start": 3,
+                    "page_end": 3
+                }
+            ]
+        }
+    }
+}
