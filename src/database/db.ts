@@ -11,10 +11,10 @@
 
 import * as SQLite from "expo-sqlite";
 import {
-    CREATE_TABLES_SQL,
+    CREATE_META_TABLE_SQL,
     DB_NAME,
-    INITIAL_META_SQL,
     SCHEMA_VERSION,
+    schemaUpgradeSql,
 } from "./schema";
 import { createLogger } from "../shared/utils/logger";
 
@@ -45,48 +45,26 @@ export const getDatabase = async (): Promise<SQLite.SQLiteDatabase> => {
 };
 
 /**
- * Applies schema migrations in a transaction.
+ * Creates or upgrades the schema in one transaction.
  * Idempotent — safe to call on every launch.
  */
 const applySchema = async (db: SQLite.SQLiteDatabase): Promise<void> => {
     await db.withTransactionAsync(async () => {
-        // Create all tables
-        for (const sql of CREATE_TABLES_SQL) {
+        await db.execAsync(CREATE_META_TABLE_SQL);
+        // A missing row means a new database (version 0).
+        const metaRow = await db.getFirstAsync<{ value: string }>(
+            "SELECT value FROM db_meta WHERE key = 'schema_version'"
+        );
+        const storedVersion = metaRow ? Number(metaRow.value) : 0;
+        if (storedVersion !== SCHEMA_VERSION) {
+            logger.info(
+                `Schema migration: v${storedVersion} → v${SCHEMA_VERSION}`
+            );
+        }
+        for (const sql of schemaUpgradeSql(storedVersion)) {
             await db.execAsync(sql);
         }
-        // Insert default metadata (INSERT OR IGNORE = no-op if already present)
-        await db.execAsync(INITIAL_META_SQL);
     });
-
-    // Check persisted schema version
-    const metaRow = await db.getFirstAsync<{ value: string }>(
-        "SELECT value FROM db_meta WHERE key = 'schema_version'"
-    );
-    const storedVersion = metaRow ? parseInt(metaRow.value, 10) : 0;
-
-    if (storedVersion < SCHEMA_VERSION) {
-        logger.info(
-            `Schema migration: v${storedVersion} → v${SCHEMA_VERSION}`
-        );
-        await runMigrations(db, storedVersion);
-        await db.runAsync(
-            "UPDATE db_meta SET value = ? WHERE key = 'schema_version'",
-            [String(SCHEMA_VERSION)]
-        );
-    }
-};
-
-/**
- * Future migration steps live here.
- * Each case handles upgrading FROM that version to the next.
- */
-const runMigrations = async (
-    db: SQLite.SQLiteDatabase,
-    fromVersion: number
-): Promise<void> => {
-    // Example skeleton — expand as schema evolves:
-    // if (fromVersion < 2) { await db.execAsync("ALTER TABLE questions ADD COLUMN ..."); }
-    logger.debug(`No migrations needed from version ${fromVersion}`);
 };
 
 /**

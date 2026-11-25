@@ -20,24 +20,18 @@ graph TD
     subgraph TabsSection [Bottom Tab Navigation]
         Tabs --> HomeTab[Accueil]
         Tabs --> SearchTab[Rechercher]
-        Tabs --> CivicTab[Examen Civique]
         Tabs --> FlashTab[Cartes Flash]
         Tabs --> SettingsTab[Paramètres]
     end
 
     %% Nested Stacks
     HomeTab --> HomeStack[HomeStack]
-    CivicTab --> CivicStack[CivicExamStack]
     FlashTab --> FlashStack[FlashCardStack]
     SettingsTab --> SettingsStack[SettingsStack]
 
     %% Key Screens
     HomeStack --> HomeScreen[HomeScreen]
     HomeStack --> CatScreen[CategoryQuestions]
-
-    CivicStack --> CivicHome[CivicExamHome]
-    CivicStack --> ExamRun[Exam Engine]
-    CivicStack --> Results[ResultScreen]
 ```
 
 ---
@@ -46,14 +40,13 @@ graph TD
 
 We follow a modular directory structure to keep the codebase maintainable and scalable.
 
-| Directory        | Purpose                                                                   |
-| :--------------- | :------------------------------------------------------------------------ |
-| `src/config`     | Global settings for Firebase, Sentry, and the Icon system.                |
-| `src/shared`     | The foundation: reusable UI, global contexts, hooks, and services.        |
-| `src/test_civic` | The "brain" of the application—manages exam logic, scoring, and sessions. |
-| `src/flashcard`  | Interactive learning module with specialized animations and state.        |
-| `src/theme`      | Our design system, containing color palettes and typography rules.        |
-| `src/data`       | Static JSON repositories and the civic knowledge base.                    |
+| Directory       | Purpose                                                            |
+| :-------------- | :----------------------------------------------------------------- |
+| `src/config`    | Global settings for Firebase, Sentry, and the Icon system.         |
+| `src/shared`    | The foundation: reusable UI, global contexts, hooks, and services. |
+| `src/flashcard` | Interactive learning module with specialized animations and state. |
+| `src/theme`     | Our design system, containing color palettes and typography rules. |
+| `src/data`      | Static JSON question files and images.                             |
 
 ---
 
@@ -66,7 +59,6 @@ Our state management is handled through a hierarchy of **React Context Providers
 1.  **DataProvider**: The source of truth for question data and knowledge base content.
 2.  **IconProvider**: Manages 3D icon variants and theme-specific iconography.
 3.  **ThemeProvider**: Handles color schemes (Light, Dark, and Custom themes).
-4.  **CivicExamProvider**: Manages the complex state of an active exam session.
 
 ### Data Flow Pipeline
 
@@ -102,19 +94,11 @@ graph LR
 
 ## 🎯 Key Features: Deep Dive
 
-### 1. The Exam Engine (`src/test_civic`)
-
-The most complex part of the app. It handles:
-
-- **Generation**: Dynamically creating 40-question sets based on official weightings.
-- **Session Persistence**: Allowing users to close the app and resume their exam later.
-- **Scoring**: Instant calculation of pass/fail results based on official thresholds.
-
-### 2. Search & Indexing (`src/search`)
+### 1. Search & Indexing (`src/search`)
 
 Built for speed. It normalizes French accents and special characters to provide a "fuzzy" search experience across the entire question database.
 
-### 3. Flash Card Engine (`src/flashcard`)
+### 2. Flash Card Engine (`src/flashcard`)
 
 Uses `react-native-reanimated` for high-performance 60fps card flip animations, providing a tactile feel to study sessions.
 

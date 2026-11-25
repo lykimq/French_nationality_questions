@@ -3,7 +3,6 @@ import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 
 import HomeStack from "./HomeStack";
 import SearchScreen from "../search/SearchScreen";
-import CivicExamStack from "../test_civic/navigation/CivicExamStack";
 import FlashCardStack from "../flashcard/navigation/FlashCardStack";
 import SettingsStack from "./SettingsStack";
 import { DataLoadingScreen, Icon3D } from "../shared/components";
@@ -107,21 +106,6 @@ const AppTabs = () => {
                     lazy: true,
                     tabBarIcon: ({ focused, color }: TabBarIconProps) =>
                         renderTabIcon("search", focused, color),
-                }}
-            />
-            <Tab.Screen
-                name="CivicExamTab"
-                component={CivicExamStack}
-                options={{
-                    title: "Examen Civique",
-                    tabBarIcon: ({ focused, color }: TabBarIconProps) => (
-                        <Icon3D
-                            name="document-text"
-                            size={18}
-                            color={color}
-                            variant={focused ? "gradient" : "default"}
-                        />
-                    ),
                 }}
             />
             <Tab.Screen

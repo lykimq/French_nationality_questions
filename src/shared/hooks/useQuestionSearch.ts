@@ -54,7 +54,7 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
     const [filters, setFilters] = useState<SearchFilters>(() =>
         createDefaultSearchFilters(catalog.idRange)
     );
-    const suggestionsTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+    const suggestionsTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
     const historyLoadedRef = useRef(false);
 
     const debouncedQuery = useDebouncedValue(searchQuery.trim(), debounceMs);

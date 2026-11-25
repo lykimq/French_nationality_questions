@@ -11,7 +11,6 @@
 import type { SQLiteDatabase } from "expo-sqlite";
 import { seedCategories } from "./categorySeeder";
 import { seedQuestions } from "./questionSeeder";
-import { seedAnswers } from "./answerSeeder";
 import { createLogger } from "../../shared/utils/logger";
 
 const logger = createLogger("Seeder");
@@ -20,7 +19,7 @@ const logger = createLogger("Seeder");
  * Bump this whenever the JSON source data changes significantly.
  * The orchestrator will re-run all seeders when stored seed_version < this.
  */
-export const SEED_VERSION = 1;
+export const SEED_VERSION = 2;
 
 export const runSeeders = async (db: SQLiteDatabase): Promise<void> => {
     // Check whether seeding is needed
@@ -51,10 +50,9 @@ export const runSeeders = async (db: SQLiteDatabase): Promise<void> => {
     const startMs = Date.now();
 
     try {
-        // Order matters: categories first, then questions (FK), then answers (FK)
+        // Categories first: questions reference them (FK)
         await seedCategories(db);
         await seedQuestions(db);
-        await seedAnswers(db);
 
         const elapsed = Date.now() - startMs;
         const now = new Date().toISOString();

@@ -31,16 +31,4 @@ export const DATA_FILES = {
             "vivre_dans_la_societe_francaise.json",
         ] as const,
     },
-    TEST_CIVIC: {
-        DIRECTORY: "test_civic/",
-        FILES: [
-            "principes_et_valeurs.json",
-            "system_et_politique.json",
-            "droits_et_devoirs.json",
-            "histoire_geographie_et_culture.json",
-            "hist_geo_part1.json",
-            "hist_geo_part2.json",
-            "vivre_dans_la_societe_francaise.json",
-        ] as const,
-    },
 };

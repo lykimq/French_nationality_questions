@@ -216,22 +216,9 @@ export const FILE_TO_CATEGORY_MAP: Record<string, string> = {
     "new_livret/arts_culture_sports": "histoire_geographie_culture",
     "new_livret/france_europe_monde": "histoire_geographie_culture",
     "new_livret/vie_personnelle_integration": "vivre_en_france",
-
-    // ── Test Civic ────────────────────────────────────────────────────────
-    "test_civic/principes_et_valeurs": "principes_et_valeurs",
-    "test_civic/system_et_politique": "system_et_politique",
-    "test_civic/droits_et_devoirs": "droits_et_devoirs",
-    "test_civic/histoire_geographie_et_culture": "histoire_geographie_culture",
-    "test_civic/hist_geo_part1": "histoire_geographie_culture",
-    "test_civic/hist_geo_part2": "histoire_geographie_culture",
-    "test_civic/vivre_dans_la_societe_francaise": "vivre_en_france",
 };
 
-/**
- * Maps New Livret file keys to their sub_category_id.
- * Formation and test_civic questions use subTheme from the JSON directly
- * (mapped in the question seeder).
- */
+/** Maps New Livret file keys to their sub_category_id; formation has none. */
 export const FILE_TO_SUBCATEGORY_MAP: Record<string, string> = {
     "new_livret/administration_locale": "administration_locale",
     "new_livret/arts_culture_sports": "heritage_culturel",

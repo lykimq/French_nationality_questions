@@ -5,8 +5,7 @@ import type { SearchResultQuestion } from "./searchQuestions";
 
 export type SearchResultNavigationTarget =
     | { type: "livret"; categoryId: string; rawQuestionId: string }
-    | { type: "formation"; categoryId: string; rawQuestionId: string }
-    | { type: "test_civic" };
+    | { type: "formation"; categoryId: string; rawQuestionId: string };
 
 export type SearchResultNavigator = Pick<
     NavigationProp<ParamListBase>,
@@ -33,8 +32,6 @@ export const getSearchResultNavigationTarget = (
                 categoryId: item.categoryId,
                 rawQuestionId: item.rawQuestionId,
             };
-        case "test_civic":
-            return { type: "test_civic" };
         default:
             return {
                 type: "livret",
@@ -97,11 +94,6 @@ export const openSearchResult = (
             target.categoryId,
             target.rawQuestionId
         );
-        return;
-    }
-
-    if (target.type === "test_civic") {
-        tabNavigation?.navigate("CivicExamTab");
         return;
     }
 

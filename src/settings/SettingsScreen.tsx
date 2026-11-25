@@ -9,7 +9,6 @@ import TextFormattingSettings from "./components/TextFormattingSettings";
 import ThemeSettings from "./components/ThemeSettings";
 import AppInfoSettings from "./components/AppInfoSettings";
 import AboutAppSettings from "./components/AboutAppSettings";
-import CivicExamSettings from "./components/CivicExamSettings";
 import CollapsibleSection from "./components/CollapsibleSection";
 import ProgressSettings from "./components/ProgressSettings";
 import AudioSettings from "./components/AudioSettings";
@@ -59,8 +58,6 @@ const SettingsScreen = () => {
                     >
                         <AudioSettings />
                     </CollapsibleSection>
-
-                    <CivicExamSettings />
 
                     <ProgressSettings />
 

@@ -5,7 +5,6 @@
  * different source), we keep the "richest" version.
  *
  * Richness is scored on a simple additive scale:
- *  +40  Has MCQ answers (test_civic questions — most structured)
  *  +20  Explanation length > 300 chars
  *  +10  Explanation length > 150 chars
  *  +5   Has an image
@@ -22,17 +21,14 @@ export interface ScoredQuestion {
     readonly explanation: string;
     readonly image_path?: string | null | undefined;
     readonly source: QuestionSource;
-    readonly hasAnswers?: boolean; // true if MCQ answers are present
 }
 
 export const richnessScore = (q: ScoredQuestion): number => {
     let score = 0;
 
-    if (q.hasAnswers) score += 40;
     if (q.explanation.length > 300) score += 20;
     else if (q.explanation.length > 150) score += 10;
     if (q.image_path) score += 5;
-    if (q.source === "test_civic") score += 3;
     if (q.source === "new_livret") score += 2;
     if (q.source === "formation") score += 1;
 

@@ -18,10 +18,7 @@ export type {
     SubCategoryRow,
     CategoryWithSubCategories,
     QuestionRow,
-    AnswerRow,
-    QuestionWithAnswers,
     QuestionSource,
-    QuestionType,
 } from "./types";
 
 // Category repository
@@ -38,18 +35,15 @@ export {
     // Primary unified API (use these)
     getQuestionsByCategory,
     getAllQuestions,
-    getCivicExamQuestions,
     // Stats / debug
     getQuestionsBySource,
     getQuestionCountBySource,
     getQuestionCountByCategory,
-    getMcqCountByCategory,
     searchQuestions,
     // Deprecated aliases (still work, kept for migration period)
     getFlashcardQuestions,
     getKnowledgeQuestions,
 } from "./repositories/questionRepository";
-export type { CivicExamQueryConfig } from "./repositories/questionRepository";
 
 // Seed version (for display in settings/debug)
 export { SEED_VERSION } from "./seed";

@@ -23,13 +23,6 @@ export const LOCAL_DATA_MAP: Record<
     "knowledge/formation/droits_et_devoirs.json": require("../../data/knowledge/formation/droits_et_devoirs.json"),
     "knowledge/formation/system_et_politique.json": require("../../data/knowledge/formation/system_et_politique.json"),
     "knowledge/formation/vivre_dans_la_societe_francaise.json": require("../../data/knowledge/formation/vivre_dans_la_societe_francaise.json"),
-    "test_civic/principes_et_valeurs.json": require("../../data/test_civic/principes_et_valeurs.json"),
-    "test_civic/system_et_politique.json": require("../../data/test_civic/system_et_politique.json"),
-    "test_civic/droits_et_devoirs.json": require("../../data/test_civic/droits_et_devoirs.json"),
-    "test_civic/histoire_geographie_et_culture.json": require("../../data/test_civic/histoire_geographie_et_culture.json"),
-    "test_civic/hist_geo_part1.json": require("../../data/test_civic/hist_geo_part1.json"),
-    "test_civic/hist_geo_part2.json": require("../../data/test_civic/hist_geo_part2.json"),
-    "test_civic/vivre_dans_la_societe_francaise.json": require("../../data/test_civic/vivre_dans_la_societe_francaise.json"),
 };
 
 /**

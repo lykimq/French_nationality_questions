@@ -6,7 +6,6 @@ import { IconProvider } from "../contexts/IconContext";
 import { ThemeProvider } from "../contexts/ThemeContext";
 import { TextFormattingProvider } from "../contexts/TextFormattingContext";
 import { SpeechProvider } from "../contexts/SpeechContext";
-import { CivicExamProvider } from "../../test_civic/contexts/CivicExamContext";
 import { MasteryProvider } from "../contexts/MasteryContext";
 import { startCacheCleanup, stopCacheCleanup } from "../services/dataService";
 
@@ -29,9 +28,7 @@ const AppProviders: React.FC<AppProvidersProps> = ({ children }) => {
                     <ThemeProvider>
                         <TextFormattingProvider>
                             <SpeechProvider>
-                                <CivicExamProvider>
-                                    <MasteryProvider>{children}</MasteryProvider>
-                                </CivicExamProvider>
+                                <MasteryProvider>{children}</MasteryProvider>
                             </SpeechProvider>
                         </TextFormattingProvider>
                     </ThemeProvider>

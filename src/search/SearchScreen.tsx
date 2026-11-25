@@ -26,7 +26,7 @@ const SearchScreen = () => {
     const [pendingSelection, setPendingSelection] = useState<string | null>(
         null
     );
-    const selectionTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+    const selectionTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
     const {
         searchQuery,

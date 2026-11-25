@@ -22,39 +22,61 @@ export interface SubCategoryRow {
     readonly sort_order: number;
 }
 
-/**
- * Source of the question. Determines which UI surface can show it:
- *  - "formation"  → flashcard (simpler, accessible prose)
- *  - "new_livret" → question list (denser, official livret text)
- *  - "test_civic" → civic exam MCQ (has associated answer rows)
- */
-export type QuestionSource = "formation" | "new_livret" | "test_civic";
+export interface ChapterRow {
+    readonly id: string;
+    readonly title: string;
+    readonly sort_order: number;
+    readonly page_start: number;
+    readonly page_end: number;
+}
+
+export interface SectionRow {
+    readonly id: string;
+    readonly chapter_id: string;
+    readonly parent_id: string | null;
+    readonly level: number;
+    readonly title: string;
+    /** Set only where the printed heading was relabelled. */
+    readonly printed_title: string | null;
+    /** NULL for grouping headings that carry no text. */
+    readonly body: string | null;
+    readonly page_start: number;
+    readonly page_end: number;
+    readonly sort_order: number;
+}
+
+export interface SectionKeywordRow {
+    readonly section_id: string;
+    readonly keyword: string;
+}
 
 /**
- * Question type used inside the civic exam.
- * NULL for formation/new_livret questions.
+ * Source of the question:
+ *  - "formation"   → simpler prose summaries (older data)
+ *  - "new_livret"  → questions on the 2022 livret (older data)
+ *  - "livret_2026" → written from the 2026 livret, linked to a section
  */
-export type QuestionType = "knowledge" | "situational";
+export type QuestionSource = "formation" | "new_livret" | "livret_2026";
 
 export interface QuestionRow {
     readonly id: string;
     readonly category_id: string;
     readonly sub_category_id: string | null;
+    readonly section_id: string | null;
     readonly question: string;
     readonly explanation: string;
     readonly image_path: string | null;
     readonly source: QuestionSource;
-    readonly question_type: QuestionType | null;
+    /** Repository path of the file the question was taken from. */
+    readonly source_file: string;
+    /** Livret pages; NULL when the source has no page numbers. */
+    readonly source_page_start: number | null;
+    readonly source_page_end: number | null;
+    /** 1 until the question has been checked against the 2026 livret. */
+    readonly needs_review: 0 | 1;
     readonly sort_order: number;
     /** SHA-256 hex of the normalized question text. Used to detect duplicates. */
     readonly content_fingerprint: string;
-}
-
-export interface AnswerRow {
-    readonly id: number;
-    readonly question_id: string;
-    readonly text: string;
-    readonly is_correct: 0 | 1;
 }
 
 export interface DbMetaRow {
@@ -65,11 +87,6 @@ export interface DbMetaRow {
 // ─────────────────────────────────────────────────────────────
 // Composed types (joins, enriched for UI consumption)
 // ─────────────────────────────────────────────────────────────
-
-/** A question enriched with its MCQ answer options (civic exam). */
-export interface QuestionWithAnswers extends QuestionRow {
-    readonly answers: readonly AnswerRow[];
-}
 
 /** Category with its sub-categories pre-loaded. */
 export interface CategoryWithSubCategories extends CategoryRow {

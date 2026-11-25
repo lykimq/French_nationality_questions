@@ -63,12 +63,6 @@ describe("searchNavigation", () => {
             categoryId: "histoire",
             rawQuestionId: "hgc_f_2",
         });
-        expect(
-            getSearchResultNavigationTarget({
-                ...livretItem,
-                contentSource: "test_civic",
-            }).type
-        ).toBe("test_civic");
     });
 
     it("buildCategoryQuestionsParams resolves index by question id", () => {

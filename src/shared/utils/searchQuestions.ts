@@ -14,7 +14,7 @@ import {
 } from "./searchIndex";
 import { normalizeForSearch } from "./stringUtils";
 
-export type SearchContentSource = "livret" | "formation" | "test_civic";
+export type SearchContentSource = "livret" | "formation";
 
 export interface SearchResultQuestion {
     id: number;
@@ -80,7 +80,6 @@ export const isQuestionRangeFilterActive = (
 export interface BuildSearchCatalogOptions {
     includeLocalLivret?: boolean;
     includeFormation?: boolean;
-    includeTestCivic?: boolean;
 }
 
 type DataBundleConfig = {
@@ -102,11 +101,6 @@ const LOCAL_SEARCH_BUNDLES: ReadonlyArray<{
         bundle: DATA_FILES.FORMATION,
         source: "formation",
         optionKey: "includeFormation",
-    },
-    {
-        bundle: DATA_FILES.TEST_CIVIC,
-        source: "test_civic",
-        optionKey: "includeTestCivic",
     },
 ];
 
@@ -130,81 +124,13 @@ const toFrenchCategory = (raw: unknown): FrenchCategory | null => {
     };
 };
 
-const buildCivicSearchableText = (question: Record<string, unknown>): string => {
-    const parts: string[] = [];
-    if (typeof question.explanation === "string") {
-        parts.push(question.explanation);
-    }
-    if (typeof question.correctAnswer === "string") {
-        parts.push(question.correctAnswer);
-    }
-    if (Array.isArray(question.incorrectAnswers)) {
-        for (const answer of question.incorrectAnswers) {
-            if (typeof answer === "string") {
-                parts.push(answer);
-            }
-        }
-    }
-    return parts.join("\n");
-};
-
-const toTestCivicCategory = (
-    raw: unknown,
-    fileName: string
-): FrenchCategory | null => {
-    if (!raw || typeof raw !== "object") return null;
-    const cat = raw as Record<string, unknown>;
-    if (!Array.isArray(cat.questions)) {
-        return null;
-    }
-
-    const fileStem = fileName.replace(/\.json$/, "");
-    const categoryId = `test_civic__${fileStem}`;
-    const title =
-        typeof cat.themeTitle === "string"
-            ? `${cat.themeTitle} (Examen civique)`
-            : categoryId;
-
-    const questions = cat.questions
-        .filter(
-            (q): q is Record<string, unknown> =>
-                !!q && typeof q === "object" && typeof (q as { id?: unknown }).id !== "undefined"
-        )
-        .map((q) => ({
-            id: String(q.id),
-            question: typeof q.question === "string" ? q.question : "",
-            explanation: buildCivicSearchableText(q),
-            image:
-                typeof q.image === "string" || q.image === null
-                    ? (q.image as string | null)
-                    : null,
-        }));
-
-    if (questions.length === 0) {
-        return null;
-    }
-
-    return {
-        id: categoryId,
-        title,
-        icon: "school",
-        description: "",
-        questions,
-    };
-};
-
 const loadCategoriesFromBundle = (
-    bundle: DataBundleConfig,
-    contentSource: SearchContentSource
+    bundle: DataBundleConfig
 ): FrenchCategory[] => {
     const categories: FrenchCategory[] = [];
     for (const file of bundle.FILES) {
         const path = `${bundle.DIRECTORY}${file}`;
-        const raw = LOCAL_DATA_MAP[path];
-        const category =
-            contentSource === "test_civic"
-                ? toTestCivicCategory(raw, file)
-                : toFrenchCategory(raw);
+        const category = toFrenchCategory(LOCAL_DATA_MAP[path]);
         if (category) {
             categories.push(category);
         }
@@ -288,7 +214,7 @@ export const buildSearchCatalog = (
         if (!isBundleIncluded(options, optionKey)) {
             continue;
         }
-        loadCategoriesFromBundle(bundle, source).forEach((category) => {
+        loadCategoriesFromBundle(bundle).forEach((category) => {
             addCategory(category, source);
         });
     }

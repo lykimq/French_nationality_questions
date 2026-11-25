@@ -14,7 +14,6 @@ export {
     type SearchResultQuestion,
     type SearchSuggestion,
 } from "./useQuestionSearch";
-export * from "./useCountdownTimer";
 export * from "./usePanZoom";
 export * from "./useFirebaseImage";
 export { default as useIcon3D } from "./useIcon3D";

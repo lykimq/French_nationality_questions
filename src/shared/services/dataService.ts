@@ -276,7 +276,7 @@ const cleanupStaleEntries = () => {
     return { dataRemoved, imageRemoved };
 };
 
-let cleanupIntervalId: NodeJS.Timeout | null = null;
+let cleanupIntervalId: ReturnType<typeof setInterval> | null = null;
 
 export const startCacheCleanup = (intervalMs: number = 10 * 60 * 1000) => {
     if (cleanupIntervalId) {

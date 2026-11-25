@@ -92,13 +92,6 @@ const AboutAppSettings: React.FC = () => {
             />
 
             <AboutItem
-                icon="document-text"
-                iconColor={theme.colors.accent}
-                title="Examen civique"
-                description="Deux modes disponibles : simulation complète avec timer (40 questions, 45 min) et mode pratique sans contrainte de temps."
-            />
-
-            <AboutItem
                 icon="school"
                 iconColor={theme.colors.warning}
                 title="Cartes flash"

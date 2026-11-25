@@ -45,7 +45,6 @@ describe("normalizeForSearch", () => {
 describe("searchQuestions", () => {
     const catalog = buildSearchCatalog(loadSampleCategory(), {
         includeFormation: false,
-        includeTestCivic: false,
         includeLocalLivret: false,
     });
     const filters = createDefaultSearchFilters(catalog.idRange);
@@ -77,7 +76,6 @@ describe("searchQuestions", () => {
             { categories: [] },
             {
                 includeFormation: false,
-                includeTestCivic: false,
                 includeLocalLivret: false,
             }
         );
@@ -124,7 +122,6 @@ describe("searchQuestions", () => {
         };
         const highCatalog = buildSearchCatalog(highIdCatalog, {
             includeFormation: false,
-            includeTestCivic: false,
             includeLocalLivret: false,
         });
         const { totalCount } = searchQuestions(
@@ -135,26 +132,15 @@ describe("searchQuestions", () => {
         expect(totalCount).toBe(1);
     });
 
-    it("indexes livret, formation, and civic exam bundles together", () => {
+    it("indexes livret and formation bundles together", () => {
         const fullCatalog = buildSearchCatalog({ categories: [] });
         const sources = new Set(
             fullCatalog.allQuestions.map((q) => q.contentSource)
         );
         expect(sources.has("livret")).toBe(true);
         expect(sources.has("formation")).toBe(true);
-        expect(sources.has("test_civic")).toBe(true);
         expect(fullCatalog.questionTokens.size).toBe(
             fullCatalog.allQuestions.length
         );
-    });
-
-    it("finds civic exam questions in the unified catalog", () => {
-        const catalog = buildSearchCatalog({ categories: [] });
-        const { totalCount } = searchQuestions(
-            catalog,
-            "Quelle est la devise de la République française",
-            createDefaultSearchFilters(catalog.idRange)
-        );
-        expect(totalCount).toBeGreaterThan(0);
     });
 });

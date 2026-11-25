@@ -12,16 +12,10 @@ A modern React Native / Expo mobile application designed to help you prepare for
 - **Flash Card Mode**: Interactive study cards with smooth flip animations for active recall.
 - **Detailed Explanations**: Understand the "why" behind every answer with context-rich explanations.
 
-### ✍️ Exam Simulation
-
-- **Practice Mode**: Tailor your study sessions with specific categories and question counts.
-- **Naturalization Mode**: Simulate the real thing—40 questions in 45 minutes, matching official exam distribution.
-- **Answer Review**: Review all your answers before finalizing your test.
-
 ### 🛠️ Advanced Tools
 
 - **Smart Search**: Find questions quickly with real-time suggestions, history, and advanced filters (category, images, etc.).
-- **Progress Tracking**: Visualize your performance with detailed statistics and pass-rate history.
+- **Progress Tracking**: Rate yourself on each flash card; the mastery level then shows on that question everywhere in the app.
 - **Customization**: Personalize your experience with multiple color themes, 3D icons, and text formatting options.
 
 ### 🌐 Technical Excellence
@@ -75,7 +69,6 @@ A modern React Native / Expo mobile application designed to help you prepare for
 │   ├── search          # Advanced search feature
 │   ├── settings        # User preferences and app info
 │   ├── shared          # Reusable components, hooks, contexts, and utils
-│   ├── test_civic      # Core exam simulation engine
 │   ├── theme           # Design system and color palettes
 │   └── welcome         # Landing and category browsing screens
 ├── Makefile            # Project automation commands

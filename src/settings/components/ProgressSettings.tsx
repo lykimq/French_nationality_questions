@@ -2,7 +2,6 @@ import React from "react";
 import { View } from "react-native";
 import { useTheme } from "../../shared/contexts/ThemeContext";
 import { useMastery } from "../../shared/contexts/MasteryContext";
-import { useCivicExam } from "../../test_civic/contexts/CivicExamContext";
 import SettingItem from "./SettingItem";
 import CollapsibleSection from "./CollapsibleSection";
 import { showConfirmationAlert, showSimpleAlert } from "../../shared/utils";
@@ -11,7 +10,6 @@ import { clearApplicationCaches } from "../../shared/services/applicationCache";
 const ProgressSettings: React.FC = () => {
     const { theme } = useTheme();
     const { resetProgress: resetLearningProgress } = useMastery();
-    const { resetProgress: resetExamProgress } = useCivicExam();
 
     const handleResetLearning = () => {
         showConfirmationAlert({
@@ -30,29 +28,6 @@ const ProgressSettings: React.FC = () => {
                     showSimpleAlert({
                         title: "Erreur",
                         message: "Impossible de réinitialiser la progression.",
-                    });
-                }
-            },
-        });
-    };
-
-    const handleResetExams = () => {
-        showConfirmationAlert({
-            title: "Réinitialiser les examens",
-            message:
-                "Voulez-vous supprimer tout votre historique d'examens et vos meilleurs scores ?",
-            confirmText: "Réinitialiser",
-            onConfirm: async () => {
-                try {
-                    await resetExamProgress();
-                    showSimpleAlert({
-                        title: "Réinitialisé",
-                        message: "Vos statistiques d'examen ont été remises à zéro.",
-                    });
-                } catch (error) {
-                    showSimpleAlert({
-                        title: "Erreur",
-                        message: "Impossible de réinitialiser les statistiques.",
                     });
                 }
             },
@@ -86,11 +61,11 @@ const ProgressSettings: React.FC = () => {
         showConfirmationAlert({
             title: "TOUT RÉINITIALISER",
             message:
-                "ATTENTION : Cette action va supprimer TOUTE votre progression (lecture ET examens). C'est un nouveau départ complet.",
+                "ATTENTION : Cette action va supprimer TOUTE votre progression de lecture et vider le cache. C'est un nouveau départ complet.",
             confirmText: "Tout supprimer",
             onConfirm: async () => {
                 try {
-                    await Promise.all([resetLearningProgress(), resetExamProgress()]);
+                    await resetLearningProgress();
                     await clearApplicationCaches();
                     showSimpleAlert({
                         title: "Nouveau départ !",
@@ -125,13 +100,6 @@ const ProgressSettings: React.FC = () => {
                 icon={theme.icons.refresh}
                 iconColor={theme.colors.warning}
                 onPress={handleResetLearning}
-            />
-            <SettingItem
-                title="Réinitialiser les examens"
-                subtitle="Effacer l'historique des scores"
-                icon={theme.icons.refresh}
-                iconColor={theme.colors.error}
-                onPress={handleResetExams}
             />
             <View style={{ height: 1, backgroundColor: theme.colors.divider, marginVertical: 8, opacity: 0.5 }} />
             <SettingItem
