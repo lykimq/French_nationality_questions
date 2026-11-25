@@ -20,13 +20,11 @@ graph TD
     subgraph TabsSection [Bottom Tab Navigation]
         Tabs --> HomeTab[Accueil]
         Tabs --> SearchTab[Rechercher]
-        Tabs --> FlashTab[Cartes Flash]
         Tabs --> SettingsTab[Paramètres]
     end
 
     %% Nested Stacks
     HomeTab --> HomeStack[HomeStack]
-    FlashTab --> FlashStack[FlashCardStack]
     SettingsTab --> SettingsStack[SettingsStack]
 
     %% Key Screens
@@ -40,13 +38,13 @@ graph TD
 
 We follow a modular directory structure to keep the codebase maintainable and scalable.
 
-| Directory       | Purpose                                                            |
-| :-------------- | :----------------------------------------------------------------- |
-| `src/config`    | Global settings for Firebase, Sentry, and the Icon system.         |
-| `src/shared`    | The foundation: reusable UI, global contexts, hooks, and services. |
-| `src/flashcard` | Interactive learning module with specialized animations and state. |
-| `src/theme`     | Our design system, containing color palettes and typography rules. |
-| `src/data`      | Static JSON question files and images.                             |
+| Directory      | Purpose                                                              |
+| :------------- | :------------------------------------------------------------------- |
+| `src/config`   | Global settings for Firebase, Sentry, and the Icon system.           |
+| `src/shared`   | The foundation: reusable UI, global contexts, hooks, and services.   |
+| `src/database` | SQLite schema, the seed that fills it, and the read queries.         |
+| `src/theme`    | Our design system, containing color palettes and typography rules.   |
+| `src/data`     | JSON question files the seed reads: livret 2026 and vie personnelle. |
 
 ---
 
@@ -56,25 +54,24 @@ Our state management is handled through a hierarchy of **React Context Providers
 
 ### Provider Hierarchy
 
-1.  **DataProvider**: The source of truth for question data and knowledge base content.
+1.  **DataProvider**: Reads questions from SQLite and exposes them to the app.
 2.  **IconProvider**: Manages 3D icon variants and theme-specific iconography.
 3.  **ThemeProvider**: Handles color schemes (Light, Dark, and Custom themes).
 
 ### Data Flow Pipeline
 
-The app uses a multi-layered approach to data retrieval, prioritizing speed and reliability.
+Questions come only from the on-device SQLite database. On first start, after a schema upgrade that rebuilds the tables, or when `SEED_VERSION` in `src/database/seed/statements.ts` is higher than the stored seed version, the app replaces all content tables from the bundled JSON files. `DataContext` waits until the database is open and seeded, and shows the database error if one occurs.
 
 ```mermaid
 %%{init: {'theme': 'neutral'}}%%
 graph LR
     subgraph Sources [Data Sources]
-        JSON[(JSON Files)]
-        Firebase[(Firebase Storage)]
+        JSON[(Bundled JSON)]
     end
 
-    subgraph Logic [Service Layer]
-        Service[DataService]
-        Cache[Local Cache]
+    subgraph Logic [Database Layer]
+        Seed[Seed]
+        DB[(SQLite)]
     end
 
     subgraph State [State Management]
@@ -82,10 +79,9 @@ graph LR
         Async[AsyncStorage]
     end
 
-    JSON --> Service
-    Firebase --> Service
-    Service <--> Cache
-    Service --> Context
+    JSON --> Seed
+    Seed --> DB
+    DB --> Context
     Context --> UI[Screens & Components]
     UI <--> Async
 ```
@@ -98,15 +94,11 @@ graph LR
 
 Built for speed. It normalizes French accents and special characters to provide a "fuzzy" search experience across the entire question database.
 
-### 2. Flash Card Engine (`src/flashcard`)
-
-Uses `react-native-reanimated` for high-performance 60fps card flip animations, providing a tactile feel to study sessions.
-
 ---
 
 ## 🛠️ Development Principles
 
 - **Type Safety**: 100% TypeScript coverage with strict checking.
-- **Offline Reliability**: Every data request has a local fallback.
+- **Offline Reliability**: Question data is bundled with the app and read from the local database.
 - **Performance**: Heavy use of `useMemo` and `useCallback` to prevent unnecessary re-renders in large question lists.
 - **Consistency**: All UI elements derive their style from the centralized `src/theme` system.

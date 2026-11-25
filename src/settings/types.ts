@@ -99,7 +99,6 @@ export interface IconMapping {
     sun: string;
     moon: string;
     palette: string;
-    image: string;
     expand: string;
     collapse: string;
     analytics: string;

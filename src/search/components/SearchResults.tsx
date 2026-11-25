@@ -76,7 +76,7 @@ export const SearchResults: React.FC<SearchResultsProps> = ({
     );
 
     const keyExtractor = useCallback(
-        (result: SearchResultQuestion) => result.questionKey,
+        (result: SearchResultQuestion) => result.rawQuestionId,
         []
     );
 

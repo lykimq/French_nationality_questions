@@ -4,8 +4,7 @@
  * Converts SQLite repository rows into the FrenchCategory / FrenchQuestionsData
  * shape that the existing DataContext and all downstream UI components expect.
  *
- * Source is irrelevant here — all questions for a category are merged together.
- * Deduplication is guaranteed at the DB level (content_fingerprint unique index).
+ * All questions of a category are listed together, whatever their source.
  */
 
 import type { SQLiteDatabase } from "expo-sqlite";
@@ -36,16 +35,10 @@ const buildFrenchCategory = (
 });
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Unified load — all sources merged, grouped by category
+// Load every question, grouped by category
 // ─────────────────────────────────────────────────────────────────────────────
 
-/**
- * Loads ALL questions from the DB (all sources, deduplicated), grouped by
- * the five canonical categories.
- *
- * This is the primary data function for the question list screens.
- * There is no source filtering — the user sees one unified knowledge base.
- */
+/** Returns every question in the database, grouped by category. */
 export const loadAllQuestionsFromDb = async (
     db: SQLiteDatabase
 ): Promise<FrenchQuestionsData> => {
@@ -62,12 +55,3 @@ export const loadAllQuestionsFromDb = async (
 
     return { categories: frenchCategories };
 };
-
-// ─────────────────────────────────────────────────────────────────────────────
-// Kept for backwards compatibility
-// ─────────────────────────────────────────────────────────────────────────────
-
-/** @deprecated Use loadAllQuestionsFromDb — returns same data */
-export const loadKnowledgeDataFromDb = loadAllQuestionsFromDb;
-/** @deprecated Use loadAllQuestionsFromDb — returns same data */
-export const loadFormationDataFromDb = loadAllQuestionsFromDb;

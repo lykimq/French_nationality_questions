@@ -120,36 +120,3 @@ export const createInitialMastery = (
     easeFactor: INITIAL_EASE_FACTOR,
     streak: 0,
 });
-
-/**
- * Prioritizes questions for a review session.
- */
-export const prioritizeQuestions = (
-    questions: { id: number | string }[],
-    masteryMap: Record<number, QuestionMastery>
-): (number | string)[] => {
-    const now = Date.now();
-
-    return questions
-        .map((q) => {
-            const mastery =
-                getMasteryForQuestionId(masteryMap, q.id) ??
-                createInitialMastery(q.id);
-            let priority = 0;
-
-            if (mastery.level === MasteryLevel.NEW) {
-                priority = 50; // New questions have baseline priority
-            } else if (mastery.nextReview && mastery.nextReview <= now) {
-                // Overdue questions: priority increases with how overdue they are
-                const overdueDays =
-                    (now - mastery.nextReview) / (24 * 60 * 60 * 1000);
-                priority = 100 + overdueDays * 10;
-            } else if (mastery.level === MasteryLevel.LEARNING) {
-                priority = 80; // Currently learning, keep it fresh
-            }
-
-            return { id: q.id, priority };
-        })
-        .sort((a, b) => b.priority - a.priority)
-        .map((item) => item.id);
-};

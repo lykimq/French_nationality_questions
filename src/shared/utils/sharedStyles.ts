@@ -34,14 +34,6 @@ export const sharedStyles = StyleSheet.create({
         marginBottom: 16,
     },
 
-    primaryButton: {
-        flexDirection: "row",
-        alignItems: "center",
-        justifyContent: "center",
-        paddingVertical: 16,
-        borderRadius: 12,
-    },
-
     row: {
         flexDirection: "row",
         alignItems: "center",

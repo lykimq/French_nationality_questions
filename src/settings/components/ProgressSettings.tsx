@@ -5,7 +5,7 @@ import { useMastery } from "../../shared/contexts/MasteryContext";
 import SettingItem from "./SettingItem";
 import CollapsibleSection from "./CollapsibleSection";
 import { showConfirmationAlert, showSimpleAlert } from "../../shared/utils";
-import { clearApplicationCaches } from "../../shared/services/applicationCache";
+import { clearCloudSpeechCache } from "../../shared/services/cloudSpeechService";
 
 const ProgressSettings: React.FC = () => {
     const { theme } = useTheme();
@@ -38,11 +38,11 @@ const ProgressSettings: React.FC = () => {
         showConfirmationAlert({
             title: "Vider le cache",
             message:
-                "Cela va forcer l'application à recharger les dernières données et images depuis le serveur. Continuer ?",
+                "Cela va supprimer les fichiers audio de lecture vocale enregistrés sur l'appareil. Continuer ?",
             confirmText: "Vider le cache",
             onConfirm: async () => {
                 try {
-                    await clearApplicationCaches();
+                    await clearCloudSpeechCache();
                     showSimpleAlert({
                         title: "Cache vidé",
                         message: "Le cache a été vidé avec succès.",
@@ -66,7 +66,7 @@ const ProgressSettings: React.FC = () => {
             onConfirm: async () => {
                 try {
                     await resetLearningProgress();
-                    await clearApplicationCaches();
+                    await clearCloudSpeechCache();
                     showSimpleAlert({
                         title: "Nouveau départ !",
                         message: "Toutes vos données ont été supprimées.",

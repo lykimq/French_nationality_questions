@@ -203,23 +203,21 @@ const livretRows = (
 // Checks and entry point
 // ─────────────────────────────────────────────────────────────────────────────
 
-const checkUniqueIds = (questions: readonly QuestionRow[]): void => {
-    const seen = new Set<string>();
-    for (const q of questions) {
-        if (seen.has(q.id))
-            throw new Error(`Question id ${q.id} is used twice`);
-        seen.add(q.id);
-    }
-};
-
-const checkUniqueTexts = (questions: readonly QuestionRow[]): void => {
+/** Fails when two questions share the key `keyOf` gives; `what` names it. */
+const checkUnique = (
+    questions: readonly QuestionRow[],
+    keyOf: (q: QuestionRow) => string,
+    what: string
+): void => {
     const seen = new Map<string, string>();
     for (const q of questions) {
-        const other = seen.get(q.content_fingerprint);
+        const other = seen.get(keyOf(q));
         if (other !== undefined) {
-            throw new Error(`Questions ${other} and ${q.id} are the same`);
+            throw new Error(
+                `Questions ${other} and ${q.id} have the same ${what}`
+            );
         }
-        seen.set(q.content_fingerprint, q.id);
+        seen.set(keyOf(q), q.id);
     }
 };
 
@@ -233,8 +231,8 @@ export const buildSeedRows = (
         ...livret.questions,
         ...personalQuestionRows(sources, fingerprints),
     ];
-    checkUniqueIds(questions);
-    checkUniqueTexts(questions);
+    checkUnique(questions, (q) => q.id, "id");
+    checkUnique(questions, (q) => q.content_fingerprint, "text");
     return {
         categories: CANONICAL_CATEGORIES,
         chapters: sources.structure.chapters,

@@ -12,17 +12,10 @@ export const tokenize = (text: string, minLength: number = 2): string[] => {
         .filter((token) => token.length >= minLength);
 };
 
-export const getQuestionSearchKey = (
-    contentSource: string,
-    categoryId: string,
-    questionId: string | number
-): string =>
-    `${contentSource}:${categoryId}:${String(questionId)}`;
-
 // Build a reusable token index for questions to avoid repeated string work
 export const buildQuestionTokens = (
     questions: Array<{
-        questionKey: string;
+        rawQuestionId: string;
         question: string;
         explanation?: string | null;
         categoryTitle?: string;
@@ -45,7 +38,7 @@ export const buildQuestionTokens = (
                 .join(" "),
             minLength
         );
-        map.set(q.questionKey, tokens);
+        map.set(q.rawQuestionId, tokens);
     });
     return map;
 };

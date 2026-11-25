@@ -136,7 +136,7 @@ const QuestionSearchScreen = () => {
                 <FlatList
                     data={filteredQuestions}
                     renderItem={renderItem}
-                    keyExtractor={(item) => item.questionKey}
+                    keyExtractor={(item) => item.rawQuestionId}
                     contentContainerStyle={styles.listContent}
                     showsVerticalScrollIndicator={false}
                 />

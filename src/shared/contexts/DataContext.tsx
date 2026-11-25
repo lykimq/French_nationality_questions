@@ -45,9 +45,6 @@ export const DataProvider: React.FC<DataProviderProps> = ({ children }) => {
         if (!isDbReady || !db) return;
 
         const loadInitialData = async () => {
-            setIsDataLoading(true);
-            setDataLoadingError(null);
-
             try {
                 logger.info("Loading question data from database");
                 const frenchData = await loadAllQuestionsFromDb(db);

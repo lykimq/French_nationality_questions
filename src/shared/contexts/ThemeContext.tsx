@@ -73,7 +73,6 @@ const ThemeProviderInternal: React.FC<ThemeProviderProps> = ({ children }) => {
             sun: "sunny",
             moon: "moon",
             palette: "color-palette",
-            image: "image",
             expand: "expand",
             collapse: "contract",
             analytics: "analytics",

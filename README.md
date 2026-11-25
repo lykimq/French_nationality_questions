@@ -9,18 +9,16 @@ A modern React Native / Expo mobile application designed to help you prepare for
 ### 📖 Learning & Discovery
 
 - **Category Browsing**: Explore questions by theme: history, geography, culture, politics, and more.
-- **Flash Card Mode**: Interactive study cards with smooth flip animations for active recall.
 - **Detailed Explanations**: Understand the "why" behind every answer with context-rich explanations.
 
 ### 🛠️ Advanced Tools
 
-- **Smart Search**: Find questions quickly with real-time suggestions, history, and advanced filters (category, images, etc.).
-- **Progress Tracking**: Rate yourself on each flash card; the mastery level then shows on that question everywhere in the app.
+- **Smart Search**: Find questions quickly with real-time suggestions, history, and advanced filters (category, question range, search in question or explanation).
 - **Customization**: Personalize your experience with multiple color themes, 3D icons, and text formatting options.
 
 ### 🌐 Technical Excellence
 
-- **Offline First**: Works seamlessly offline with local caching and Firebase integration.
+- **Offline First**: Questions are bundled with the app and read from a local SQLite database; Firebase is used only for cloud speech.
 - **Cross-Platform**: Optimized for iOS, Android, and the Web.
 - **Modern Stack**: Built with React Native 0.81, Expo 54, and TypeScript.
 
@@ -63,8 +61,8 @@ A modern React Native / Expo mobile application designed to help you prepare for
 ├── docs                # Technical documentation and architecture
 ├── src                 # Application source code
 │   ├── config          # Global configurations (Firebase, Sentry, Icons)
-│   ├── data            # Static question data and knowledge base
-│   ├── flashcard       # Flash card study feature
+│   ├── data            # Question JSON files the database seed reads
+│   ├── database        # SQLite schema, seed and queries
 │   ├── navigation      # Tab and Stack navigation definitions
 │   ├── search          # Advanced search feature
 │   ├── settings        # User preferences and app info

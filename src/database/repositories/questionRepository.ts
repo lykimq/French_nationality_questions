@@ -1,20 +1,9 @@
 /**
- * Question repository - unified, source-agnostic.
- *
- * The database contains questions from several JSON sources, but from the
- * UI's perspective there are only CATEGORIES. The source field is kept as
- * internal metadata for debugging and admin, never to filter what users see.
- *
- *    getQuestionsByCategory(db, categoryId?, shuffle?)
- *     → All questions for a category, source-agnostic.
+ * Read queries against the `questions` table.
  */
 
 import type { SQLiteDatabase } from "expo-sqlite";
 import type { QuestionRow, QuestionSource } from "../types";
-
-// ─────────────────────────────────────────────────────────────────────────────
-// 1. Unified content review queries
-// ─────────────────────────────────────────────────────────────────────────────
 
 /** Livret questions first, then the personal interview questions. */
 const sourcePriorityOrder = (table = ""): string => `ORDER BY
@@ -24,90 +13,15 @@ const sourcePriorityOrder = (table = ""): string => `ORDER BY
     END ASC,
     ${table}sort_order ASC`;
 
-/**
- * Returns all questions for a category, or all questions without one.
- * With `shuffle` the order is random.
- */
+/** Returns the questions of one category, livret questions first. */
 export const getQuestionsByCategory = async (
     db: SQLiteDatabase,
-    categoryId?: string,
-    shuffle = false
-): Promise<readonly QuestionRow[]> => {
-    const orderClause = shuffle ? "ORDER BY RANDOM()" : sourcePriorityOrder();
-
-    if (categoryId) {
-        return db.getAllAsync<QuestionRow>(
-            `SELECT * FROM questions
-             WHERE category_id = ?
-             ${orderClause}`,
-            [categoryId]
-        );
-    }
-    return db.getAllAsync<QuestionRow>(
-        `SELECT * FROM questions ${orderClause}`
+    categoryId: string
+): Promise<readonly QuestionRow[]> =>
+    db.getAllAsync<QuestionRow>(
+        `SELECT * FROM questions WHERE category_id = ? ${sourcePriorityOrder()}`,
+        [categoryId]
     );
-};
-
-/**
- * Returns all questions across all categories, grouped by category.
- * Used by screens that render the full content tree.
- */
-export const getAllQuestions = async (
-    db: SQLiteDatabase
-): Promise<readonly QuestionRow[]> => {
-    return db.getAllAsync<QuestionRow>(
-        `SELECT * FROM questions
-         ORDER BY category_id, sort_order ASC`
-    );
-};
-
-// ─────────────────────────────────────────────────────────────────────────────
-// 2. Stats / debug queries (source field used here for admin only)
-// ─────────────────────────────────────────────────────────────────────────────
-
-/**
- * Returns all questions for a given source type.
- * Use only for admin/debug screens - the UI should use getQuestionsByCategory().
- */
-export const getQuestionsBySource = async (
-    db: SQLiteDatabase,
-    source: QuestionSource
-): Promise<readonly QuestionRow[]> => {
-    return db.getAllAsync<QuestionRow>(
-        "SELECT * FROM questions WHERE source = ? ORDER BY category_id, sort_order ASC",
-        [source]
-    );
-};
-
-/**
- * Returns total question counts per source and per category.
- * Useful for a database health/debug screen.
- */
-export const getQuestionCountBySource = async (
-    db: SQLiteDatabase
-): Promise<readonly { source: string; count: number }[]> => {
-    return db.getAllAsync<{ source: string; count: number }>(
-        `SELECT source, COUNT(*) as count
-         FROM questions
-         GROUP BY source
-         ORDER BY source`
-    );
-};
-
-/**
- * Returns question counts per category (source-agnostic).
- * Useful for displaying badge counts on category cards.
- */
-export const getQuestionCountByCategory = async (
-    db: SQLiteDatabase
-): Promise<readonly { category_id: string; count: number }[]> => {
-    return db.getAllAsync<{ category_id: string; count: number }>(
-        `SELECT category_id, COUNT(*) as count
-         FROM questions
-         GROUP BY category_id
-         ORDER BY category_id`
-    );
-};
 
 /** One question with the titles and keywords the search screen matches on. */
 export interface SearchCatalogRow {

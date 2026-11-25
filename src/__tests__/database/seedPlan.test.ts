@@ -91,7 +91,7 @@ describe("buildSeedRows", () => {
 
         await expect(
             plan(sourcesWith([duplicate], devisaQa()))
-        ).rejects.toThrow(/l26_p1_1 and vpi_l_1 are the same/);
+        ).rejects.toThrow(/l26_p1_1 and vpi_l_1 have the same text/);
     });
 
     it.each([

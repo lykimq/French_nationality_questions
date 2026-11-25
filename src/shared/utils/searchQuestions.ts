@@ -3,7 +3,6 @@ import type { QuestionSource } from "../../database/types";
 import { extractNumericId } from "./idUtils";
 import {
     buildQuestionTokens,
-    getQuestionSearchKey,
     scoreTokens,
     textContainsQuery,
     tokenize,
@@ -12,7 +11,6 @@ import { normalizeForSearch } from "./stringUtils";
 
 export interface SearchResultQuestion {
     id: number;
-    questionKey: string;
     rawQuestionId: string;
     question: string;
     explanation: string;
@@ -73,7 +71,6 @@ const toSearchResultQuestion = (
     row: SearchCatalogRow
 ): SearchResultQuestion => ({
     id: extractNumericId(row.id) ?? 0,
-    questionKey: getQuestionSearchKey(row.source, row.category_id, row.id),
     rawQuestionId: row.id,
     question: row.question,
     explanation: row.explanation,
@@ -253,7 +250,7 @@ export const searchQuestions = (
 
     const results = filteredQuestions
         .map((item) => {
-            const tokens = catalog.questionTokens.get(item.questionKey) || [];
+            const tokens = catalog.questionTokens.get(item.rawQuestionId) || [];
             const { matchScore, matches } = scoreQuestionMatch(
                 item,
                 trimmedQuery,
@@ -276,7 +273,7 @@ export const searchQuestions = (
             if (aHasExact !== bHasExact) {
                 return bHasExact ? 1 : -1;
             }
-            return a.questionKey.localeCompare(b.questionKey);
+            return a.rawQuestionId.localeCompare(b.rawQuestionId);
         });
 
     return {

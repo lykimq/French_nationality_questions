@@ -7,7 +7,6 @@ import type { SearchResultQuestion } from "../searchQuestions";
 import type { FrenchQuestionsData } from "../../../types/questionsData";
 
 const livretItem: SearchResultQuestion = {
-    questionKey: "livret-1",
     id: 1,
     rawQuestionId: "livret_1",
     question: "Test?",

@@ -28,7 +28,7 @@ const firebaseConfig = {
 };
 
 // Validate required fields and initialize Firebase if configuration is complete
-const requiredFields = ["apiKey", "projectId", "storageBucket"] as const;
+const requiredFields = ["apiKey", "projectId"] as const;
 const missingFields = requiredFields.filter((field) => !firebaseConfig[field]);
 
 let app: FirebaseApp | null = null;

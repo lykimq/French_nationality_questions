@@ -92,13 +92,6 @@ const AboutAppSettings: React.FC = () => {
             />
 
             <AboutItem
-                icon="school"
-                iconColor={theme.colors.warning}
-                title="Cartes flash"
-                description="Outil de révision interactive. Retournez les cartes pour voir la réponse et parcourez les questions à votre rythme."
-            />
-
-            <AboutItem
                 icon="search"
                 iconColor={theme.colors.info}
                 title="Recherche avancée"

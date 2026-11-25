@@ -14,7 +14,6 @@ import {
     createInitialMastery,
     getMasteryForQuestionId,
 } from "../utils/MasteryUtils";
-import { RECOMMENDED_SESSION_QUESTION_COUNT } from "../constants/learningSession";
 
 interface DailyStats {
     date: string; // YYYY-MM-DD
@@ -42,7 +41,7 @@ const MasteryContext = createContext<MasteryContextProps | undefined>(
 );
 
 const STORAGE_KEY = "@mastery_data_v1";
-const DAILY_GOAL_DEFAULT = RECOMMENDED_SESSION_QUESTION_COUNT;
+const DAILY_GOAL_DEFAULT = 20;
 
 export const MasteryProvider: React.FC<{ children: React.ReactNode }> = ({
     children,
