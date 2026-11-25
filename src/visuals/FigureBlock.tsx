@@ -75,6 +75,7 @@ const FigureBlock: React.FC<FigureBlockProps> = ({
 
     return (
         <View
+            testID={`figure-block-${id}`}
             style={[
                 styles.block,
                 collapsed && styles.collapsed,
@@ -82,7 +83,7 @@ const FigureBlock: React.FC<FigureBlockProps> = ({
                     backgroundColor: focused
                         ? accent.tint + FOCUS_BACKGROUND_ALPHA
                         : theme.colors.card,
-                    borderColor: focused ? accent.fill : theme.colors.border,
+                    borderColor: focused ? accent.tint : theme.colors.border,
                     borderWidth: focused
                         ? FOCUS_BORDER_WIDTH
                         : StyleSheet.hairlineWidth,

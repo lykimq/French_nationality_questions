@@ -16,7 +16,7 @@ interface Figure {
     readonly Component: React.ComponentType<FigureProps>;
 }
 
-const FIGURES: Readonly<Record<FigureId, Figure>> = {
+export const FIGURES: Readonly<Record<FigureId, Figure>> = {
     institutions: {
         title: "Les institutions",
         Component: InstitutionsDiagram,

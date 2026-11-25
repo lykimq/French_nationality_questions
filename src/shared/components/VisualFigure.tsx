@@ -28,24 +28,25 @@ const VisualFigure: React.FC<VisualFigureProps> = ({ questionId }) => {
         <View
             style={[styles.container, { borderTopColor: theme.colors.divider }]}
         >
-            <View style={styles.header}>
-                <FormattedText
-                    scale={LABEL_SCALE}
-                    style={[styles.label, { color: tint }]}
-                >
-                    Schéma : {title}
-                </FormattedText>
-                <Ionicons
-                    name="expand"
-                    size={18}
-                    color={theme.colors.textMuted}
-                />
-            </View>
             <Pressable
                 onPress={() => setZoomed(true)}
                 accessibilityRole="button"
                 accessibilityLabel={`Agrandir le schéma : ${title}`}
+                style={styles.pressable}
             >
+                <View style={styles.header}>
+                    <FormattedText
+                        scale={LABEL_SCALE}
+                        style={[styles.label, { color: tint }]}
+                    >
+                        Schéma : {title}
+                    </FormattedText>
+                    <Ionicons
+                        name="expand"
+                        size={18}
+                        color={theme.colors.textMuted}
+                    />
+                </View>
                 <Component focus={focus} expand={expand} />
             </Pressable>
 
@@ -91,6 +92,8 @@ const styles = StyleSheet.create({
         marginTop: 16,
         paddingTop: 12,
         borderTopWidth: StyleSheet.hairlineWidth,
+    },
+    pressable: {
         gap: 8,
     },
     header: {
