@@ -16,6 +16,8 @@ type ButtonProps = {
     onPress: () => void;
     accessibilityLabel: string;
     disabled?: boolean;
+    /** Overrides the color of an enabled button, for use on a colored header. */
+    color?: string;
     style?: StyleProp<ViewStyle>;
 } & (
     | { variant: "ghost"; label: string }
@@ -25,11 +27,11 @@ type ButtonProps = {
 const Button: React.FC<ButtonProps> = (props) => {
     const { theme } = useTheme();
     const { onPress, accessibilityLabel, disabled = false, style } = props;
+    const defaultColor =
+        props.variant === "icon" ? theme.colors.text : theme.colors.primary;
     const color = disabled
         ? theme.colors.textMuted
-        : props.variant === "icon"
-          ? theme.colors.text
-          : theme.colors.primary;
+        : (props.color ?? defaultColor);
 
     return (
         <TouchableOpacity

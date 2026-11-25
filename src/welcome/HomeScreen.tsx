@@ -1,16 +1,13 @@
 import React from "react";
 import { StyleSheet, View, ScrollView } from "react-native";
 import GroupCard from "./GroupCard";
+import HomeBanner from "./HomeBanner";
 import { useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { HomeStackParamList } from "../types";
 import { useData } from "../shared/contexts/DataContext";
 import { useTheme } from "../shared/contexts/ThemeContext";
-import {
-    FormattedText,
-    ScreenHeader,
-    GlobalSearchBar,
-} from "../shared/components";
+import { FormattedText, GlobalSearchBar } from "../shared/components";
 
 type HomeScreenNavigationProp = NativeStackNavigationProp<HomeStackParamList>;
 
@@ -32,30 +29,19 @@ const HomeScreen = () => {
                 { backgroundColor: theme.colors.background },
             ]}
         >
-            <ScreenHeader
-                title="Mon Parcours"
-                subtitle="Préparez votre entretien de naturalisation"
-            />
-
-            <ScrollView
-                contentContainerStyle={styles.contentContainer}
-                showsVerticalScrollIndicator={false}
-            >
-                <GlobalSearchBar
-                    onPress={() => navigation.navigate("QuestionSearch")}
+            <ScrollView showsVerticalScrollIndicator={false}>
+                <HomeBanner
+                    questionCount={questionCount}
+                    chapterCount={groups.length}
                 />
 
-                {groups.length > 0 ? (
-                    <>
-                        <FormattedText
-                            style={[
-                                styles.summary,
-                                { color: theme.colors.textMuted },
-                            ]}
-                        >
-                            {groups.length} chapitres, {questionCount} questions
-                        </FormattedText>
-                        {groups.map((group) => (
+                <View style={styles.contentContainer}>
+                    <GlobalSearchBar
+                        onPress={() => navigation.navigate("QuestionSearch")}
+                    />
+
+                    {groups.length > 0 ? (
+                        groups.map((group) => (
                             <GroupCard
                                 key={group.id}
                                 title={group.title}
@@ -68,18 +54,18 @@ const HomeScreen = () => {
                                     })
                                 }
                             />
-                        ))}
-                    </>
-                ) : (
-                    <FormattedText
-                        style={[
-                            styles.empty,
-                            { color: theme.colors.textMuted },
-                        ]}
-                    >
-                        Aucun chapitre disponible.
-                    </FormattedText>
-                )}
+                        ))
+                    ) : (
+                        <FormattedText
+                            style={[
+                                styles.empty,
+                                { color: theme.colors.textMuted },
+                            ]}
+                        >
+                            Aucun chapitre disponible.
+                        </FormattedText>
+                    )}
+                </View>
             </ScrollView>
         </View>
     );
@@ -92,9 +78,6 @@ const styles = StyleSheet.create({
     contentContainer: {
         padding: 16,
         paddingBottom: 24,
-    },
-    summary: {
-        marginBottom: 12,
     },
     empty: {
         textAlign: "center",

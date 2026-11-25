@@ -7,7 +7,8 @@ import { getChapterAccent } from "../theme/chapterAccents";
 
 const TITLE_SCALE = 1.1;
 const CAPTION_SCALE = 0.85;
-const ICON_CIRCLE = 44;
+const ICON_CIRCLE = 48;
+const EDGE_WIDTH = 4;
 
 interface GroupCardProps {
     title: string;
@@ -25,22 +26,20 @@ const GroupCard: React.FC<GroupCardProps> = ({
     onPress,
 }) => {
     const { theme, themeMode } = useTheme();
-    const { icon } = getChapterAccent(groupId, themeMode);
+    const { icon, fill, tint } = getChapterAccent(groupId, themeMode);
     const countLabel = `${count} ${count === 1 ? "question" : "questions"}`;
 
     return (
         <Card
             onPress={onPress}
             accessibilityLabel={`${title}, ${countLabel}`}
-            style={styles.card}
+            style={[
+                styles.card,
+                { borderLeftWidth: EDGE_WIDTH, borderLeftColor: fill },
+            ]}
         >
-            <View
-                style={[
-                    styles.iconCircle,
-                    { backgroundColor: theme.colors.primaryLight },
-                ]}
-            >
-                <Ionicons name={icon} size={22} color={theme.colors.primary} />
+            <View style={[styles.iconCircle, { backgroundColor: fill }]}>
+                <Ionicons name={icon} size={24} color="#FFFFFF" />
             </View>
             <View style={styles.content}>
                 <FormattedText
@@ -57,7 +56,7 @@ const GroupCard: React.FC<GroupCardProps> = ({
                 </FormattedText>
                 <FormattedText
                     scale={CAPTION_SCALE}
-                    style={{ color: theme.colors.textMuted }}
+                    style={{ color: tint, fontWeight: "700" }}
                 >
                     {countLabel}
                 </FormattedText>

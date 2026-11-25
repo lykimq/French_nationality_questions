@@ -5,11 +5,9 @@ import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { HomeStackParamList, Question, QuestionGroup } from "../types";
 import { useData } from "../shared/contexts/DataContext";
 import { useTheme } from "../shared/contexts/ThemeContext";
-import {
-    FormattedText,
-    ScreenHeader,
-    QuestionListRow,
-} from "../shared/components";
+import { FormattedText, QuestionListRow } from "../shared/components";
+import { AccentProvider, useAccent } from "../theme/AccentContext";
+import ChapterHeader from "./ChapterHeader";
 
 type GroupRouteProp = RouteProp<HomeStackParamList, "Group">;
 type GroupNavigationProp = NativeStackNavigationProp<HomeStackParamList>;
@@ -53,6 +51,28 @@ const listSections = (group: QuestionGroup): ListSection[] => {
     }));
 };
 
+const SectionHeading: React.FC<{ title: string; level: number }> = ({
+    title,
+    level,
+}) => {
+    const { theme } = useTheme();
+    const { tint } = useAccent();
+    return (
+        <FormattedText
+            style={[
+                styles.sectionTitle,
+                {
+                    color: tint,
+                    backgroundColor: theme.colors.background,
+                    paddingLeft: (level - TOP_HEADING_LEVEL) * INDENT_PER_LEVEL,
+                },
+            ]}
+        >
+            {title}
+        </FormattedText>
+    );
+};
+
 const GroupScreen = () => {
     const route = useRoute<GroupRouteProp>();
     const navigation = useNavigation<GroupNavigationProp>();
@@ -79,58 +99,50 @@ const GroupScreen = () => {
     }
 
     return (
-        <View
-            style={[
-                styles.container,
-                { backgroundColor: theme.colors.background },
-            ]}
-        >
-            <ScreenHeader
-                title={group.title}
-                subtitle={`${group.questions.length} questions`}
-                onBack={() => navigation.goBack()}
-            />
+        <AccentProvider groupId={groupId}>
+            <View
+                style={[
+                    styles.container,
+                    { backgroundColor: theme.colors.background },
+                ]}
+            >
+                <ChapterHeader
+                    title={group.title}
+                    subtitle={`${group.questions.length} questions`}
+                    onBack={() => navigation.goBack()}
+                />
 
-            <SectionList
-                style={styles.content}
-                sections={sections}
-                keyExtractor={(item) => String(item.question.id)}
-                renderSectionHeader={({ section }) =>
-                    section.title === null ? null : (
-                        <FormattedText
-                            style={[
-                                styles.sectionTitle,
-                                {
-                                    color: theme.colors.text,
-                                    backgroundColor: theme.colors.background,
-                                    paddingLeft:
-                                        (section.level - TOP_HEADING_LEVEL) *
-                                        INDENT_PER_LEVEL,
-                                },
-                            ]}
-                        >
-                            {section.title}
-                        </FormattedText>
-                    )
-                }
-                renderItem={({ item }) => (
-                    <QuestionListRow
-                        number={item.index + 1}
-                        question={item.question.question}
-                        borderBottomColor={theme.colors.divider}
-                        onPress={() =>
-                            navigation.navigate("GroupQuestions", {
-                                groupId,
-                                initialIndex: item.index,
-                                questionId: item.question.id,
-                            })
-                        }
-                    />
-                )}
-                showsVerticalScrollIndicator={false}
-                contentContainerStyle={{ paddingBottom: 40 }}
-            />
-        </View>
+                <SectionList
+                    style={styles.content}
+                    sections={sections}
+                    keyExtractor={(item) => String(item.question.id)}
+                    renderSectionHeader={({ section }) =>
+                        section.title === null ? null : (
+                            <SectionHeading
+                                title={section.title}
+                                level={section.level}
+                            />
+                        )
+                    }
+                    renderItem={({ item }) => (
+                        <QuestionListRow
+                            number={item.index + 1}
+                            question={item.question.question}
+                            borderBottomColor={theme.colors.divider}
+                            onPress={() =>
+                                navigation.navigate("GroupQuestions", {
+                                    groupId,
+                                    initialIndex: item.index,
+                                    questionId: item.question.id,
+                                })
+                            }
+                        />
+                    )}
+                    showsVerticalScrollIndicator={false}
+                    contentContainerStyle={{ paddingBottom: 40 }}
+                />
+            </View>
+        </AccentProvider>
     );
 };
 
