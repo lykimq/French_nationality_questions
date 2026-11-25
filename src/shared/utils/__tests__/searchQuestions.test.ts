@@ -7,7 +7,7 @@ import {
 import { normalizeForSearch } from "../stringUtils";
 import {
     buildSearchCatalog,
-    createDefaultSearchFilters,
+    generateSearchSuggestions,
     searchQuestions,
     type SearchCatalog,
 } from "../searchQuestions";
@@ -41,11 +41,7 @@ const loadCatalog = (): SearchCatalog => {
 };
 
 const findIds = (catalog: SearchCatalog, query: string): string[] =>
-    searchQuestions(
-        catalog,
-        query,
-        createDefaultSearchFilters(catalog.idRange)
-    ).results.map((r) => r.rawQuestionId);
+    searchQuestions(catalog, query).results.map((r) => r.id);
 
 describe("normalizeForSearch", () => {
     it("matches curly and straight apostrophes", () => {
@@ -78,12 +74,19 @@ describe("searchQuestions on the database catalog", () => {
         );
     });
 
-    it("keeps the source of a personal question and ids above 100", () => {
-        const personal = catalog.allQuestions.find(
-            (q) => q.rawQuestionId === "vpi_l_127"
-        );
+    it("puts a personal question in the personal group", () => {
+        const personal = catalog.allQuestions.find((q) => q.id === "vpi_l_127");
         expect(personal?.contentSource).toBe("vie_personnelle");
-        expect(catalog.idRange.max).toBe(127);
+        expect(personal?.groupId).toBe("vie_personnelle");
+    });
+
+    it("finds a question by its full id only, ignoring case", () => {
+        expect(findIds(catalog, "P1_L_1")).toEqual(["p1_l_1"]);
+        expect(generateSearchSuggestions(catalog, "vpi_l_127", [])[0]).toEqual({
+            text: "vpi_l_127",
+            type: "id",
+            count: 1,
+        });
     });
 
     it("indexes each question with a unique key", () => {

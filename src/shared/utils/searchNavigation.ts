@@ -47,7 +47,7 @@ export const openSearchResult = (
     const params = buildGroupQuestionsParams(
         questionsData,
         item.groupId,
-        item.rawQuestionId
+        item.id
     );
     if (!params) {
         return;

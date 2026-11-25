@@ -45,7 +45,7 @@ const QuestionSearchScreen = () => {
                     </FormattedText>
                 </View>
                 <QuestionCard
-                    id={item.rawQuestionId}
+                    id={item.id}
                     question={item.question}
                     explanation={item.explanation}
                 />
@@ -120,7 +120,7 @@ const QuestionSearchScreen = () => {
                 <FlatList
                     data={filteredQuestions}
                     renderItem={renderItem}
-                    keyExtractor={(item) => item.rawQuestionId}
+                    keyExtractor={(item) => item.id}
                     contentContainerStyle={styles.listContent}
                     showsVerticalScrollIndicator={false}
                 />

@@ -13,7 +13,7 @@ A modern React Native / Expo mobile application designed to help you prepare for
 
 ### 🛠️ Advanced Tools
 
-- **Smart Search**: Find questions quickly with real-time suggestions, history, and advanced filters (chapter, question range, search in question or explanation).
+- **Smart Search**: Find questions quickly with real-time suggestions, history, and advanced filters (chapter, search in question or explanation). A full question id such as `l26_p5_63` finds that question.
 - **Customization**: Personalize your experience with multiple color themes, 3D icons, and text formatting options.
 
 ### 🌐 Technical Excellence

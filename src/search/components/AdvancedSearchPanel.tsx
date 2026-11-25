@@ -2,17 +2,12 @@ import React from "react";
 import { StyleSheet, View, ScrollView, TouchableOpacity } from "react-native";
 import { FormattedText } from "../../shared/components";
 import { useTheme } from "../../shared/contexts/ThemeContext";
+import type { SearchFilters } from "../../shared/utils/searchQuestions";
 
 interface FilterGroup {
     id: string;
     title: string;
     count: number;
-}
-
-interface SearchFilters {
-    groups: string[];
-    questionRange: { min: number; max: number };
-    searchIn: ("question" | "explanation" | "both")[];
 }
 
 interface AdvancedSearchPanelProps {

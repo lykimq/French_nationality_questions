@@ -1,6 +1,5 @@
 import type { SearchCatalogRow } from "../../database/repositories/questionRepository";
 import type { QuestionSource } from "../../database/types";
-import { extractNumericId } from "./idUtils";
 import { groupIdOf, PERSONAL_GROUP } from "./questionGroups";
 import {
     buildQuestionTokens,
@@ -11,8 +10,7 @@ import {
 import { normalizeForSearch } from "./stringUtils";
 
 export interface SearchResultQuestion {
-    id: number;
-    rawQuestionId: string;
+    id: string;
     question: string;
     explanation: string;
     groupId: string;
@@ -26,13 +24,7 @@ export interface SearchResultQuestion {
 
 export interface SearchFilters {
     groups: string[];
-    questionRange: { min: number; max: number };
     searchIn: ("question" | "explanation" | "both")[];
-}
-
-export interface CatalogIdRange {
-    min: number;
-    max: number;
 }
 
 export interface SearchSuggestion {
@@ -44,7 +36,6 @@ export interface SearchSuggestion {
 export interface SearchCatalog {
     allQuestions: SearchResultQuestion[];
     questionTokens: Map<string, string[]>;
-    idRange: CatalogIdRange;
 }
 
 export interface SearchQuestionsResult {
@@ -54,25 +45,15 @@ export interface SearchQuestionsResult {
 
 export const MAX_SEARCH_RESULTS = 50;
 
-export const createDefaultSearchFilters = (
-    idRange: CatalogIdRange
-): SearchFilters => ({
+export const DEFAULT_SEARCH_FILTERS: SearchFilters = {
     groups: [],
-    questionRange: { min: idRange.min, max: idRange.max },
     searchIn: ["both"],
-});
-
-export const isQuestionRangeFilterActive = (
-    range: { min: number; max: number },
-    catalogRange: CatalogIdRange
-): boolean =>
-    range.min > catalogRange.min || range.max < catalogRange.max;
+};
 
 const toSearchResultQuestion = (
     row: SearchCatalogRow
 ): SearchResultQuestion => ({
-    id: extractNumericId(row.id) ?? 0,
-    rawQuestionId: row.id,
+    id: row.id,
     question: row.question,
     explanation: row.explanation,
     groupId: groupIdOf(row),
@@ -86,35 +67,26 @@ export const buildSearchCatalog = (
     rows: readonly SearchCatalogRow[]
 ): SearchCatalog => {
     const allQuestions = rows.map(toSearchResultQuestion);
-    const numericIds = allQuestions.map((q) => q.id).filter((id) => id > 0);
-    const idRange: CatalogIdRange =
-        numericIds.length > 0
-            ? { min: Math.min(...numericIds), max: Math.max(...numericIds) }
-            : { min: 1, max: 1 };
-
     const questionTokens = buildQuestionTokens(allQuestions);
-
-    return { allQuestions, questionTokens, idRange };
+    return { allQuestions, questionTokens };
 };
 
-const filterQuestionsByAdvancedFilters = (
+const filterQuestionsByGroup = (
     questions: SearchResultQuestion[],
-    filters: SearchFilters,
-    catalogRange: CatalogIdRange
+    filters: SearchFilters
 ): SearchResultQuestion[] => {
-    let filtered = questions;
+    if (filters.groups.length === 0) return questions;
+    const groupSet = new Set(filters.groups);
+    return questions.filter((q) => groupSet.has(q.groupId));
+};
 
-    if (filters.groups.length > 0) {
-        const groupSet = new Set(filters.groups);
-        filtered = filtered.filter((q) => groupSet.has(q.groupId));
-    }
-
-    if (isQuestionRangeFilterActive(filters.questionRange, catalogRange)) {
-        const { min, max } = filters.questionRange;
-        filtered = filtered.filter((q) => q.id >= min && q.id <= max);
-    }
-
-    return filtered;
+/** Returns the questions whose id is the query, ignoring case. */
+const questionsWithId = (
+    questions: readonly SearchResultQuestion[],
+    query: string
+): SearchResultQuestion[] => {
+    const id = query.trim().toLowerCase();
+    return questions.filter((q) => q.id.toLowerCase() === id);
 };
 
 const scoreQuestionMatch = (
@@ -208,49 +180,35 @@ const scoreQuestionMatch = (
 export const searchQuestions = (
     catalog: SearchCatalog,
     query: string,
-    filters: SearchFilters = createDefaultSearchFilters(catalog.idRange)
+    filters: SearchFilters = DEFAULT_SEARCH_FILTERS
 ): SearchQuestionsResult => {
     const trimmedQuery = query.trim();
     if (!trimmedQuery) {
         return { results: [], totalCount: 0 };
     }
 
+    const filteredQuestions = filterQuestionsByGroup(
+        catalog.allQuestions,
+        filters
+    );
+
+    const idMatches = questionsWithId(filteredQuestions, trimmedQuery).map(
+        (item) => ({ ...item, matchScore: 1000, matches: ["ID"] })
+    );
+    if (idMatches.length > 0) {
+        return { results: idMatches, totalCount: idMatches.length };
+    }
+
     const normalizedQuery = normalizeForSearch(trimmedQuery);
     const queryTokens = tokenize(normalizedQuery);
-
-    if (queryTokens.length === 0 && !/^\d+$/.test(normalizedQuery)) {
+    if (queryTokens.length === 0) {
         return { results: [], totalCount: 0 };
     }
 
-    let filteredQuestions = filterQuestionsByAdvancedFilters(
-        catalog.allQuestions,
-        filters,
-        catalog.idRange
-    );
-
-    const queryId = /^\d+$/.test(normalizedQuery)
-        ? parseInt(normalizedQuery, 10)
-        : null;
-
-    if (queryId !== null) {
-        const idMatches = filteredQuestions
-            .filter((q) => q.id === queryId)
-            .map((item) => ({
-                ...item,
-                matchScore: 1000,
-                matches: ["ID"] as string[],
-            }));
-        if (idMatches.length > 0) {
-            return {
-                results: idMatches.slice(0, MAX_SEARCH_RESULTS),
-                totalCount: idMatches.length,
-            };
-        }
-    }
-
+    // Array sort is stable, so equal scores keep the catalog's reading order.
     const results = filteredQuestions
         .map((item) => {
-            const tokens = catalog.questionTokens.get(item.rawQuestionId) || [];
+            const tokens = catalog.questionTokens.get(item.id) || [];
             const { matchScore, matches } = scoreQuestionMatch(
                 item,
                 trimmedQuery,
@@ -273,7 +231,7 @@ export const searchQuestions = (
             if (aHasExact !== bHasExact) {
                 return bHasExact ? 1 : -1;
             }
-            return a.rawQuestionId.localeCompare(b.rawQuestionId);
+            return 0;
         });
 
     return {
@@ -400,16 +358,13 @@ export const generateSearchSuggestions = (
             }
         });
 
-    if (/^\d+$/.test(query.trim())) {
-        const id = parseInt(query.trim(), 10);
-        const matchCount = catalog.allQuestions.filter((q) => q.id === id).length;
-        if (matchCount > 0) {
-            suggestions.unshift({
-                text: `Question #${id}`,
-                type: "id",
-                count: matchCount,
-            });
-        }
+    const idMatches = questionsWithId(catalog.allQuestions, query);
+    if (idMatches.length > 0) {
+        suggestions.unshift({
+            text: idMatches[0].id,
+            type: "id",
+            count: idMatches.length,
+        });
     }
 
     return suggestions.slice(0, 8);

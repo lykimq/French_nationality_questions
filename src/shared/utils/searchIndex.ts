@@ -15,7 +15,7 @@ export const tokenize = (text: string, minLength: number = 2): string[] => {
 // Build a reusable token index for questions to avoid repeated string work
 export const buildQuestionTokens = (
     questions: Array<{
-        rawQuestionId: string;
+        id: string;
         question: string;
         explanation?: string | null;
         groupTitle?: string;
@@ -38,7 +38,7 @@ export const buildQuestionTokens = (
                 .join(" "),
             minLength
         );
-        map.set(q.rawQuestionId, tokens);
+        map.set(q.id, tokens);
     });
     return map;
 };

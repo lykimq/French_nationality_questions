@@ -1,23 +1,5 @@
 import { Alert } from "react-native";
 
-/**
- * Extracts numeric ID from number or string.
- */
-export const extractNumericId = (rawId: unknown): number | undefined => {
-    if (typeof rawId === "number") {
-        return Number.isFinite(rawId) ? rawId : undefined;
-    }
-    if (typeof rawId === "string") {
-        // The last digit group, so the 26 in l26_p5_99 is not taken as the number.
-        const match = rawId.match(/(\d+)(?!.*\d)/);
-        if (match) {
-            const value = Number(match[1]);
-            return Number.isFinite(value) ? value : undefined;
-        }
-    }
-    return undefined;
-};
-
 interface ConfirmationAlertOptions {
     title: string;
     message: string;

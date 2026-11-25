@@ -43,7 +43,7 @@ export const SearchResults: React.FC<SearchResultsProps> = ({
                         </FormattedText>
                     </View>
                     <QuestionCard
-                        id={result.rawQuestionId}
+                        id={result.id}
                         question={result.question}
                         explanation={result.explanation}
                     />
@@ -54,7 +54,7 @@ export const SearchResults: React.FC<SearchResultsProps> = ({
     );
 
     const keyExtractor = useCallback(
-        (result: SearchResultQuestion) => result.rawQuestionId,
+        (result: SearchResultQuestion) => result.id,
         []
     );
 

@@ -7,8 +7,7 @@ import type { SearchResultQuestion } from "../searchQuestions";
 import type { QuestionsData } from "../../../types/questionsData";
 
 const livretItem: SearchResultQuestion = {
-    id: 1,
-    rawQuestionId: "l26_p1_1",
+    id: "l26_p1_1",
     question: "Test?",
     explanation: "Exp",
     groupId: "partie_1",
@@ -68,7 +67,7 @@ describe("searchNavigation", () => {
 
         openSearchResult(
             navigation as SearchResultNavigator,
-            { ...livretItem, rawQuestionId: "l26_p1_2" },
+            { ...livretItem, id: "l26_p1_2" },
             questionsData,
             "tabRoot"
         );

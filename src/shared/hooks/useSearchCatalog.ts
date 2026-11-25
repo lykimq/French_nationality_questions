@@ -1,12 +1,10 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import type { SQLiteDatabase } from "expo-sqlite";
 import { useDatabase } from "../contexts/DatabaseContext";
 import { getSearchCatalogRows } from "../../database/repositories/questionRepository";
 import {
     buildSearchCatalog,
-    createDefaultSearchFilters,
     type SearchCatalog,
-    type SearchFilters,
 } from "../utils/searchQuestions";
 import { createLogger } from "../utils/logger";
 
@@ -27,10 +25,7 @@ const loadSearchCatalog = (db: SQLiteDatabase): Promise<SearchCatalog> => {
     return catalog;
 };
 
-export const useSearchCatalog = (): {
-    catalog: SearchCatalog;
-    defaultFilters: SearchFilters;
-} => {
+export const useSearchCatalog = (): { catalog: SearchCatalog } => {
     const { db, isDbReady } = useDatabase();
     const [catalog, setCatalog] = useState<SearchCatalog>(EMPTY_CATALOG);
 
@@ -51,10 +46,5 @@ export const useSearchCatalog = (): {
         };
     }, [db, isDbReady]);
 
-    const defaultFilters = useMemo(
-        () => createDefaultSearchFilters(catalog.idRange),
-        [catalog.idRange]
-    );
-
-    return { catalog, defaultFilters };
+    return { catalog };
 };

@@ -6,7 +6,7 @@ import {
     persistSearchHistory,
 } from "../utils/searchHistoryStorage";
 import {
-    createDefaultSearchFilters,
+    DEFAULT_SEARCH_FILTERS,
     generateSearchSuggestions,
     searchQuestions,
     type SearchFilters,
@@ -45,33 +45,20 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
     const suggestionsDebounceMs =
         options.suggestionsDebounceMs ?? SUGGESTIONS_DEBOUNCE_MS;
 
-    const { catalog, defaultFilters } = useSearchCatalog();
+    const { catalog } = useSearchCatalog();
     const [searchQuery, setSearchQuery] = useState("");
     const [searchHistory, setSearchHistory] = useState<string[]>([]);
     const [searchSuggestions, setSearchSuggestions] = useState<
         SearchSuggestion[]
     >([]);
-    const [filters, setFilters] = useState<SearchFilters>(() =>
-        createDefaultSearchFilters(catalog.idRange)
+    const [filters, setFilters] = useState<SearchFilters>(
+        DEFAULT_SEARCH_FILTERS
     );
     const suggestionsTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
     const historyLoadedRef = useRef(false);
 
     const debouncedQuery = useDebouncedValue(searchQuery.trim(), debounceMs);
     const isSearching = searchQuery.trim() !== debouncedQuery;
-
-    useEffect(() => {
-        if (!features.filters) {
-            return;
-        }
-        setFilters((prev) => ({
-            ...prev,
-            questionRange: {
-                min: prev.questionRange.min,
-                max: Math.max(prev.questionRange.max, catalog.idRange.max),
-            },
-        }));
-    }, [catalog.idRange.max, catalog.idRange.min, features.filters]);
 
     useEffect(() => {
         if (!features.history) {
@@ -101,7 +88,9 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
         void persistSearchHistory(searchHistory);
     }, [searchHistory, features.history]);
 
-    const effectiveFilters = features.filters ? filters : defaultFilters;
+    const effectiveFilters = features.filters
+        ? filters
+        : DEFAULT_SEARCH_FILTERS;
 
     const { searchResults, totalMatchCount } = useMemo(() => {
         if (!debouncedQuery) {
@@ -180,8 +169,8 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
     );
 
     const resetFilters = useCallback(() => {
-        setFilters(createDefaultSearchFilters(catalog.idRange));
-    }, [catalog.idRange]);
+        setFilters(DEFAULT_SEARCH_FILTERS);
+    }, []);
 
     useEffect(() => {
         if (!features.suggestions) {
@@ -259,6 +248,5 @@ export const useQuestionSearch = (options: UseQuestionSearchOptions = {}) => {
         resetFilters,
         isSearching,
         catalog,
-        defaultFilters,
     };
 };
