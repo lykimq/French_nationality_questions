@@ -1,0 +1,1013 @@
+{
+    "sections": {
+        "partie_3.I": {
+            "keywords": [
+                "citoyen",
+                "nationalité",
+                "droits et devoirs",
+                "jury d'assises",
+                "Code civil",
+                "Code pénal",
+                "Napoléon Bonaparte",
+                "préambule de la Constitution de 1946",
+                "Charte de l'environnement",
+                "Convention européenne des droits de l'homme",
+                "legifrance"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_1",
+                    "question": "Que signifie être citoyen d'un État ?",
+                    "explanation": "Avoir la nationalité de cet État. C'est aussi, à ce titre, avoir des droits et des devoirs.",
+                    "page_start": 25,
+                    "page_end": 25
+                },
+                {
+                    "id": "l26_p3_2",
+                    "question": "Quels droits et devoirs sont spécifiques aux citoyens français ?",
+                    "explanation": "Par exemple le droit de vote ou la participation à la défense nationale et au jury d'assises. La plupart des droits et devoirs s'appliquent cependant à toutes les personnes résidant en France, quels que soient leur nationalité ou leur statut.",
+                    "page_start": 25,
+                    "page_end": 25
+                },
+                {
+                    "id": "l26_p3_3",
+                    "question": "Que définit le Code civil ?",
+                    "explanation": "Les règles essentielles applicables entre les personnes. La loi et les règlements s'appliquent à tous.",
+                    "page_start": 25,
+                    "page_end": 25
+                },
+                {
+                    "id": "l26_p3_4",
+                    "question": "Que définit le Code pénal ?",
+                    "explanation": "Les infractions, et il précise les peines correspondant à leur sanction.",
+                    "page_start": 25,
+                    "page_end": 25
+                },
+                {
+                    "id": "l26_p3_5",
+                    "question": "Qui a promulgué le Code civil, et en quelle année ?",
+                    "explanation": "Napoléon Bonaparte, en 1804.",
+                    "page_start": 25,
+                    "page_end": 25
+                },
+                {
+                    "id": "l26_p3_6",
+                    "question": "Quels textes garantissent principalement les droits fondamentaux en France ?",
+                    "explanation": "La Constitution de la Vème République (notamment son préambule), la Déclaration des droits de l'homme et du citoyen de 1789, le préambule de la Constitution de 1946, la Charte de l'environnement de 2004 et les textes internationaux ratifiés par la France, comme la Convention européenne des droits de l'homme (CEDH).",
+                    "page_start": 25,
+                    "page_end": 25
+                },
+                {
+                    "id": "l26_p3_7",
+                    "question": "Comment appelle-t-on aussi la Convention européenne de sauvegarde des droits de l'homme et des libertés fondamentales ?",
+                    "explanation": "La Convention européenne des droits de l'homme (CEDH). C'est un texte international ratifié par la France.",
+                    "page_start": 25,
+                    "page_end": 25
+                },
+                {
+                    "id": "l26_p3_8",
+                    "question": "Comment pouvez-vous vous renseigner sur les lois et les règles en vigueur ?",
+                    "explanation": "Toutes les lois, souvent regroupées en codes, sont disponibles sur internet : www.legifrance.gouv.fr. Le site www.vie-publique.fr présente les principales règles ainsi que le fonctionnement des institutions.",
+                    "page_start": 25,
+                    "page_end": 25
+                }
+            ]
+        },
+        "partie_3.I.A.1": {
+            "keywords": [
+                "liberté de choix",
+                "mode de vie",
+                "article 4",
+                "La Liberté guidant le peuple",
+                "Delacroix"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_9",
+                    "question": "Qu'est-ce que la liberté de choix ?",
+                    "explanation": "Une liberté personnelle et un principe fondamental, qui permet de décider de son mode de vie, de ses relations et de ses projets dans les limites de la loi.",
+                    "page_start": 26,
+                    "page_end": 26
+                },
+                {
+                    "id": "l26_p3_10",
+                    "question": "Quel article de la Déclaration des droits de l'homme et du citoyen protège la liberté de choix ?",
+                    "explanation": "L'article 4, cité par le préambule de la Constitution de 1958 : « La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui ».",
+                    "page_start": 26,
+                    "page_end": 26
+                },
+                {
+                    "id": "l26_p3_11",
+                    "question": "Qui a peint « La Liberté guidant le peuple », et en quelle année ?",
+                    "explanation": "Eugène Delacroix, en 1830.",
+                    "page_start": 26,
+                    "page_end": 26
+                }
+            ]
+        },
+        "partie_3.I.A.2": {
+            "keywords": [
+                "liberté de pensée",
+                "liberté de conscience",
+                "article 10",
+                "ordre public",
+                "religion",
+                "liberté de culte",
+                "parti politique"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_12",
+                    "question": "Quel article de la Déclaration des droits de l'homme et du citoyen protège la liberté de pensée ?",
+                    "explanation": "L'article 10, auquel renvoie le préambule de la Constitution : « Nul ne doit être inquiété pour ses opinions, même religieuses, pourvu que leur manifestation ne trouble pas l'ordre public établi par la loi. »",
+                    "page_start": 26,
+                    "page_end": 26
+                },
+                {
+                    "id": "l26_p3_13",
+                    "question": "Que permettent la liberté de pensée et la liberté de conscience ?",
+                    "explanation": "Elles permettent à chacun de croire, de réfléchir et de douter, sans contrainte. La liberté de pensée est totale.",
+                    "page_start": 26,
+                    "page_end": 26
+                },
+                {
+                    "id": "l26_p3_14",
+                    "question": "Est-on libre de choisir sa religion, ou de ne pas en avoir ?",
+                    "explanation": "Oui. Chacun est libre de choisir sa religion et de la pratiquer librement. On peut croire en un ou plusieurs dieux, mais aussi ne pas croire et ne pas avoir de religion.",
+                    "page_start": 26,
+                    "page_end": 26
+                },
+                {
+                    "id": "l26_p3_15",
+                    "question": "Les personnes emprisonnées conservent-elles la liberté de culte ?",
+                    "explanation": "Oui, elles conservent la liberté de culte pendant leur détention.",
+                    "page_start": 26,
+                    "page_end": 26
+                },
+                {
+                    "id": "l26_p3_16",
+                    "question": "Peut-on adhérer librement à un parti politique ?",
+                    "explanation": "Oui, tout individu est libre d'adhérer à un parti politique sans condition.",
+                    "page_start": 26,
+                    "page_end": 26
+                }
+            ]
+        },
+        "partie_3.I.A.3": {
+            "keywords": [
+                "liberté d'expression",
+                "appel à la violence",
+                "propos discriminatoires",
+                "réseaux sociaux",
+                "liberté de la presse",
+                "article 11",
+                "journalistes",
+                "diffamatoires",
+                "crimes contre l'humanité"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_17",
+                    "question": "Dans quelles limites s'exerce la liberté d'expression, et que peut faire l'État ?",
+                    "explanation": "Elle s'exerce dans les limites fixées par la loi : aucun appel à la violence n'est autorisé, et aucune insulte ou menace ne peut être dirigée vers la personne qui s'est exprimée. L'État peut limiter la liberté d'expression, notamment pour éviter la diffusion de propos discriminatoires.",
+                    "page_start": 26,
+                    "page_end": 26
+                },
+                {
+                    "id": "l26_p3_18",
+                    "question": "Qu'est-il interdit de publier sur les réseaux sociaux ?",
+                    "explanation": "La liberté d'expression sur les réseaux sociaux est protégée par la loi, mais les contenus qui incitent à la haine ou à la violence sont interdits.",
+                    "page_start": 26,
+                    "page_end": 26
+                },
+                {
+                    "id": "l26_p3_19",
+                    "question": "Sur quel article de la Déclaration des droits de l'homme et du citoyen repose la liberté de la presse ?",
+                    "explanation": "L'article 11, qui fait de la « libre communication des pensées et des opinions » un principe fondamental.",
+                    "page_start": 27,
+                    "page_end": 27
+                },
+                {
+                    "id": "l26_p3_20",
+                    "question": "Que peuvent faire les journalistes en France ?",
+                    "explanation": "Ils peuvent informer librement le public sur ce qu'il se passe dans le pays et dans le monde, exprimer leur opinion sur les événements et diffuser des informations, y compris sur des institutions, des personnalités ou des croyances religieuses.",
+                    "page_start": 27,
+                    "page_end": 27
+                },
+                {
+                    "id": "l26_p3_21",
+                    "question": "Quelles sont les limites de la liberté de la presse ?",
+                    "explanation": "Les journalistes ne peuvent pas publier des propos diffamatoires, inciter à commettre des crimes ou des délits, ou contester des crimes contre l'humanité. Dans ces cas, ils s'exposent à des poursuites judiciaires.",
+                    "page_start": 27,
+                    "page_end": 27
+                },
+                {
+                    "id": "l26_p3_22",
+                    "question": "Avez-vous le droit de tout dire, de tout exprimer publiquement ?",
+                    "explanation": "La liberté d'expression est un droit fondamental. Cependant, elle a des limites, pour respecter les droits des autres. Il est ainsi interdit de diffuser des injures, des propos diffamatoires, des provocations à la haine, ou de faire l'apologie de crimes contre l'humanité.",
+                    "page_start": 27,
+                    "page_end": 27
+                }
+            ]
+        },
+        "partie_3.I.A.4": {
+            "keywords": [
+                "liberté d'aller et venir",
+                "liberté de circulation",
+                "autorisation de sortie du territoire",
+                "espace Schengen",
+                "frontières intérieures",
+                "visas",
+                "état d'urgence",
+                "titre de séjour"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_23",
+                    "question": "Comment appelle-t-on aussi la liberté d'aller et venir ?",
+                    "explanation": "La liberté de circulation. Tout citoyen est libre de circuler sur le territoire français et dans l'Union européenne, et d'entrer et sortir du territoire librement.",
+                    "page_start": 27,
+                    "page_end": 27
+                },
+                {
+                    "id": "l26_p3_24",
+                    "question": "Les déplacements des citoyens français sur le territoire national sont-ils contrôlés ?",
+                    "explanation": "En principe, non : ils ne font l'objet d'aucun contrôle. La circulation y est libre.",
+                    "page_start": 27,
+                    "page_end": 27
+                },
+                {
+                    "id": "l26_p3_25",
+                    "question": "Que doit obtenir un mineur qui voyage sans ses parents ?",
+                    "explanation": "Une autorisation de sortie du territoire.",
+                    "page_start": 27,
+                    "page_end": 27
+                },
+                {
+                    "id": "l26_p3_26",
+                    "question": "Qu'est-ce que l'espace Schengen ?",
+                    "explanation": "Une zone de libre circulation des personnes sans contrôle aux frontières intérieures. Il comprend aujourd'hui 23 États membres de l'Union européenne et 4 États associés (Norvège, Islande, Suisse, Liechtenstein).",
+                    "page_start": 27,
+                    "page_end": 27
+                },
+                {
+                    "id": "l26_p3_27",
+                    "question": "Quelles exceptions à la liberté de circulation peuvent exister ?",
+                    "explanation": "Les prisonniers en sont privés le temps de leur peine ; les étrangers non européens sont limités par les conditions d'entrée fixées par les États, avec les visas ; en cas de « crise exceptionnelle et temporaire », comme un état d'urgence, l'État peut restreindre la liberté d'aller et venir.",
+                    "page_start": 27,
+                    "page_end": 27
+                },
+                {
+                    "id": "l26_p3_28",
+                    "question": "Que doit détenir un étranger non ressortissant de l'Union européenne à l'expiration de son visa ?",
+                    "explanation": "Un titre de séjour, si le visa n'est pas renouvelé.",
+                    "page_start": 27,
+                    "page_end": 27
+                }
+            ]
+        },
+        "partie_3.I.B.1": {
+            "keywords": [
+                "vie privée",
+                "intimité",
+                "secret médical",
+                "droit à l'image",
+                "écoutes téléphoniques",
+                "juge judiciaire",
+                "consentement",
+                "plainte"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_29",
+                    "question": "Qu'implique le droit au respect de la vie privée ?",
+                    "explanation": "Garanti par la Constitution, il implique notamment le respect de l'intimité, du secret médical et du droit à l'image ; des limites aux pratiques de surveillance et d'enquête (comme les écoutes téléphoniques) ; et des règles pour limiter les risques liés aux outils numériques.",
+                    "page_start": 28,
+                    "page_end": 28
+                },
+                {
+                    "id": "l26_p3_30",
+                    "question": "Qui veille au respect du droit à la vie privée ?",
+                    "explanation": "Le juge judiciaire.",
+                    "page_start": 28,
+                    "page_end": 28
+                },
+                {
+                    "id": "l26_p3_31",
+                    "question": "Un médecin peut-il révéler le dossier médical d'une personne ?",
+                    "explanation": "Non, pas sans son consentement : c'est le secret professionnel et médical.",
+                    "page_start": 28,
+                    "page_end": 28
+                },
+                {
+                    "id": "l26_p3_32",
+                    "question": "Peut-on photographier ou filmer une personne sans son autorisation ?",
+                    "explanation": "Non. Il est interdit de photographier, filmer ou enregistrer une personne sans son autorisation, dans un lieu privé ou dans un lieu public où elle peut supposer qu'elle ne sera pas observée ou écoutée.",
+                    "page_start": 28,
+                    "page_end": 28
+                },
+                {
+                    "id": "l26_p3_33",
+                    "question": "Je suis victime d'une violation de mon droit à la vie privée, que puis-je faire ?",
+                    "explanation": "Vous pouvez déposer une plainte auprès des forces de sécurité intérieure (police nationale ou gendarmerie nationale).",
+                    "page_start": 28,
+                    "page_end": 28
+                }
+            ]
+        },
+        "partie_3.I.B.2": {
+            "keywords": [
+                "dignité humaine",
+                "objet",
+                "préambule de la Constitution de 1946",
+                "Charte des droits fondamentaux",
+                "droit à la vie",
+                "torture",
+                "esclavage",
+                "travail forcé"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_34",
+                    "question": "Qu'implique le droit à la dignité humaine ?",
+                    "explanation": "Qu'une personne ne doit jamais être traitée comme un objet ou un moyen. Ce principe est inscrit dans le préambule de la Constitution de 1946.",
+                    "page_start": 28,
+                    "page_end": 28
+                },
+                {
+                    "id": "l26_p3_35",
+                    "question": "Quels sont les 5 droits essentiels liés au respect de la personne humaine selon la Charte des droits fondamentaux de l'Union européenne ?",
+                    "explanation": "La dignité humaine, le droit à la vie, le droit à l'intégrité de la personne (protection du corps et de l'esprit), l'interdiction de la torture et des traitements inhumains ou dégradants, et l'interdiction de l'esclavage et du travail forcé.",
+                    "page_start": 28,
+                    "page_end": 28
+                },
+                {
+                    "id": "l26_p3_36",
+                    "question": "Travailler pour une entreprise sans être payé est-il une atteinte à la dignité ?",
+                    "explanation": "Oui. Une personne employée par une entreprise et non rémunérée est dans une situation d'atteinte à la dignité.",
+                    "page_start": 28,
+                    "page_end": 28
+                }
+            ]
+        },
+        "partie_3.I.B.3": {
+            "keywords": [
+                "disposer de son corps",
+                "excision",
+                "vaccination",
+                "contraception",
+                "avortement",
+                "IVG",
+                "8 mars 2024",
+                "procréation médicalement assistée",
+                "PMA",
+                "gestation pour autrui",
+                "GPA"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_37",
+                    "question": "Que signifie le droit à disposer de son corps ?",
+                    "explanation": "Toute personne est libre de faire elle-même ses propres choix concernant son corps, notamment sur le plan médical, dans le respect de son intégrité et de sa dignité.",
+                    "page_start": 29,
+                    "page_end": 29
+                },
+                {
+                    "id": "l26_p3_38",
+                    "question": "Quelles atteintes au corps sont interdites ?",
+                    "explanation": "Toute atteinte est interdite : viol, mutilation, stérilisation forcée, excision… Ces actes violent le droit à disposer de son corps et sont sanctionnés par le juge.",
+                    "page_start": 29,
+                    "page_end": 29
+                },
+                {
+                    "id": "l26_p3_39",
+                    "question": "La vaccination est-elle obligatoire ?",
+                    "explanation": "Elle est obligatoire pour les enfants. En revanche, toute personne est libre de refuser un traitement ou un acte médical.",
+                    "page_start": 29,
+                    "page_end": 29
+                },
+                {
+                    "id": "l26_p3_40",
+                    "question": "Les mineurs ont-ils droit à la contraception ?",
+                    "explanation": "Oui. Le droit à la contraception, c'est-à-dire pouvoir choisir de ne pas devenir parent en évitant une grossesse, est garanti, y compris pour les mineurs.",
+                    "page_start": 29,
+                    "page_end": 29
+                },
+                {
+                    "id": "l26_p3_41",
+                    "question": "Depuis quand la liberté de recourir à l'avortement est-elle garantie par la Constitution ?",
+                    "explanation": "Depuis le 8 mars 2024. Une femme enceinte, même mineure, peut demander l'arrêt de sa grossesse par une interruption volontaire de grossesse (IVG), dans les conditions fixées par la loi.",
+                    "page_start": 29,
+                    "page_end": 29
+                },
+                {
+                    "id": "l26_p3_42",
+                    "question": "Qui peut recourir à la procréation médicalement assistée (PMA) ?",
+                    "explanation": "Toutes les femmes, depuis la loi bioéthique du 2 août 2021 : les couples hétérosexuels, les couples lesbiens et les femmes seules.",
+                    "page_start": 29,
+                    "page_end": 29
+                },
+                {
+                    "id": "l26_p3_43",
+                    "question": "La gestation pour autrui (GPA) est-elle autorisée en France ?",
+                    "explanation": "Non. Le recours à la GPA, où une autre femme porte un enfant pour un couple, n'est pas autorisé et est un délit.",
+                    "page_start": 29,
+                    "page_end": 29
+                }
+            ]
+        },
+        "partie_3.I.C.1": {
+            "keywords": [
+                "arrestation",
+                "arbitraire",
+                "privation de liberté",
+                "police",
+                "gendarmerie",
+                "garde à vue",
+                "garder le silence",
+                "avocat"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_44",
+                    "question": "Contre quoi le droit à la sûreté protège-t-il ?",
+                    "explanation": "Contre toute arrestation, détention ou sanction arbitraire. Personne ne peut être arrêté ou enfermé sans raison légale ou sans que les procédures prévues par la loi soient respectées. Toute privation de liberté est contrôlée par un juge.",
+                    "page_start": 29,
+                    "page_end": 29
+                },
+                {
+                    "id": "l26_p3_45",
+                    "question": "Quelles sont les missions de la police et de la gendarmerie ?",
+                    "explanation": "Le maintien de l'ordre et la sécurité publique, les enquêtes judiciaires, la prévention et l'assistance. Sous le contrôle du juge, elles peuvent arrêter, détenir, interroger et fouiller des personnes.",
+                    "page_start": 29,
+                    "page_end": 29
+                },
+                {
+                    "id": "l26_p3_46",
+                    "question": "Quels sont les droits d'une personne arrêtée ou placée en garde à vue ?",
+                    "explanation": "Elle est informée des motifs de son arrestation et de ses droits, notamment le droit de garder le silence, d'être assistée par un avocat et de prévenir un proche.",
+                    "page_start": 29,
+                    "page_end": 29
+                }
+            ]
+        },
+        "partie_3.I.C.2": {
+            "keywords": [
+                "procès équitable",
+                "impartiaux",
+                "présomption d'innocence",
+                "aide juridictionnelle",
+                "Défenseur des droits",
+                "maisons de justice et du droit",
+                "CDAD"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_47",
+                    "question": "Que garantit le droit à un procès équitable ?",
+                    "explanation": "Un procès conduit par des juges indépendants et impartiaux. Toute personne a le droit d'être entendue, de se défendre, d'être assistée par un avocat et d'être traitée de manière égale.",
+                    "page_start": 30,
+                    "page_end": 30
+                },
+                {
+                    "id": "l26_p3_48",
+                    "question": "Qu'est-ce que la présomption d'innocence ?",
+                    "explanation": "Une personne est présumée innocente tant qu'aucune condamnation définitive n'a été prononcée.",
+                    "page_start": 30,
+                    "page_end": 30
+                },
+                {
+                    "id": "l26_p3_49",
+                    "question": "Comment les peines doivent-elles être fixées ?",
+                    "explanation": "Elles doivent être prévues par la loi et proportionnées aux faits reprochés.",
+                    "page_start": 30,
+                    "page_end": 30
+                },
+                {
+                    "id": "l26_p3_50",
+                    "question": "Qu'est-ce que l'aide juridictionnelle ?",
+                    "explanation": "Une aide financière de l'État pour les personnes ayant peu de moyens qui ont besoin d'être accompagnées par un avocat lors d'un procès devant un tribunal français.",
+                    "page_start": 30,
+                    "page_end": 30
+                },
+                {
+                    "id": "l26_p3_51",
+                    "question": "Qu'est-ce que le Défenseur des droits ?",
+                    "explanation": "Une autorité administrative indépendante, créée en 2011, qui intervient en cas de litige avec une administration, de discrimination ou d'atteinte aux droits. Il défend notamment les droits des usagers des services publics ; on peut être reçu par un délégué dans des structures locales.",
+                    "page_start": 30,
+                    "page_end": 30
+                },
+                {
+                    "id": "l26_p3_52",
+                    "question": "Quel est le rôle des maisons de justice et du droit ?",
+                    "explanation": "Elles orientent et conseillent les personnes dans leurs démarches juridiques, avec des permanences gratuites tenues par des associations spécialisées, sous la coordination des conseils départementaux d'accès au droit (CDAD).",
+                    "page_start": 30,
+                    "page_end": 30
+                }
+            ]
+        },
+        "partie_3.I.D.1": {
+            "keywords": [
+                "droit de vote",
+                "se porter candidat",
+                "démocratie représentative"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_53",
+                    "question": "Que constituent le droit de vote et le droit de se porter candidat aux élections ?",
+                    "explanation": "Les fondements de la démocratie représentative.",
+                    "page_start": 30,
+                    "page_end": 30
+                }
+            ]
+        },
+        "partie_3.I.D.2": {
+            "keywords": [
+                "se rassembler",
+                "pacifiquement",
+                "trouble à l'ordre public",
+                "préfet"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_54",
+                    "question": "Qu'est-ce que la liberté de réunion ?",
+                    "explanation": "La liberté de se rassembler pacifiquement pour exprimer des opinions, débattre ou défendre des intérêts communs. C'est une liberté importante pour le fonctionnement de la démocratie.",
+                    "page_start": 30,
+                    "page_end": 30
+                },
+                {
+                    "id": "l26_p3_55",
+                    "question": "Qui peut restreindre la liberté de réunion, et dans quel cas ?",
+                    "explanation": "L'autorité administrative (maire, préfet…), s'il existe un risque de trouble à l'ordre public, par exemple de violences ou d'émeutes. Elle le fait sous le contrôle du juge.",
+                    "page_start": 30,
+                    "page_end": 30
+                }
+            ]
+        },
+        "partie_3.I.D.3": {
+            "keywords": [
+                "manifester",
+                "expression collective",
+                "déclarée",
+                "parcours",
+                "organisateurs"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_56",
+                    "question": "La liberté de manifester est-elle reconnue en France ?",
+                    "explanation": "Oui. Manifester est un moyen d'expression collective traditionnel ; reconnue comme une liberté fondamentale dans la Déclaration des droits de l'homme et du citoyen, la manifestation est inscrite dans le droit français.",
+                    "page_start": 31,
+                    "page_end": 31
+                },
+                {
+                    "id": "l26_p3_57",
+                    "question": "Que faut-il faire avant d'organiser une manifestation ?",
+                    "explanation": "La déclarer auprès de l'administration, pour éviter les troubles à l'ordre public. Cette déclaration préalable précise notamment le parcours et identifie les organisateurs.",
+                    "page_start": 31,
+                    "page_end": 31
+                }
+            ]
+        },
+        "partie_3.I.D.4": {
+            "keywords": [
+                "loi du 1er juillet 1901",
+                "association",
+                "dissoute",
+                "principes républicains"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_58",
+                    "question": "Quelle loi reconnaît le droit de créer ou de rejoindre une association ?",
+                    "explanation": "La loi du 1er juillet 1901.",
+                    "page_start": 31,
+                    "page_end": 31
+                },
+                {
+                    "id": "l26_p3_59",
+                    "question": "Une association peut-elle être dissoute ?",
+                    "explanation": "Oui. Les associations doivent respecter les lois de la République : une association qui ne respecte pas les principes républicains peut être dissoute par l'État.",
+                    "page_start": 31,
+                    "page_end": 31
+                }
+            ]
+        },
+        "partie_3.I.E": {
+            "keywords": [
+                "environnement équilibré",
+                "santé",
+                "Charte de l'environnement"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_60",
+                    "question": "Quel droit environnemental chacun a-t-il ?",
+                    "explanation": "Le droit de vivre dans un environnement équilibré et respectueux de la santé, reconnu par la Charte de l'environnement de 2004, intégrée dans la Constitution de 1958.",
+                    "page_start": 31,
+                    "page_end": 31
+                }
+            ]
+        },
+        "partie_3.II": {
+            "keywords": ["devoirs", "cohésion sociale", "respect des lois"],
+            "questions": [
+                {
+                    "id": "l26_p3_61",
+                    "question": "À quoi servent les devoirs des citoyens ?",
+                    "explanation": "Ils accompagnent les droits fondamentaux et visent à garantir la cohésion sociale, le respect des lois et le bon fonctionnement de la démocratie. Ils découlent de la Constitution, des lois et des principes républicains.",
+                    "page_start": 32,
+                    "page_end": 32
+                }
+            ]
+        },
+        "partie_3.II.A.1": {
+            "keywords": [
+                "respecter les lois",
+                "juge judiciaire",
+                "contraventions",
+                "tribunal de police",
+                "délits",
+                "3 750 euros",
+                "tribunal correctionnel",
+                "crimes",
+                "réclusion criminelle",
+                "cour d'assises",
+                "cour criminelle"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_62",
+                    "question": "Qui doit respecter les lois en France ?",
+                    "explanation": "Toute personne vivant en France a l'obligation de respecter les lois en vigueur, qui garantissent l'ordre public et la sécurité de tous.",
+                    "page_start": 32,
+                    "page_end": 32
+                },
+                {
+                    "id": "l26_p3_63",
+                    "question": "Qui veille à la bonne application des lois ?",
+                    "explanation": "Le juge judiciaire. Il peut prononcer les sanctions prévues par la loi si elle n'est pas respectée.",
+                    "page_start": 32,
+                    "page_end": 32
+                },
+                {
+                    "id": "l26_p3_64",
+                    "question": "Quelles sont les trois catégories d'infractions ?",
+                    "explanation": "Selon leur gravité : les contraventions (les moins graves), les délits (intermédiaires) et les crimes (les plus graves).",
+                    "page_start": 32,
+                    "page_end": 33
+                },
+                {
+                    "id": "l26_p3_65",
+                    "question": "Qu'est-ce qu'une contravention, et qui la juge ?",
+                    "explanation": "L'infraction la moins grave, par exemple un excès de vitesse ou le tapage nocturne. Elle ne peut pas donner lieu à une peine de prison, mais elle est sanctionnée par une amende que la personne doit payer. Les auteurs de contraventions sont jugés par le tribunal de police.",
+                    "page_start": 32,
+                    "page_end": 32
+                },
+                {
+                    "id": "l26_p3_66",
+                    "question": "Qu'est-ce qu'un délit, et comment est-il sanctionné ?",
+                    "explanation": "Un fait plus grave qu'une contravention : vol, fraude fiscale, abus de biens sociaux, harcèlement moral, agression sexuelle, homicide involontaire… Il est sanctionné par une amende égale ou supérieure à 3 750 euros et une peine d'emprisonnement pouvant aller jusqu'à 10 ans. Les auteurs de délit sont jugés par le tribunal correctionnel.",
+                    "page_start": 32,
+                    "page_end": 32
+                },
+                {
+                    "id": "l26_p3_67",
+                    "question": "Qu'est-ce qu'un crime, et comment est-il sanctionné ?",
+                    "explanation": "L'infraction la plus grave : braquage, viol, assassinat, meurtre, terrorisme… Il est sanctionné par une peine de réclusion criminelle pouvant aller jusqu'à la perpétuité (prison à vie). Les auteurs de crimes sont jugés par la cour d'assises ou la cour criminelle.",
+                    "page_start": 33,
+                    "page_end": 33
+                },
+                {
+                    "id": "l26_p3_68",
+                    "question": "Une condamnation grave peut-elle faire perdre le droit de vote ?",
+                    "explanation": "Oui. Certaines condamnations graves (par exemple pour viols ou agressions sexuelles) peuvent entraîner la privation des droits civiques et politiques : pendant plusieurs années, la personne condamnée ne peut plus voter ni se présenter à des élections.",
+                    "page_start": 33,
+                    "page_end": 33
+                }
+            ]
+        },
+        "partie_3.II.A.2": {
+            "keywords": [
+                "respect des institutions",
+                "agents publics",
+                "élus locaux",
+                "mission de service public",
+                "enseignants",
+                "article 433-5",
+                "outrage",
+                "dépositaire de l'autorité publique",
+                "refus d'obéir",
+                "drapeau tricolore",
+                "hymne national",
+                "décisions de justice"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_69",
+                    "question": "Que signifie respecter les institutions françaises ?",
+                    "explanation": "Reconnaître l'autorité de l'État, des collectivités territoriales et de la justice, fondements de l'organisation républicaine. Cela implique de respecter les agents publics, les élus locaux et les juges dans leurs fonctions.",
+                    "page_start": 33,
+                    "page_end": 33
+                },
+                {
+                    "id": "l26_p3_70",
+                    "question": "Que prévoit le Code pénal en cas d'atteinte à une personne chargée d'une mission de service public ?",
+                    "explanation": "Des sanctions aggravées, par exemple pour une atteinte aux agents des forces de l'ordre, aux juges ou aux enseignants.",
+                    "page_start": 33,
+                    "page_end": 33
+                },
+                {
+                    "id": "l26_p3_71",
+                    "question": "Que sanctionne l'article 433-5 du Code pénal ?",
+                    "explanation": "L'outrage commis envers une personne chargée d'une mission de service public. Les peines sont renforcées lorsqu'il vise une personne dépositaire de l'autorité publique, comme un policier, un magistrat ou un élu.",
+                    "page_start": 33,
+                    "page_end": 33
+                },
+                {
+                    "id": "l26_p3_72",
+                    "question": "Refuser d'obéir à un ordre d'un policier ou d'un gendarme est-il puni ?",
+                    "explanation": "Oui, c'est un délit qui expose son auteur à une sanction pénale.",
+                    "page_start": 33,
+                    "page_end": 33
+                },
+                {
+                    "id": "l26_p3_73",
+                    "question": "L'outrage au drapeau tricolore ou à l'hymne national est-il puni ?",
+                    "explanation": "Oui. Pour protéger les symboles de la République, le Code pénal sanctionne l'outrage au drapeau tricolore ou à l'hymne national, notamment lorsqu'il est commis lors d'une manifestation publique.",
+                    "page_start": 33,
+                    "page_end": 33
+                },
+                {
+                    "id": "l26_p3_74",
+                    "question": "Les décisions de justice doivent-elles être respectées par tous ?",
+                    "explanation": "Oui, conformément au principe de l'État de droit.",
+                    "page_start": 33,
+                    "page_end": 33
+                }
+            ]
+        },
+        "partie_3.II.B": {
+            "keywords": [
+                "Être Français",
+                "valeurs de liberté",
+                "vie quotidienne"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_75",
+                    "question": "Qu'implique le fait d'être Français à l'égard des valeurs de la République ?",
+                    "explanation": "Partager les valeurs de liberté, d'égalité et de fraternité qui fondent la République, et s'engager à les respecter dans la vie quotidienne et en société.",
+                    "page_start": 34,
+                    "page_end": 34
+                }
+            ]
+        },
+        "partie_3.II.C.1": {
+            "keywords": ["vote", "devoir civique", "légitimité"],
+            "questions": [
+                {
+                    "id": "l26_p3_76",
+                    "question": "Le vote est-il obligatoire en France ?",
+                    "explanation": "Non, contrairement à certains pays. Mais c'est un devoir civique important, qui permet d'assurer la légitimité des représentants élus.",
+                    "page_start": 34,
+                    "page_end": 34
+                }
+            ]
+        },
+        "partie_3.II.C.2": {
+            "keywords": ["résultats électoraux", "État de droit"],
+            "questions": [
+                {
+                    "id": "l26_p3_77",
+                    "question": "Doit-on respecter les résultats des élections ?",
+                    "explanation": "Oui. Le respect des résultats électoraux est un principe essentiel du fonctionnement démocratique et de l'État de droit. Ils s'imposent à tout citoyen, quelles que soient ses opinions politiques.",
+                    "page_start": 34,
+                    "page_end": 34
+                }
+            ]
+        },
+        "partie_3.II.D": {
+            "keywords": [
+                "services publics",
+                "article 13",
+                "contribution commune",
+                "résidents",
+                "foyer fiscal",
+                "revenus",
+                "impôts",
+                "fausse déclaration"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_78",
+                    "question": "Quel article de la Déclaration des droits de l'homme et du citoyen fonde le devoir de financer les services publics ?",
+                    "explanation": "L'article 13 : « pour l'entretien de la force publique et pour les dépenses d'administration, une contribution commune est indispensable. »",
+                    "page_start": 34,
+                    "page_end": 34
+                },
+                {
+                    "id": "l26_p3_79",
+                    "question": "Qui doit contribuer au financement des services publics ?",
+                    "explanation": "Tous les résidents, et pas uniquement les Français, selon leurs moyens. Cela finance par exemple les transports, les équipements collectifs, l'éducation, la santé et la sécurité.",
+                    "page_start": 34,
+                    "page_end": 34
+                },
+                {
+                    "id": "l26_p3_80",
+                    "question": "Qui doit déclarer ses revenus chaque année ?",
+                    "explanation": "Toute personne majeure résidant en France et qui n'est plus rattachée au foyer fiscal de ses parents. Elle doit déclarer l'intégralité de ses revenus et payer ses impôts.",
+                    "page_start": 34,
+                    "page_end": 34
+                },
+                {
+                    "id": "l26_p3_81",
+                    "question": "Une fausse déclaration à l'administration française peut-elle être sanctionnée ?",
+                    "explanation": "Oui, elle peut être sanctionnée.",
+                    "page_start": 34,
+                    "page_end": 34
+                }
+            ]
+        },
+        "partie_3.II.E": {
+            "keywords": [
+                "défense nationale",
+                "armée de métier",
+                "dissuasion nucléaire",
+                "recenser",
+                "JDC",
+                "service militaire",
+                "service militaire volontaire",
+                "réserve citoyenne"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_82",
+                    "question": "Sur quoi repose la défense nationale ?",
+                    "explanation": "En premier lieu sur une armée de métier et une stratégie de dissuasion nucléaire.",
+                    "page_start": 35,
+                    "page_end": 35
+                },
+                {
+                    "id": "l26_p3_83",
+                    "question": "À partir de quel âge les Français doivent-ils se faire recenser, et pourquoi ?",
+                    "explanation": "Dès 16 ans, à la mairie, pour participer à la « Journée Défense et Citoyenneté ».",
+                    "page_start": 35,
+                    "page_end": 35
+                },
+                {
+                    "id": "l26_p3_84",
+                    "question": "Le service militaire est-il encore obligatoire en France ?",
+                    "explanation": "Non, depuis 1997. Les jeunes citoyens participent à une Journée sur la Défense et la Citoyenneté (JDC), qui les sensibilise à leurs responsabilités en matière de sécurité nationale et leur fait découvrir les missions des forces armées en temps de paix et en temps de guerre.",
+                    "page_start": 35,
+                    "page_end": 35
+                },
+                {
+                    "id": "l26_p3_85",
+                    "question": "Qu'est-ce que le service militaire volontaire (SMV) ?",
+                    "explanation": "Un service de 8 mois mis en place depuis le 1er janvier 2026 pour les jeunes de 18 à 25 ans, français ou étrangers, exclus du marché de l'emploi. Il leur apporte une formation et affirme les valeurs de la République, pour renforcer la cohésion nationale et créer une culture de l'engagement.",
+                    "page_start": 35,
+                    "page_end": 35
+                },
+                {
+                    "id": "l26_p3_86",
+                    "question": "Comment des volontaires peuvent-ils s'investir au service de l'intérêt général ?",
+                    "explanation": "Par plusieurs dispositifs de réserves : réserve militaire, réserve de la police, réserve citoyenne, réserve sanitaire…",
+                    "page_start": 35,
+                    "page_end": 35
+                },
+                {
+                    "id": "l26_p3_87",
+                    "question": "Un citoyen peut-il être appelé à défendre le pays ?",
+                    "explanation": "Oui, en cas de crise ou de guerre, tout citoyen peut être appelé à participer à la défense du pays.",
+                    "page_start": 35,
+                    "page_end": 35
+                }
+            ]
+        },
+        "partie_3.II.F": {
+            "keywords": [
+                "Charte de l'environnement",
+                "article 2",
+                "préservation",
+                "générations futures"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_88",
+                    "question": "Que dit l'article 2 de la Charte de l'environnement ?",
+                    "explanation": "« Toute personne a le devoir de prendre part à la préservation et à l'amélioration de l'environnement. » Depuis 2004, la Charte impose à chacun de contribuer à la protection de l'environnement.",
+                    "page_start": 35,
+                    "page_end": 35
+                },
+                {
+                    "id": "l26_p3_89",
+                    "question": "À quelles valeurs républicaines se rattache la protection de l'environnement ?",
+                    "explanation": "À l'égalité, pour que chacun ait accès à un environnement sain, et à la fraternité, pour les générations futures et le bien commun.",
+                    "page_start": 35,
+                    "page_end": 35
+                }
+            ]
+        },
+        "partie_3.II.G.1": {
+            "keywords": [
+                "scolarité",
+                "3 à 16 ans",
+                "rentrée scolaire",
+                "poursuites judiciaires"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_90",
+                    "question": "De quel âge à quel âge la scolarité est-elle obligatoire ?",
+                    "explanation": "De 3 à 16 ans. Les parents doivent scolariser leur enfant à compter de la rentrée scolaire de l'année civile où il atteint ses 3 ans.",
+                    "page_start": 36,
+                    "page_end": 36
+                },
+                {
+                    "id": "l26_p3_91",
+                    "question": "Que risquent les parents qui ne scolarisent pas leur enfant ?",
+                    "explanation": "Des poursuites judiciaires.",
+                    "page_start": 36,
+                    "page_end": 36
+                }
+            ]
+        },
+        "partie_3.II.G.2": {
+            "keywords": [
+                "transmission des valeurs",
+                "laïcité",
+                "éducation familiale",
+                "parents",
+                "langue française",
+                "loi CIAI"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_92",
+                    "question": "Quelles valeurs de la République faut-il transmettre aux enfants ?",
+                    "explanation": "Notamment la liberté, l'égalité, la fraternité et le principe de laïcité.",
+                    "page_start": 36,
+                    "page_end": 36
+                },
+                {
+                    "id": "l26_p3_93",
+                    "question": "La transmission des valeurs républicaines est-elle seulement le rôle de l'école ?",
+                    "explanation": "Non, elle doit aussi se faire par l'éducation familiale. Les parents ont un rôle majeur : ils sont les premiers acteurs de l'éducation de leurs enfants.",
+                    "page_start": 36,
+                    "page_end": 36
+                },
+                {
+                    "id": "l26_p3_94",
+                    "question": "À quoi doivent s'engager les parents étrangers en France ?",
+                    "explanation": "À assurer à leur enfant une éducation respectueuse des valeurs et des principes de la République, et à l'accompagner dans son intégration, notamment par l'acquisition de la langue française (article 20 de la loi CIAI du 26 janvier 2024).",
+                    "page_start": 36,
+                    "page_end": 36
+                }
+            ]
+        },
+        "partie_3.II.H": {
+            "keywords": [
+                "fraternité",
+                "assistance à personne en danger",
+                "porter secours",
+                "délit",
+                "entraide",
+                "vie associative",
+                "liens sociaux"
+            ],
+            "questions": [
+                {
+                    "id": "l26_p3_95",
+                    "question": "Sur quelle valeur républicaine repose le devoir d'aider les autres ?",
+                    "explanation": "Sur la fraternité.",
+                    "page_start": 36,
+                    "page_end": 36
+                },
+                {
+                    "id": "l26_p3_96",
+                    "question": "Qu'est-ce que l'obligation d'assistance à personne en danger ?",
+                    "explanation": "Elle impose à toute personne de porter secours à autrui, dans la mesure où elle peut le faire sans mettre sa propre vie en péril. La non-assistance à personne en danger est un délit puni par la loi.",
+                    "page_start": 36,
+                    "page_end": 36
+                },
+                {
+                    "id": "l26_p3_97",
+                    "question": "Je suis témoin d'un accident grave, dois-je prévenir les secours ?",
+                    "explanation": "Oui, c'est le devoir d'assistance à personne en danger. Se soustraire à ce devoir constitue un manquement et donc un délit.",
+                    "page_start": 36,
+                    "page_end": 36
+                },
+                {
+                    "id": "l26_p3_98",
+                    "question": "Pourquoi l'entraide est-elle importante ?",
+                    "explanation": "Au-delà des obligations légales, l'entraide, par des initiatives individuelles ou dans la vie associative, améliore le vivre ensemble en renforçant les liens sociaux.",
+                    "page_start": 36,
+                    "page_end": 36
+                }
+            ]
+        }
+    }
+}
