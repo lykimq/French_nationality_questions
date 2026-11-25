@@ -1,0 +1,62 @@
+{
+    "l26_p2_8": {
+        "figure": "institutions",
+        "focus": ["legislative", "executive", "judicial"]
+    },
+    "l26_p2_9": { "figure": "institutions", "focus": ["deputies", "senate"] },
+    "l26_p2_10": {
+        "figure": "institutions",
+        "focus": ["primeMinister", "ministers"]
+    },
+    "l26_p2_11": { "figure": "institutions", "focus": ["judicial"] },
+    "l26_p2_14": { "figure": "institutions", "focus": ["president"] },
+    "l26_p2_15": {
+        "figure": "institutions",
+        "focus": ["president", "citizens"]
+    },
+    "l26_p2_16": {
+        "figure": "institutions",
+        "focus": ["president", "ministers"]
+    },
+    "l26_p2_17": { "figure": "institutions", "focus": ["primeMinister"] },
+    "l26_p2_18": { "figure": "institutions", "focus": ["legislative"] },
+    "l26_p2_19": {
+        "figure": "institutions",
+        "focus": ["deputies", "citizens"]
+    },
+    "l26_p2_20": { "figure": "institutions", "focus": ["senate"] },
+    "l26_p2_22": { "figure": "institutions", "focus": ["judicial"] },
+    "l26_p2_23": { "figure": "institutions", "focus": ["judicial"] },
+    "l26_p2_24": {
+        "figure": "institutions",
+        "focus": ["constitutionalCouncil"]
+    },
+    "l26_p2_38": { "figure": "institutions", "focus": ["senate"] },
+    "l26_p2_39": {
+        "figure": "institutions",
+        "focus": ["president", "primeMinister"]
+    },
+    "l26_p2_40": { "figure": "institutions", "focus": ["citizens"] },
+    "l26_p2_41": { "figure": "territorialLevels", "focus": ["state"] },
+    "l26_p2_42": {
+        "figure": "territorialLevels",
+        "focus": ["regions", "departments", "communes", "overseas"]
+    },
+    "l26_p2_43": { "figure": "territorialLevels", "focus": ["state"] },
+    "l26_p2_44": { "figure": "territorialLevels", "focus": ["communes"] },
+    "l26_p2_45": { "figure": "territorialLevels", "focus": ["communes"] },
+    "l26_p2_46": { "figure": "territorialLevels", "focus": ["communes"] },
+    "l26_p2_47": { "figure": "territorialLevels", "focus": ["communes"] },
+    "l26_p2_48": { "figure": "territorialLevels", "focus": ["communes"] },
+    "l26_p2_49": {
+        "figure": "territorialLevels",
+        "focus": ["intercommunalities"]
+    },
+    "l26_p2_50": { "figure": "territorialLevels", "focus": ["departments"] },
+    "l26_p2_51": { "figure": "territorialLevels", "focus": ["departments"] },
+    "l26_p2_52": { "figure": "territorialLevels", "focus": ["departments"] },
+    "l26_p2_53": { "figure": "territorialLevels", "focus": ["departments"] },
+    "l26_p2_54": { "figure": "territorialLevels", "focus": ["regions"] },
+    "l26_p2_55": { "figure": "territorialLevels", "focus": ["regions"] },
+    "l26_p2_56": { "figure": "territorialLevels", "focus": ["regions"] }
+}

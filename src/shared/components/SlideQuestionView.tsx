@@ -309,6 +309,7 @@ const SlideQuestionView: React.FC<SlideQuestionViewProps> = ({
                     >
                         <QuestionCard
                             key={question.id}
+                            questionId={String(question.id)}
                             number={currentIndex + 1}
                             question={question.question}
                             explanation={question.explanation || ""}

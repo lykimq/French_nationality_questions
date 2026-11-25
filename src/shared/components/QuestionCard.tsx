@@ -5,6 +5,7 @@ import ExplanationView from "./ExplanationView";
 import FormattedText from "./FormattedText";
 import SpeakButton from "./SpeakButton";
 import QuestionNumberBadge from "./QuestionNumberBadge";
+import VisualFigure from "./VisualFigure";
 import { Card } from "./ui";
 import { useTheme } from "../contexts/ThemeContext";
 import { useAccent } from "../../theme/AccentContext";
@@ -14,6 +15,7 @@ const QUESTION_SCALE = 1.1;
 const LABEL_SCALE = 0.85;
 
 const QuestionCard: React.FC<QuestionCardProps> = ({
+    questionId,
     number,
     question,
     explanation,
@@ -80,6 +82,7 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
                         />
                     </View>
                     <ExplanationView text={explanationText} />
+                    <VisualFigure questionId={questionId} />
                 </View>
             )}
         </Card>

@@ -31,6 +31,7 @@ export interface SpeechSettings {
 }
 // Question card component props
 export interface QuestionCardProps {
+    readonly questionId: string;
     /** Position of the question in its chapter, as the list shows it. */
     readonly number: number;
     readonly question: string;
