@@ -140,7 +140,7 @@
         {
             "id": "vpi_l_24",
             "question": "Quelles sont les nationalités des personnes de votre entourage ?",
-            "explanation": "- Soulignez la diversité : majorité d’amis français et quelques amis d’autres nationalités.",
+            "explanation": "Décrivez honnêtement votre entourage : « Autour de moi, il y a (des Français : collègues, voisins, amis) et des personnes d'autres origines : (pays). »\nMontrez que vous avez des relations en France, sans exagérer.",
             "image": null
         },
         {
@@ -650,7 +650,7 @@
         {
             "id": "vpi_l_111",
             "question": "Qui a le droit d'accéder aux emplois publics ?",
-            "explanation": "Tous les citoyens français sont égaux devant l'accès à l'emploi public, selon leurs capacités et par voie de concours.",
+            "explanation": "Tous les citoyens français peuvent accéder à tout emploi public selon leurs capacités (livret du citoyen, p. 80). Pour se présenter à un concours de la fonction publique, il faut remplir des conditions d'âge et de diplôme, avoir la nationalité française (ou celle d'un pays de l'Union européenne ou de l'Espace économique européen) et jouir de ses droits civiques. Le recrutement se fait par concours, sauf exceptions (livret du citoyen, p. 72).",
             "image": null
         },
         {
@@ -674,7 +674,7 @@
         {
             "id": "vpi_l_115",
             "question": "Qui décide de l'octroi de la nationalité française ?",
-            "explanation": "C'est le ministre de l'Intérieur qui prend la décision finale d'octroyer ou non la nationalité française après enquête administrative. Depuis le 1er janvier 2026, les critères sont renforcés : niveau de français B2 (au lieu de B1) selon le CECRL, réussite à un examen civique écrit de 40 questions à choix multiples (80% de bonnes réponses requises, soit 32/40), et démonstration d'une stabilité financière et professionnelle en France. L'entretien en préfecture évalue également l'adhésion aux valeurs républicaines.",
+            "explanation": "La naturalisation par décret est accordée par l'administration après l'étude de votre dossier. Elle suppose une bonne maîtrise du français (niveau B2 à l'oral et à l'écrit), un examen civique et un entretien en préfecture, en sous-préfecture ou au consulat, qui évalue votre degré d'assimilation, notamment votre connaissance de l'histoire, de la culture et de la société françaises et votre adhésion aux valeurs de la République (livret du citoyen, p. 3).",
             "image": null
         },
         {
@@ -740,7 +740,7 @@
         {
             "id": "vpi_l_126",
             "question": "Avez-vous mangé des spécialités locales lors de vos voyages en France ?",
-            "explanation": "Oui. Bœuf Bourguignon, Coq au vin, Ratatouille, Quiche Lorraine, Galettes Bretonnes, Steak Tartare, Aligot etc…",
+            "explanation": "Répondez avec ce que vous avez vraiment goûté : « Oui, j'ai goûté (spécialité) à (ville ou région). »\nExemples de spécialités régionales : bœuf bourguignon (Bourgogne), coq au vin, ratatouille (Provence), quiche lorraine (Lorraine), galettes bretonnes (Bretagne), aligot (Aubrac). Ne citez que celles que vous connaissez par expérience.",
             "image": null
         },
         {

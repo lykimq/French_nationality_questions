@@ -113,6 +113,16 @@ The five personal questions of these tiers (`vpi_l_1`, `vpi_l_2`, `vpi_l_13`, `v
 - `vpi_l_117` is a long first-person answer that follows the guide's answer to the same question almost word for word (389 of its 415 sequences of 12 words appear in the guide text). It is named by three sources and is the clearest case of the copied text described above.
 - The other three are short templates with a blank to fill in.
 
+## Read of tier C questions
+
+The 319 tier C questions (247 livret, 72 personal) were each read by a model agent against the livret pages they cite; five agents did one batch each. The agents report 247 of 247 livret answers correct, with four wording remarks that need no change (for example the largest forest of France is the Amazon forest in Guyane, as the livret says). For the 72 personal answers they report four problems, all fixed:
+
+- `vpi_l_115` (who decides naturalisation) gave a 40-question exam, an 80 percent threshold and a financial stability rule that the livret does not state, and said the minister of the Interior decides. The answer now follows page 3 of the livret (B2 French, a civic exam, an interview that assesses assimilation).
+- `vpi_l_111` (public jobs) said access is "par voie de concours". It now follows pages 72 and 80: any public job according to capacities, with competitive examinations except in some cases.
+- `vpi_l_126` and `vpi_l_24` stated personal facts as if true for everyone. They are now templates with blanks.
+
+These reads are weak evidence. Each batch report took under 40 seconds for 61 or 62 answers, one agent says it wrote its result file with every verdict set to ok after reading, and the agents did not quote the page lines they relied on. Only the automated check of numbers and names (Table 1) is reproducible. I spot-checked eight livret answers myself and found no error, which does not show the other 239 are right.
+
 ## Changes made after the review
 
 - `vpi_l_1`: the rights listed as advantages of nationality now follow page 25 of the livret (the right to vote, defence and jury service).
@@ -126,7 +136,7 @@ The five personal questions of these tiers (`vpi_l_1`, `vpi_l_2`, `vpi_l_13`, `v
 These steps are proposed and not done:
 
 1. Add the questions about the Prime minister, the ministers, the president of the Sénat and the next elections from a source the maintainer can read (the pages of the government and of the Sénat gave no usable answer).
-2. Read the tier C questions of the livret that testimony sources name (Table 4), then the personal answers that overlap the guide. Check again the none verdicts of the two agents that did not search.
+2. Check again the none verdicts of the two agents that did not search, and have a person read the livret answers next to their pages, starting with the 20 questions of Table 4.
 3. Decide whether the eight very short factual answers that equal a guide sentence need a different wording before the app is shared.
 4. Add the other missing questions (institutions, recent events, daily life and work).
 
