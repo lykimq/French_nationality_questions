@@ -103,11 +103,21 @@ The three tier A questions are the symbols of France (`l26_p1_21`) and the two p
 - 251 source questions have no app question. They cover history and culture, current office holders (who the Prime minister, a minister or the presidents of the Assemblée and the Sénat are, and when the next elections are, plus how those presidents are elected), how institutions work (motion de censure, article 49.3, dissolution), recent events (the 13 November attacks, Samuel Paty, gilets jaunes, the 2024 elections) and daily life and work. The list with each question is in `docs/data_sources/community/gaps.md`. In the testimony sources, Connexion 2026 asks who the Prime minister is, to name a minister and when the next presidential election is. The livret does not give these answers, and they change over time.
 - A near-identical wording can hide a different question ("Qui est le Premier ministre" and "Qui nomme le Premier ministre"), so the verdicts come from a reading, not from the score alone.
 
+## Read of tier A and B questions
+
+The 13 livret questions of tiers A and B were read next to the livret page they cite (pages 6, 8, 16, 22, 25, 43, 49, 57 and 80). Each answer agrees with its page on every fact: the motto, the six symbols, 14 July (1789, 1790, official since 1880), the anthem (1792, Rouget de Lisle), the flag (1794, except 1814 to 1830), the election of the President (direct, five years, renewable once), the 27 member states, the rights and duties specific to French citizens, the 5,500 km of coast and the four seas, and the First World War (July 1914 to 11 November 1918).
+
+The five personal questions of these tiers (`vpi_l_1`, `vpi_l_2`, `vpi_l_13`, `vpi_l_117`, `vpi_l_123`) have no livret page, so they were read only for what they say:
+
+- `vpi_l_1` lists "droits à l'éducation, à la santé et à la sécurité sociale" as advantages of French nationality. Page 25 of the livret says most rights apply to everyone who lives in France whatever their nationality, so this line is misleading as an advantage of nationality.
+- `vpi_l_117` is a long first-person answer that follows the guide's answer to the same question almost word for word (389 of its 415 sequences of 12 words appear in the guide text). It is named by three sources and is the clearest case of the copied text described above.
+- The other three are short templates with a blank to fill in.
+
 ## Next steps
 
 These steps are proposed and not done:
 
-1. Read each tier A and B question (18 questions) and its answer next to the livret page, and compare the personal answers with the guide where they overlap. Check again the none verdicts of the two agents that did not search.
+1. Correct or reword the `vpi_l_1` line above, and decide what to do with `vpi_l_117`. Read the tier C questions of the livret that testimony sources name (list in Table 4), then the personal answers that overlap the guide. Check again the none verdicts of the two agents that did not search.
 2. Decide what to do with the guide text found in the personal questions. The README license is all rights reserved, so the app is private; the text should stay out of anything distributed.
 3. Decide how to add the missing questions. Current office holders need a dated source such as the government and presidency websites, and a rule for when to refresh them.
 4. Show the tier in the app (a badge and a filter) once the numbers above are accepted.
