@@ -99,7 +99,7 @@ The three tier A questions are the symbols of France (`l26_p1_21`) and the two p
 ## Findings
 
 - The livret answers agree with the livret text on every number and name that the check can see.
-- 49 of the 124 personal questions appear word for word in the DriceFocus guide text. Ten answers of 60 characters or more start with the same 60 characters as a passage of the guide, and 13 short answers (such as "Gustave Eiffel.") appear in the guide text. The guide forbids reproduction without written permission.
+- 49 of the 124 personal question texts appear word for word in the DriceFocus guide text. These are short questions that anyone could write; the guide's answers are what it forbids reproducing, and 20 of them were rewritten in new words (see Changes made after the review).
 - 251 source questions have no app question. They cover history and culture, current office holders (who the Prime minister, a minister or the presidents of the Assemblée and the Sénat are, and when the next elections are, plus how those presidents are elected), how institutions work (motion de censure, article 49.3, dissolution), recent events (the 13 November attacks, Samuel Paty, gilets jaunes, the 2024 elections) and daily life and work. The list with each question is in `docs/data_sources/community/gaps.md`. In the testimony sources, Connexion 2026 asks who the Prime minister is, to name a minister and when the next presidential election is. The livret does not give these answers, and they change over time.
 - A near-identical wording can hide a different question ("Qui est le Premier ministre" and "Qui nomme le Premier ministre"), so the verdicts come from a reading, not from the score alone.
 
@@ -118,6 +118,7 @@ The five personal questions of these tiers (`vpi_l_1`, `vpi_l_2`, `vpi_l_13`, `v
 - `vpi_l_1`: the rights listed as advantages of nationality now follow page 25 of the livret (the right to vote, defence and jury service).
 - `vpi_l_117`: the long answer taken from the guide is replaced by a short model answer with blanks to fill in with the candidate's own story.
 - `vpi_l_128` and `vpi_l_129` are new: the President of the Republic and the president of the Assemblée nationale, each with its official source and the date it was read (2026-11-26). The pages for the Prime minister, the ministers and the next elections could not be read (HTTP 403 or no date), so no question was added for them, and the president of the Sénat was left out because the page read gives no election date after the 2026 senatorial elections.
+- 20 more personal answers that shared 8 or more words in a row with the guide were rewritten in new words: 14 first-person templates and short answers about the family, holidays, money and the Eiffel tower (now with blanks to fill in), and six factual answers (the abolition of the death penalty, the Cour de cassation, the abolition of slavery, abortion, compulsory schooling, what changes with nationality). The factual rewrites use facts from the livret pages 25, 29, 36 and 42 where the livret has them. Eight very short factual answers (a name, a place or a number such as "Gustave Eiffel." or "6 ans.") and the three template answers (birth date, nationality, address) still equal a guide sentence and were kept, because a bare fact has no other wording.
 - The app shows a label "Citée par des sources d'entretien" on 20 questions (the tier A and B questions and the others named by a testimony source), and the search has a chip "Citées en entretien" that lists them. Every tier A and B question is also named by a testimony source.
 
 ## Next steps
@@ -126,7 +127,7 @@ These steps are proposed and not done:
 
 1. Add the questions about the Prime minister, the ministers, the president of the Sénat and the next elections from a source the maintainer can read (the pages of the government and of the Sénat gave no usable answer).
 2. Read the tier C questions of the livret that testimony sources name (Table 4), then the personal answers that overlap the guide. Check again the none verdicts of the two agents that did not search.
-3. Rewrite the other personal answers that follow the guide text (49 question texts overlap) before the app is shared with anyone.
+3. Decide whether the eight very short factual answers that equal a guide sentence need a different wording before the app is shared.
 4. Add the other missing questions (institutions, recent events, daily life and work).
 
 ## Reproducing the numbers

@@ -248,7 +248,7 @@
         {
             "id": "vpi_l_42",
             "question": "Quand la peine de mort a-t-elle été abolie en France ?",
-            "explanation": "La peine de mort a été abolie en France le 9 octobre 1981, sous la présidence de François Mitterrand, grâce à la loi portée par Robert Badinter, ministre de la Justice. Cette abolition est une avancée majeure pour les droits de l'homme en France. La dernière exécution avait eu lieu en 1977.",
+            "explanation": "En 1981 : la loi du 9 octobre 1981 abolit la peine de mort. Elle est votée sous la présidence de François Mitterrand, sur proposition de Robert Badinter, alors ministre de la Justice.",
             "image": null
         },
         {
@@ -260,7 +260,7 @@
         {
             "id": "vpi_l_44",
             "question": "Où siège la plus haute juridiction judiciaire en France?",
-            "explanation": "La Cour de cassation, plus haute juridiction de l'ordre judiciaire en France, siège au Palais de Justice de Paris, quai de l'Horloge. Elle vérifie que les lois sont bien appliquées par les tribunaux et les cours d'appel. Elle ne juge pas les faits mais vérifie l'application correcte du droit.",
+            "explanation": "À Paris, au Palais de Justice : c'est le siège de la Cour de cassation, la plus haute juridiction de l'ordre judiciaire. Elle ne rejuge pas les faits : elle vérifie que les tribunaux ont bien appliqué la loi.",
             "image": null
         },
         {
@@ -284,25 +284,25 @@
         {
             "id": "vpi_l_48",
             "question": "Comment Louis XVI (16) a-t-il été jugé ?",
-            "explanation": "Louis XVI a été jugé par la Convention nationale en décembre 1792-janvier 1793. Il a été reconnu coupable de trahison et de complot contre la Révolution française. Accusé de vouloir restaurer l'absolutisme avec l'aide de puissances étrangères, il a été condamné à mort et guillotiné le 21 janvier 1793, place de la Révolution (aujourd'hui place de la Concorde) à Paris.",
+            "explanation": "Renversé le 10 août 1792, Louis XVI est jugé par la Convention nationale, accusé de trahison envers la Révolution. Il est condamné à mort et guillotiné en janvier 1793 sur la place de la Concorde, à Paris.",
             "image": null
         },
         {
             "id": "vpi_l_49",
             "question": "Pourquoi la Terreur a-t-elle eu lieu ?",
-            "explanation": "La Terreur (1793-1794) a été instaurée par le gouvernement révolutionnaire pour éliminer les ennemis supposés de la Révolution et consolider l'autorité du gouvernement. Environ 16 000 à 17 000 personnes ont été exécutées sous l'autorité du Comité de salut public, dirigé par Maximilien Robespierre. La Terreur a pris fin le 27 juillet 1794 (9 thermidor an II) avec l'arrestation et l'exécution de Robespierre.",
+            "explanation": "La Terreur (1793-1794) est le régime mis en place par le gouvernement révolutionnaire, dans un moment de guerre et de fortes tensions, pour frapper les ennemis de la Révolution. Les personnes soupçonnées de trahison sont guillotinées. Robespierre, qui dirige alors le Comité de salut public, est arrêté puis exécuté en juillet 1794, ce qui met fin à la Terreur.",
             "image": null
         },
         {
             "id": "vpi_l_50",
             "question": "Comment Jean Moulin est-il mort ?",
-            "explanation": "Jean Moulin a été arrêté par la Gestapo le 21 juin 1943 à Caluire-et-Cuire, près de Lyon, après une trahison lors d'une réunion du Conseil national de la Résistance. Torturé par Klaus Barbie, chef de la Gestapo à Lyon, il est mort des suites de ses blessures durant son transfert vers l'Allemagne, le 8 juillet 1943, sans avoir révélé d'informations. Il repose au Panthéon depuis 1964.",
+            "explanation": "Jean Moulin est un résistant envoyé par le général de Gaulle pour unifier la Résistance. Il est arrêté par les nazis en juin 1943 à Caluire, près de Lyon. Torturé, il meurt en juillet 1943 pendant son transfert vers l'Allemagne. Ses cendres reposent au Panthéon depuis 1964.",
             "image": null
         },
         {
             "id": "vpi_l_51",
             "question": "Quand l'esclavage a-t-il été aboli en France ?",
-            "explanation": "L'esclavage a été définitivement aboli en France le 27 avril 1848, sous l'impulsion de Victor Schœlcher (1804-1893), ministre de la Marine sous la IIe République. Il y avait eu une première abolition en 1794 pendant la Révolution française, mais Napoléon Bonaparte l'avait rétabli en 1802. La loi Taubira de 2001 reconnaît la traite et l'esclavage comme crimes contre l'humanité.",
+            "explanation": "En 1848, par un décret rédigé par Victor Schœlcher (livret du citoyen, p. 42). Une première abolition avait eu lieu en 1794, mais Napoléon Bonaparte a rétabli l'esclavage en 1802. Depuis la loi Taubira de 2001, la France reconnaît la traite et l'esclavage comme un crime contre l'humanité.",
             "image": null
         },
         {
@@ -326,13 +326,13 @@
         {
             "id": "vpi_l_55",
             "question": "Pourquoi est-elle célèbre ?",
-            "explanation": "- Elle représente le savoir-faire français en ingénierie.\n\n- Elle attire plus de 6 millions de visiteurs par an.\n\n- Elle est un symbole mondial de la France et de Paris.",
+            "explanation": "- Elle a été conçue par l'ingénieur Gustave Eiffel pour l'Exposition universelle de 1889.\n- Elle montre le savoir-faire français en ingénierie.\n- Elle est devenue un symbole connu dans le monde entier de Paris et de la France.",
             "image": null
         },
         {
             "id": "vpi_l_56",
             "question": "Comment est-elle souvent appelée?",
-            "explanation": "La tour Eiffel est souvent appelée La Grande Dame de Fer.",
+            "explanation": "On l'appelle souvent « la Dame de fer » (elle est construite en fer).",
             "image": null
         },
         {
@@ -458,7 +458,7 @@
         {
             "id": "vpi_l_79",
             "question": "L'avortement est-il possible en France ?",
-            "explanation": "Oui, l'IVG (Interruption Volontaire de Grossesse) est légale en France depuis la loi Veil du 17 janvier 1975. Elle est encadrée : délai de 14 semaines de grossesse (16 semaines depuis 2022), prise en charge médicale, et remboursement par la Sécurité sociale. En mars 2024, la France est devenue le premier pays à graver la liberté de recourir à l'IVG dans sa Constitution.",
+            "explanation": "Oui. L'IVG (interruption volontaire de grossesse) est autorisée en France depuis la loi Veil de 1975. Depuis le 8 mars 2024, la liberté d'y recourir est garantie par la Constitution (livret du citoyen, p. 29). La loi l'encadre et la Sécurité sociale la rembourse.",
             "image": null
         },
         {
@@ -524,7 +524,7 @@
         {
             "id": "vpi_l_90",
             "question": "L'instruction des enfants est obligatoire de quel âge à quel âge ?",
-            "explanation": "L'instruction est obligatoire de 3 à 16 ans en France depuis la loi du 26 juillet 2019 \"pour une école de la confiance\". Avant cette loi, l'instruction était obligatoire de 6 à 16 ans. L'école maternelle est donc désormais obligatoire dès 3 ans. Les parents qui ne respectent pas cette obligation risquent jusqu'à 6 mois d'emprisonnement et 7 500 € d'amende.",
+            "explanation": "De 3 à 16 ans (livret du citoyen, p. 36). Cette règle vient de la loi du 26 juillet 2019 « pour une école de la confiance » : avant, l'obligation commençait à 6 ans. Les parents doivent donc scolariser leur enfant dès l'année de ses 3 ans.",
             "image": null
         },
         {
@@ -614,31 +614,31 @@
         {
             "id": "vpi_l_105",
             "question": "Avez-vous des enfants ? Quels sont leurs prénoms et leurs dates de naissance ?",
-            "explanation": "Oui, j’ai (Nombre) enfant(s). Ils s’appellent (Prénoms) et sont nés le (Dates de naissance). (Ou: Non, je n’ai pas d’enfant.)",
+            "explanation": "Répondez avec les informations exactes de votre dossier :\n- Avec enfants : « J'ai (nombre) enfant(s) : (prénom), né(e) le (date). »\n- Sans enfant : « Je n'ai pas d'enfant. »",
             "image": null
         },
         {
             "id": "vpi_l_106",
             "question": "Quelles sont vos activités en famille ?",
-            "explanation": "Nous aimons sortir ensemble, aller au parc, voir des amis, faire des repas en famille, etc.",
+            "explanation": "Citez deux ou trois activités réelles en famille :\n- « Le week-end, nous (parc, balade, repas, visite chez des amis). »",
             "image": null
         },
         {
             "id": "vpi_l_107",
             "question": "Qui s'occupe principalement des enfants ?",
-            "explanation": "Nous nous partageons les responsabilités parentales autant que possible, en nous adaptant à nos horaires professionnels respectifs.",
+            "explanation": "Dites qui fait quoi chez vous :\n- « Nous nous partageons les tâches : (qui accompagne à l'école, qui prépare les repas, qui garde le soir), selon nos horaires de travail. »\n- Sans enfant : « Nous n'avons pas d'enfant. »",
             "image": null
         },
         {
             "id": "vpi_l_108",
             "question": "Comment votre partenaire et vous pensez-vous des décisions importantes pour la famille ?",
-            "explanation": "Nous prenons les décisions importantes ensemble, après avoir discuté de toutes les options et conséquences, pour nous assurer que nous agissons dans le meilleur intérêt de notre famille.",
+            "explanation": "Décrivez la façon dont vous décidez en couple :\n- « Nous en parlons ensemble avant de choisir, par exemple pour (un exemple : les enfants, un déménagement, un achat). »",
             "image": null
         },
         {
             "id": "vpi_l_109",
             "question": "Envoyez-vous de l'argent à votre famille dans votre pays d'origine ?",
-            "explanation": "Oui/NON, j'envoie /ou pas occasionnellement de l'argent pour soutenir ma famille. Cela me permet de rester connecté à eux et de contribuer à leur bien-être.",
+            "explanation": "Répondez simplement et honnêtement, selon votre cas :\n- « Oui, j'aide ma famille à (pays) de temps en temps, pour (raison). »\n- « Non, je n'envoie pas d'argent régulièrement. »\nNe donnez pas de détails financiers que l'on ne vous demande pas.",
             "image": null
         },
         {
@@ -692,7 +692,7 @@
         {
             "id": "vpi_l_118",
             "question": "Que changera pour vous le fait de devenir français ?",
-            "explanation": "Cela me donnera accès aux droits et devoirs des citoyens français, notamment le droit de vote, la protection de l'État, la possibilité de participer pleinement à la vie démocratique, et l'accès à tous les services publics. En contrepartie, je devrai respecter les obligations civiques comme le paiement des impôts, le respect des lois, et la participation à la défense nationale si nécessaire.",
+            "explanation": "Je deviendrai citoyen avec tous les droits qui y sont liés, d'abord le droit de vote. J'aurai aussi les devoirs des citoyens français : respecter les lois, payer mes impôts et, si nécessaire, participer à la défense nationale ou au jury d'assises (livret du citoyen, p. 25).",
             "image": null
         },
         {
@@ -722,19 +722,19 @@
         {
             "id": "vpi_l_123",
             "question": "Avez-vous visité d'autres villes en France ? Lesquelles et qu'avez-vous appris de ces visites ?",
-            "explanation": "Oui, j'ai visité (noms des villes, par exemple : Lyon, Bordeaux, Marseille). Chaque visite m'a permis de découvrir la diversité culturelle et régionale de la France, renforçant mon appréciation pour le pays.",
+            "explanation": "Citez deux ou trois villes ou lieux que vous avez vraiment visités, et une chose précise retenue de chacun :\n- « J'ai visité (ville). J'y ai vu (monument, musée, marché) et j'ai appris que (un fait). »\n- Montrez que vous avez regardé : un plat, un paysage, un événement de l'histoire locale.",
             "image": null
         },
         {
             "id": "vpi_l_124",
             "question": "Vous habitez seul(e) ou en famille ?",
-            "explanation": "J'habite (seul(e) / en famille) à (ville ou région).",
+            "explanation": "Dites où et avec qui vous vivez :\n- « J'habite à (ville), (seul(e) / avec mon conjoint / avec ma famille). »",
             "image": null
         },
         {
             "id": "vpi_l_125",
             "question": "Où passez-vous habituellement vos vacances ?",
-            "explanation": "Nous passons nos vacances soit en explorant différentes régions de France pour découvrir sa beauté et sa diversité, soit en retournant dans notre pays d'origine pour rester connectés à nos racines et revoir notre famille.",
+            "explanation": "Répondez avec ce qui est vrai pour vous :\n- Vacances en France : « Nous partons en (région ou ville de France), parce que (ce qui vous plaît : paysages, histoire, cuisine). »\n- Retour au pays : « Nous allons voir notre famille à (pays) (fréquence). »\n- Les deux : « Une année en France, l'autre dans notre pays d'origine. »",
             "image": null
         },
         {
@@ -746,7 +746,7 @@
         {
             "id": "vpi_l_127",
             "question": "Pratiquez-vous des activités ensemble ?",
-            "explanation": "Oui, nous aimons (activité, par exemple : randonner, cuisiner, visiter des musées) ensemble. Cela nous aide à renforcer notre lien.",
+            "explanation": "Nommez une ou deux activités que vous faites vraiment à deux ou en famille :\n- « Nous aimons (activité : une randonnée, un repas, un musée, le sport). Nous le faisons (fréquence). »",
             "image": null
         },
         {
