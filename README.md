@@ -13,7 +13,7 @@ A modern React Native / Expo mobile application designed to help you prepare for
 
 ### 🛠️ Advanced Tools
 
-- **Search**: One search field that looks in questions and answers, an optional chapter filter, and recent searches (up to 50 results are shown). A full question id such as `l26_p5_63` finds that question; with a chapter selected, only that chapter is searched.
+- **Search**: One search field that looks in questions and answers, an optional chapter filter, a filter for the questions that public sources name as asked at the interview (they also carry a label on the question card), and recent searches (up to 50 results are shown). A full question id such as `l26_p5_63` finds that question; with a chapter selected, only that chapter is searched.
 - **Answers**: Shown as paragraphs and bullet lists; answers that list dates are bullet lists that start with the date.
 - **Figures**: About 170 questions show a diagram under the answer: the institutions, the levels of local government, a timeline of French history, the ages that matter, the symbols of the Republic, the overseas territories, the steps of the European construction and France in lists. The part a question asks about is highlighted, and a tap opens the figure full screen.
 - **Maps**: some questions show a map above the list: France (borders, seas, mountains, rivers, big cities, prefectures), Europe (the six founders, the 27 members, the countries that joined in 1973 and the 2020 exit of the United Kingdom) and the overseas territories (with a Caribbean inset for questions about the Antilles).

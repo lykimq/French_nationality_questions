@@ -13,6 +13,7 @@ import { useQuestionSearch, type SearchResultQuestion } from "../shared/hooks";
 import { openSearchResult } from "../shared/utils/searchNavigation";
 import SearchField from "./components/SearchField";
 import ChapterChips from "./components/ChapterChips";
+import { NAMED_FILTER_ID } from "../shared/utils/questionSources";
 import SearchHistory from "./components/SearchHistory";
 import SearchResultRow from "./components/SearchResultRow";
 
@@ -54,7 +55,7 @@ const SearchScreen = () => {
         );
     };
 
-    const hasQuery = query.trim() !== "";
+    const showResults = query.trim() !== "" || chapterId === NAMED_FILTER_ID;
 
     return (
         <View
@@ -79,7 +80,7 @@ const SearchScreen = () => {
                 onSelect={setChapterId}
             />
 
-            {hasQuery ? (
+            {showResults ? (
                 <FlatList
                     data={results}
                     keyExtractor={(item) => item.id}

@@ -5,6 +5,7 @@ import { FormattedText } from "../../shared/components";
 import type { SearchChapter } from "../../shared/hooks";
 import { getChapterAccent } from "../../theme/chapterAccents";
 import { ON_FILL } from "../../theme/palette";
+import { NAMED_FILTER_ID } from "../../shared/utils/questionSources";
 
 const CHIP_TEXT_SCALE = 0.9;
 const CHIP_MAX_WIDTH = 240;
@@ -24,6 +25,7 @@ const ChapterChips: React.FC<ChapterChipsProps> = ({
     const { theme, themeMode } = useTheme();
     const chips: { id: string | null; title: string }[] = [
         { id: null, title: "Tous" },
+        { id: NAMED_FILTER_ID, title: "Citées en entretien" },
         ...chapters,
     ];
 
@@ -37,13 +39,15 @@ const ChapterChips: React.FC<ChapterChipsProps> = ({
         >
             {chips.map((chip) => {
                 const selected = chip.id === selectedId;
-                const { fill, tint } = chip.id
-                    ? getChapterAccent(chip.id, themeMode)
+                const isChapter =
+                    chip.id !== null && chip.id !== NAMED_FILTER_ID;
+                const { fill, tint } = isChapter
+                    ? getChapterAccent(chip.id as string, themeMode)
                     : {
                           fill: theme.colors.primary,
                           tint: theme.colors.primary,
                       };
-                const selectedText = chip.id
+                const selectedText = isChapter
                     ? ON_FILL
                     : theme.colors.buttonText;
                 const textColor = selected
@@ -68,7 +72,7 @@ const ChapterChips: React.FC<ChapterChipsProps> = ({
                             },
                         ]}
                     >
-                        {chip.id && !selected ? (
+                        {isChapter && !selected ? (
                             <View
                                 style={[styles.dot, { backgroundColor: tint }]}
                             />

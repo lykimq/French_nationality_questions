@@ -10,6 +10,7 @@ import { Card } from "./ui";
 import { useTheme } from "../contexts/ThemeContext";
 import { useAccent } from "../../theme/AccentContext";
 import { QuestionCardProps } from "../../types";
+import { isNamedBySources } from "../utils/questionSources";
 
 const QUESTION_SCALE = 1.1;
 const LABEL_SCALE = 0.85;
@@ -62,6 +63,18 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
                 )}
             </View>
 
+            {questionId !== undefined && isNamedBySources(questionId) && (
+                <View style={styles.namedRow}>
+                    <Ionicons name="megaphone-outline" size={14} color={tint} />
+                    <FormattedText
+                        scale={LABEL_SCALE}
+                        style={{ color: tint, fontWeight: "600" }}
+                    >
+                        Citée par des sources d'entretien
+                    </FormattedText>
+                </View>
+            )}
+
             {isExpanded && explanationText !== "" && (
                 <View
                     style={[
@@ -90,6 +103,12 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
 };
 
 const styles = StyleSheet.create({
+    namedRow: {
+        flexDirection: "row",
+        alignItems: "center",
+        gap: 6,
+        marginTop: 8,
+    },
     card: {
         marginBottom: 12,
     },

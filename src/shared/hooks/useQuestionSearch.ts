@@ -7,6 +7,7 @@ import {
     loadSearchHistory,
     persistSearchHistory,
 } from "../utils/searchHistoryStorage";
+import { isNamedBySources, NAMED_FILTER_ID } from "../utils/questionSources";
 import {
     searchQuestions,
     type SearchFilters,
@@ -50,6 +51,17 @@ export const useQuestionSearch = () => {
     );
 
     const { results, totalCount } = useMemo(() => {
+        if (chapterId === NAMED_FILTER_ID) {
+            const named = (
+                debouncedQuery
+                    ? searchQuestions(catalog, debouncedQuery, {
+                          groups: [],
+                          searchIn: ["both"],
+                      }).results
+                    : catalog.allQuestions
+            ).filter((question) => isNamedBySources(question.id));
+            return { results: named, totalCount: named.length };
+        }
         if (!debouncedQuery) return { results: [], totalCount: 0 };
         const filters: SearchFilters = {
             groups: chapterId ? [chapterId] : [],

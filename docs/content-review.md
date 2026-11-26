@@ -113,14 +113,21 @@ The five personal questions of these tiers (`vpi_l_1`, `vpi_l_2`, `vpi_l_13`, `v
 - `vpi_l_117` is a long first-person answer that follows the guide's answer to the same question almost word for word (389 of its 415 sequences of 12 words appear in the guide text). It is named by three sources and is the clearest case of the copied text described above.
 - The other three are short templates with a blank to fill in.
 
+## Changes made after the review
+
+- `vpi_l_1`: the rights listed as advantages of nationality now follow page 25 of the livret (the right to vote, defence and jury service).
+- `vpi_l_117`: the long answer taken from the guide is replaced by a short model answer with blanks to fill in with the candidate's own story.
+- `vpi_l_128` and `vpi_l_129` are new: the President of the Republic and the president of the Assemblée nationale, each with its official source and the date it was read (2026-11-26). The pages for the Prime minister, the ministers and the next elections could not be read (HTTP 403 or no date), so no question was added for them, and the president of the Sénat was left out because the page read gives no election date after the 2026 senatorial elections.
+- The app shows a label "Citée par des sources d'entretien" on 20 questions (the tier A and B questions and the others named by a testimony source), and the search has a chip "Citées en entretien" that lists them. Every tier A and B question is also named by a testimony source.
+
 ## Next steps
 
 These steps are proposed and not done:
 
-1. Correct or reword the `vpi_l_1` line above, and decide what to do with `vpi_l_117`. Read the tier C questions of the livret that testimony sources name (list in Table 4), then the personal answers that overlap the guide. Check again the none verdicts of the two agents that did not search.
-2. Decide what to do with the guide text found in the personal questions. The README license is all rights reserved, so the app is private; the text should stay out of anything distributed.
-3. Decide how to add the missing questions. Current office holders need a dated source such as the government and presidency websites, and a rule for when to refresh them.
-4. Show the tier in the app (a badge and a filter) once the numbers above are accepted.
+1. Add the questions about the Prime minister, the ministers, the president of the Sénat and the next elections from a source the maintainer can read (the pages of the government and of the Sénat gave no usable answer).
+2. Read the tier C questions of the livret that testimony sources name (Table 4), then the personal answers that overlap the guide. Check again the none verdicts of the two agents that did not search.
+3. Rewrite the other personal answers that follow the guide text (49 question texts overlap) before the app is shared with anyone.
+4. Add the other missing questions (institutions, recent events, daily life and work).
 
 ## Reproducing the numbers
 
