@@ -1,0 +1,2768 @@
+{
+ "l26_an_15": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_an_50": {
+  "sources": [
+   "connexion2026",
+   "guides"
+  ],
+  "testimony": 1,
+  "partial": [],
+  "tier": "B"
+ },
+ "l26_an_58": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_an_62": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p1_1": {
+  "sources": [
+   "connexion2023",
+   "connexion2026"
+  ],
+  "testimony": 2,
+  "partial": [
+   "guides"
+  ],
+  "tier": "B"
+ },
+ "l26_p1_14": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_19": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p1_20": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_21": {
+  "sources": [
+   "connexion2023",
+   "connexion2026",
+   "guides"
+  ],
+  "testimony": 2,
+  "partial": [],
+  "tier": "A"
+ },
+ "l26_p1_22": {
+  "sources": [
+   "connexion2026",
+   "guides"
+  ],
+  "testimony": 1,
+  "partial": [],
+  "tier": "B"
+ },
+ "l26_p1_24": {
+  "sources": [
+   "connexion2026",
+   "guides"
+  ],
+  "testimony": 1,
+  "partial": [],
+  "tier": "B"
+ },
+ "l26_p1_25": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p1_26": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p1_27": {
+  "sources": [
+   "connexion2023",
+   "guides"
+  ],
+  "testimony": 1,
+  "partial": [],
+  "tier": "B"
+ },
+ "l26_p1_28": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p1_29": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_3": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_30": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p1_31": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides",
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_32": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p1_39": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_41": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [
+   "connexion2023",
+   "demarches",
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_43": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "connexion2023",
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_5": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_51": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_52": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p1_55": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p1_56": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_6": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_65": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "demarches",
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_68": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_69": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_7": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides",
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_70": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p1_71": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_8": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p1_9": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_10": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_11": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_12": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_14": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_15": {
+  "sources": [
+   "guides",
+   "thelocal"
+  ],
+  "testimony": 1,
+  "partial": [],
+  "tier": "B"
+ },
+ "l26_p2_16": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_17": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_18": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_19": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_2": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_20": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_22": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_23": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_24": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_25": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_26": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_27": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_28": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_29": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_3": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_33": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_37": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_38": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_39": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_42": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_45": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_46": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_50": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_52": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_53": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_54": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_55": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_57": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_58": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_59": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_61": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_62": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_64": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_65": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_66": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_67": {
+  "sources": [
+   "guides",
+   "thelocal"
+  ],
+  "testimony": 1,
+  "partial": [],
+  "tier": "B"
+ },
+ "l26_p2_69": {
+  "sources": [
+   "thelocal"
+  ],
+  "testimony": 1,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_70": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_71": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_72": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_73": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_74": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_76": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_77": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_78": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_79": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_8": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_80": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_82": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p2_84": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_85": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p2_9": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p3_1": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p3_17": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p3_2": {
+  "sources": [
+   "connexion2026",
+   "guides"
+  ],
+  "testimony": 1,
+  "partial": [],
+  "tier": "B"
+ },
+ "l26_p3_22": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p3_26": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p3_3": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p3_41": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p3_5": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p3_51": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p3_6": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p3_75": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides",
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p3_79": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p3_80": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p3_87": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p3_9": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p3_90": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p3_92": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_10": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_101": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_102": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_103": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_106": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_109": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_110": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_112": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_114": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_115": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_117": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_118": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_120": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_121": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_122": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_123": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_124": {
+  "sources": [
+   "connexion2026",
+   "guides"
+  ],
+  "testimony": 1,
+  "partial": [],
+  "tier": "B"
+ },
+ "l26_p4_125": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_128": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_13": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_131": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_132": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_139": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_14": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_146": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_147": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_148": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_149": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_15": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_150": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [
+   "connexion2026",
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_151": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [
+   "connexion2026",
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_152": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "connexion2026",
+   "guides",
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_153": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [
+   "connexion2026",
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_154": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "connexion2026",
+   "guides",
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_155": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_156": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_158": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_16": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_162": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_163": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_17": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_174": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_175": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_176": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_179": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_18": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_181": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_182": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_183": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_184": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_185": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_188": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_189": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_19": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_190": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_191": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_193": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_194": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_195": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_197": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_20": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_201": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_202": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_206": {
+  "sources": [
+   "guides",
+   "thelocal"
+  ],
+  "testimony": 1,
+  "partial": [],
+  "tier": "B"
+ },
+ "l26_p4_207": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_209": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_21": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_211": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_212": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_213": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_216": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_219": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_22": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "connexion2023",
+   "guides",
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_220": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_223": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_224": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_226": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_227": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_228": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_229": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_23": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_24": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_25": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_26": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_27": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_28": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides",
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_29": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_3": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_30": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_31": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_32": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "connexion2023",
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_33": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_34": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_35": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_36": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_4": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_43": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_44": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_48": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_5": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_50": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_51": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_52": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_54": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_55": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_56": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_57": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_58": {
+  "sources": [
+   "guides",
+   "thelocal"
+  ],
+  "testimony": 1,
+  "partial": [
+   "connexion2023",
+   "connexion2026"
+  ],
+  "tier": "B"
+ },
+ "l26_p4_59": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_6": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_60": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_61": {
+  "sources": [
+   "guides",
+   "thelocal"
+  ],
+  "testimony": 1,
+  "partial": [],
+  "tier": "B"
+ },
+ "l26_p4_63": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_64": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_65": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "connexion2026",
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_69": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_70": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_72": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_73": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_74": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_75": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_76": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_77": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_78": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_79": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_8": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_80": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_81": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_82": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [
+   "thelocal"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_83": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_84": {
+  "sources": [
+   "thelocal"
+  ],
+  "testimony": 1,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_85": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_87": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_88": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_9": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_90": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_91": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_94": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_96": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [
+   "demarches"
+  ],
+  "tier": "C"
+ },
+ "l26_p4_98": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p4_99": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p5_103": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p5_104": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [
+   "demarches"
+  ],
+  "tier": "C"
+ },
+ "l26_p5_119": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p5_34": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "l26_p5_57": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p5_58": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p5_74": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "l26_p5_79": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "vpi_l_1": {
+  "sources": [
+   "connexion2026",
+   "demarches",
+   "guides",
+   "thelocal"
+  ],
+  "testimony": 3,
+  "partial": [],
+  "tier": "A"
+ },
+ "vpi_l_10": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_103": {
+  "sources": [],
+  "testimony": 0,
+  "partial": [
+   "guides"
+  ],
+  "tier": "C"
+ },
+ "vpi_l_105": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_106": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_107": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_108": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_109": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_11": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_110": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_111": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_115": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_117": {
+  "sources": [
+   "connexion2026",
+   "guides",
+   "thelocal"
+  ],
+  "testimony": 2,
+  "partial": [],
+  "tier": "A"
+ },
+ "vpi_l_118": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_119": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_12": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_120": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_122": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_123": {
+  "sources": [
+   "guides",
+   "thelocal"
+  ],
+  "testimony": 1,
+  "partial": [],
+  "tier": "B"
+ },
+ "vpi_l_124": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_125": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_126": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_127": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_13": {
+  "sources": [
+   "connexion2026",
+   "guides"
+  ],
+  "testimony": 1,
+  "partial": [],
+  "tier": "B"
+ },
+ "vpi_l_14": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_15": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_17": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_18": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_19": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_2": {
+  "sources": [
+   "demarches",
+   "guides"
+  ],
+  "testimony": 1,
+  "partial": [],
+  "tier": "B"
+ },
+ "vpi_l_20": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_21": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_22": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_23": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_24": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_25": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_26": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_27": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_28": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_29": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_3": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_30": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_31": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_32": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_33": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_34": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_35": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_36": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_37": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_38": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_39": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_4": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_40": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_41": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_42": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_43": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_44": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_45": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_46": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_47": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_48": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_49": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_5": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_50": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_51": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_52": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_53": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_54": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_55": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_56": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_57": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_58": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_59": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_6": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_7": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_9": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ },
+ "vpi_l_94": {
+  "sources": [
+   "guides"
+  ],
+  "testimony": 0,
+  "partial": [],
+  "tier": "C"
+ }
+}

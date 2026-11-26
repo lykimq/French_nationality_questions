@@ -134,3 +134,6 @@ android/app/.cxx/
 # Sentry properties
 **/sentry.properties
 __pycache__/
+
+# Source questions, reviewed verdicts and gap lists from guides and web pages; only question_sources.json is committed
+docs/data_sources/community/
