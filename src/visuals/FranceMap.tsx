@@ -116,8 +116,14 @@ const FranceMap: React.FC<FigureProps> = ({ focus, expand }) => {
                     </G>
                 ))}
                 <Path
-                    d={FRANCE_MAP.outline}
+                    d={FRANCE_MAP.land}
                     fill={theme.colors.card}
+                    stroke={theme.colors.card}
+                    strokeWidth={BORDER_WIDTH}
+                />
+                <Path
+                    d={FRANCE_MAP.outline + FRANCE_MAP.openOutline}
+                    fill="none"
                     stroke={theme.colors.textMuted}
                     strokeWidth={BORDER_WIDTH}
                 />

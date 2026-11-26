@@ -121,7 +121,7 @@ The shapes are in `src/visuals/geo` and are committed. They are generated becaus
 python3 -I scripts/buildMapData.py <folder with the three geojson files>
 ```
 
-The script projects the coordinates (Lambert conformal conic for France and Europe, equirectangular for the world and the Antilles inset), joins the borders of the metropolitan departments into region borders, and simplifies the lines to keep the files near 200 KB in total. Do not edit the generated files by hand. `react-native-svg` is a native module, so rebuild the app once with `npx expo run:android` after adding it.
+The script projects the coordinates (Lambert conformal conic for France and Europe, equirectangular for the world and the Antilles inset), joins the borders of the metropolitan departments into region borders, and simplifies the lines to keep the files near 200 KB in total. Do not edit the generated files by hand. `react-native-svg` is a native module, so rebuild the app once with `npx expo run:android` after adding it. An older build without the module shows the lists and leaves the maps out (`MapCanvas` checks for the module); it does not crash.
 
 ---
 

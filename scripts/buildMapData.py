@@ -279,14 +279,21 @@ def build_france(countries, departments, rivers):
          "marker": point(view, *_centroid(f)) if a3 in ("AND", "MCO") else None}
         for f in countries if (a3 := f["properties"]["ADM0_A3"]) in FRANCE_NEIGHBORS
     ]
-    outline = "".join(
-        path_d(simplify(c, 0.35), closed=c[0] == c[-1]) for c in chains(outline_edges))
+    outline_chains = chains(outline_edges)
+    closed = [c for c in outline_chains if c[0] == c[-1]]
+    open_chains = [c for c in outline_chains if c[0] != c[-1]]
+    print(f"outline: {len(closed)} closed loops, {len(open_chains)} open chains")
+    outline = "".join(path_d(simplify(c, 0.35), closed=True) for c in closed)
+    open_outline = "".join(path_d(simplify(c, 0.35)) for c in open_chains)
+    france_land = "".join(country_path(f, view, 0.35) for f in metro)
     borders = "".join(path_d(simplify(c, 0.35)) for c in chains(border_edges))
     return {
         "FRANCE_MAP": {
             "width": view.width, "height": view.height,
             "countries": land,
+            "land": france_land,
             "outline": outline,
+            "openOutline": open_outline,
             "regionBorders": borders,
             "rivers": {
                 key: {"name": name, "d": river_path(rivers, names, view, 0.4), "label": point(view, *pos)}
