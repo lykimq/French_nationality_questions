@@ -73,7 +73,7 @@ describe("question groups", () => {
             db.prepare(ORDERED_QUESTIONS_SQL).all() as OrderedQuestionRow[]
         );
 
-        // Counts per chapter of the Q&A files; 124 personal questions.
+        // Counts per chapter of the Q&A files; 126 personal questions.
         expect(groups.map((g) => [g.id, g.questions.length])).toEqual([
             ["avant_propos", 8],
             ["partie_1", 73],
@@ -82,7 +82,7 @@ describe("question groups", () => {
             ["partie_4", 229],
             ["partie_5", 127],
             ["annexes", 69],
-            ["vie_personnelle", 124],
+            ["vie_personnelle", 126],
         ]);
         const sectionPosition = new Map(sections.map((s, i) => [s.id, i]));
         const livretPositions = groups
