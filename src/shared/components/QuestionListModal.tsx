@@ -166,7 +166,7 @@ const QuestionListModal: React.FC<QuestionListModalProps> = ({
                         keyExtractor={(item) => `question-${item.index}`}
                         style={styles.questionList}
                         contentContainerStyle={styles.questionListContent}
-                        getItemLayout={(data, index) => ({
+                        getItemLayout={(_data, index) => ({
                             length: 76,
                             offset: 76 * index,
                             index,

@@ -66,11 +66,3 @@ const applySchema = async (db: SQLite.SQLiteDatabase): Promise<void> => {
         }
     });
 };
-
-/**
- * For testing: reset the singleton so a fresh DB can be opened.
- * Do NOT call in production code.
- */
-export const _resetDatabaseForTesting = (): void => {
-    _db = null;
-};

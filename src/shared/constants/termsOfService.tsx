@@ -1,5 +1,5 @@
 import React from "react";
-import { View, Text, StyleSheet } from "react-native";
+import { View, StyleSheet } from "react-native";
 import { FormattedText } from "../components";
 import type { Theme } from "../../types";
 
@@ -9,7 +9,6 @@ interface TermsOfServiceProps {
 
 export const TermsOfService: React.FC<TermsOfServiceProps> = ({ theme }) => {
     const textColor = theme.colors.text;
-    const primaryColor = theme.colors.primary;
 
     return (
         <View>

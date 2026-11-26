@@ -26,12 +26,7 @@ const AppTabs = () => {
     const { theme } = useTheme();
 
     if (isDataLoading || dataLoadingError) {
-        return (
-            <DataLoadingScreen
-                error={dataLoadingError}
-                isLoading={isDataLoading}
-            />
-        );
+        return <DataLoadingScreen error={dataLoadingError} />;
     }
 
     const renderTabIcon = (icon: IoniconName, color: string) => (

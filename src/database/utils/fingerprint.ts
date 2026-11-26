@@ -28,18 +28,3 @@ export const normalizeQuestionText = (question: string): string => {
         .replace(/\s+/g, " ")        // collapse whitespace
         .trim();
 };
-
-/**
- * Fast djb2-style fingerprint, used only by tests; the seed uses SHA-256
- * through fingerprintQuestions in seed/plan.ts.
- */
-export const computeFingerprintSync = (questionText: string): string => {
-    const normalized = normalizeQuestionText(questionText);
-    let hash = 5381;
-    for (let i = 0; i < normalized.length; i++) {
-        hash = (hash * 33) ^ normalized.charCodeAt(i);
-    }
-    // Convert to unsigned 32-bit, then hex string, prefixed with "sync-"
-    // to make it visually distinct from SHA-256 hashes in debug output.
-    return "sync-" + (hash >>> 0).toString(16).padStart(8, "0");
-};

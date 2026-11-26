@@ -1,4 +1,4 @@
-.PHONY: help setup install android android-fast android-run apk ios web run start dev \
+.PHONY: help setup install android android-fast android-run apk ios run start dev \
        test clean clean-android clean-ios clean-all \
        devices lint format
 
@@ -151,9 +151,6 @@ start-go: ## Start Expo with Expo Go support
 
 ios: ## Build and run on iOS simulator
 	npx expo run:ios
-
-web: ## Start the web version
-	npx expo start --web
 
 # ------------------------------------------------------------------
 # Test

@@ -35,10 +35,6 @@
       "edgeToEdgeEnabled": true,
       "package": "com.lykimq_uyen.naturalisation_france",
       "jsEngine": "hermes"
-    },
-    "web": {
-      "favicon": "./assets/favicon.png",
-      "bundler": "metro"
     }
   }
 }

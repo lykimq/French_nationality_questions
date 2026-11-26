@@ -24,9 +24,3 @@ export const normalizeForSearch = (text: string): string => {
         .replace(/\s+/g, " ")
         .trim();
 };
-
-/**
- * Normalizes text for comparison: lowercase, removes non-alphanumeric.
- */
-export const normalizeForComparison = (text: string): string =>
-    stripAccents(text).replace(/[^a-z0-9]/g, "");

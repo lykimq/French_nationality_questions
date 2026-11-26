@@ -21,7 +21,7 @@ export const initializeSentry = () => {
             environment: __DEV__ ? "development" : "production",
             tracesSampleRate: __DEV__ ? 1.0 : 0.1,
             enabled: !__DEV__,
-            beforeSend(event, hint) {
+            beforeSend(event) {
                 if (__DEV__) {
                     logger.debug("Sentry event captured:", event);
                 }

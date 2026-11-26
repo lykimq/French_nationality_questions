@@ -12,13 +12,11 @@ import { sharedStyles } from "../utils";
 interface DataLoadingScreenProps {
     error?: string | null;
     onRetry?: () => void;
-    isLoading?: boolean;
 }
 
 const DataLoadingScreen: React.FC<DataLoadingScreenProps> = ({
     error,
     onRetry,
-    isLoading,
 }) => {
     const { theme } = useTheme();
 

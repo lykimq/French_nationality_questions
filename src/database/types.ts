@@ -57,8 +57,3 @@ export interface QuestionRow {
     /** SHA-256 hex of the normalized question text. Used to detect duplicates. */
     readonly content_fingerprint: string;
 }
-
-export interface DbMetaRow {
-    readonly key: string;
-    readonly value: string;
-}

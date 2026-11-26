@@ -1,7 +1,5 @@
 import type { VoiceGender } from "./speechUtils";
 
-export type SpeechEngine = "cloud" | "device";
-
 export interface CloudFrenchVoice {
     identifier: string;
     name: string;
@@ -43,11 +41,4 @@ export const resolveCloudVoiceId = (
         return storedId;
     }
     return DEFAULT_CLOUD_VOICE_ID;
-};
-
-export const getCloudVoiceLabel = (voiceId: string): string => {
-    const voice = CLOUD_FRENCH_VOICES.find(
-        (entry) => entry.identifier === voiceId
-    );
-    return voice?.name ?? voiceId;
 };

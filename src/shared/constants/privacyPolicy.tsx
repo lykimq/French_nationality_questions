@@ -1,5 +1,5 @@
 import React from "react";
-import { View, Text, StyleSheet } from "react-native";
+import { View, StyleSheet } from "react-native";
 import { FormattedText } from "../components";
 import type { Theme } from "../../types";
 
@@ -9,7 +9,6 @@ interface PrivacyPolicyProps {
 
 export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ theme }) => {
     const textColor = theme.colors.text;
-    const primaryColor = theme.colors.primary;
 
     return (
         <View>

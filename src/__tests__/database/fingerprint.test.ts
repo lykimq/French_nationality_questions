@@ -4,7 +4,6 @@
 
 import {
     normalizeQuestionText,
-    computeFingerprintSync,
 } from "../../database/utils/fingerprint";
 
 describe("normalizeQuestionText", () => {
@@ -37,17 +36,5 @@ describe("normalizeQuestionText", () => {
         const once = normalizeQuestionText(text);
         const twice = normalizeQuestionText(once);
         expect(once).toBe(twice);
-    });
-
-    it("two questions differing only in punctuation get the same fingerprint", () => {
-        const a = computeFingerprintSync("Qu'est-ce que la liberté ?");
-        const b = computeFingerprintSync("Qu'est-ce que la liberté");
-        expect(a).toBe(b);
-    });
-
-    it("genuinely different questions get different fingerprints", () => {
-        const a = computeFingerprintSync("Qu'est-ce que la liberté ?");
-        const b = computeFingerprintSync("Qu'est-ce que l'égalité ?");
-        expect(a).not.toBe(b);
     });
 });

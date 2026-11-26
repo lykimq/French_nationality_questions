@@ -1,8 +1,5 @@
 const sharedModuleNameMapper = {
     "^@/(.*)$": "<rootDir>/src/$1",
-    "^firebase/app$": "<rootDir>/src/__tests__/__mocks__/firebase-app.js",
-    "\\.(png|jpg|jpeg|gif|svg|webp)$":
-        "<rootDir>/src/__tests__/__mocks__/fileMock.js",
 };
 
 const expoTransformIgnorePatterns = [
@@ -18,7 +15,6 @@ const projects = [
         testPathIgnorePatterns: [
             "/node_modules/",
             "/test-utils",
-            "/e2e",
             "<rootDir>/functions/",
         ],
         setupFilesAfterEnv: ["<rootDir>/jest.setup.unit.js"],
@@ -38,25 +34,13 @@ const projects = [
         displayName: "integration",
         preset: "jest-expo",
         transformIgnorePatterns: expoTransformIgnorePatterns,
-        setupFiles: ["<rootDir>/jest.setup.globals.js"],
         setupFilesAfterEnv: ["<rootDir>/jest.setup.js"],
         testMatch: ["**/__tests__/**/*.test.tsx", "**/*.test.tsx"],
         testPathIgnorePatterns: [
             "/node_modules/",
             "/test-utils",
-            "/e2e",
             "<rootDir>/functions/",
         ],
-        moduleNameMapper: sharedModuleNameMapper,
-    },
-    {
-        displayName: "e2e",
-        preset: "jest-expo",
-        transformIgnorePatterns: expoTransformIgnorePatterns,
-        setupFiles: ["<rootDir>/jest.setup.globals.js"],
-        setupFilesAfterEnv: ["<rootDir>/jest.setup.js"],
-        testMatch: ["**/e2e/**/*.test.tsx"],
-        testPathIgnorePatterns: ["/node_modules/", "/test-utils"],
         moduleNameMapper: sharedModuleNameMapper,
     },
 ];

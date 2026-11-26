@@ -23,7 +23,7 @@ A modern React Native / Expo mobile application designed to help you prepare for
 ### 🌐 Technical Excellence
 
 - **Offline First**: Questions are bundled with the app and read from a local SQLite database; Firebase is used only for cloud speech.
-- **Cross-Platform**: Optimized for iOS, Android, and the Web.
+- **Platforms**: Built for Android and iOS (the project is used and tested on Android).
 - **Modern Stack**: Built with React Native 0.81, Expo 54, and TypeScript.
 
 ---
@@ -53,7 +53,7 @@ A modern React Native / Expo mobile application designed to help you prepare for
     ```bash
     make run
     ```
-    _Alternatively, use `make android`, `make ios`, or `make web` for platform-specific targets._
+    _Alternatively, use `make android` or `make ios` for platform-specific targets._
 
 ---
 
