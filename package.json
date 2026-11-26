@@ -5,7 +5,6 @@
   "scripts": {
     "start": "expo start",
     "android": "expo run:android",
-    "ios": "expo run:ios",
     "format": "prettier --write \"**/*.{json,js,ts,tsx,md}\"",
     "format:json": "prettier --write \"src/data/**/*.json\"",
     "format:check": "prettier --check \"**/*.{json,js,ts,tsx,md}\"",

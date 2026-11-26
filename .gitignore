@@ -20,8 +20,6 @@ yarn-error.log
 .yarn/
 .yarnrc.yml
 
-# CocoaPods
-/ios/Pods/
 
 # Android
 android/app/build/
@@ -120,12 +118,6 @@ secrets/
 *.credentials
 credentials.json
 
-# iOS sensitive files
-ios/.xcode.env
-ios/Pods/
-ios/*.xcworkspace/xcuserdata/
-ios/*.xcodeproj/xcuserdata/
-ios/*.xcodeproj/project.xcworkspace/xcuserdata/
 .vercel
 
 # Android NDK/CMake build cache

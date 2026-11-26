@@ -1,5 +1,5 @@
-.PHONY: help setup install android android-fast android-run apk ios run start dev \
-       test clean clean-android clean-ios clean-all \
+.PHONY: help setup install android android-fast android-run apk run start dev \
+       test clean clean-android clean-all \
        devices lint format
 
 # Firebase project id from .env (single source of truth)
@@ -149,9 +149,6 @@ dev: ## Start Expo dev server
 start-go: ## Start Expo with Expo Go support
 	npx expo start --go
 
-ios: ## Build and run on iOS simulator
-	npx expo run:ios
-
 # ------------------------------------------------------------------
 # Test
 # ------------------------------------------------------------------
@@ -182,9 +179,6 @@ devices: ## List connected Android devices
 
 clean-android: ## Clean Android build artifacts
 	cd android && ./gradlew clean
-
-clean-ios: ## Clean iOS build artifacts
-	cd ios && xcodebuild clean 2>/dev/null; rm -rf ios/build
 
 clean: ## Remove node_modules and lock file
 	rm -rf node_modules package-lock.json
