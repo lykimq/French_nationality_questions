@@ -102,9 +102,26 @@ One screen serves the Search tab, and the search bar on Home opens the same scre
 
 A figure is a diagram built from labeled blocks. `src/data/knowledge/visuals.json` maps a question id to a figure and to the parts of it that the question asks about (`focus`). `QuestionCard` shows the figure under the answer through `VisualFigure`, and a tap opens it full screen. In a figure, a highlighted block takes the chapter color and shows its detail lines; with `"expand": false` the block is only highlighted. A figure can start with all details closed (the timelines do), so each question opens only the periods it names.
 
-Every line of text in a figure comes from the answers in the livret; the only facts that do not are the membership lists of the Europe map, described below. A test checks that each id in `visuals.json` exists in the database and that each highlighted part exists in its figure. The maps (`FranceMap`, `EuropeMap`, `OverseasMap`) draw SVG with `react-native-svg` above the matching list or timeline, which takes the same highlight. Their shapes are in `src/visuals/geo`, written by `python3 -I scripts/buildMapData.py <folder>` from the Natural Earth 10 m countries, admin-1 and rivers files (public domain, https://github.com/nvkelso/natural-earth-vector). The script projects the coordinates (Lambert conformal conic for France and Europe, equirectangular for the world), joins the department borders into region borders and simplifies the lines. Label and marker positions in the script are drawing data. The Europe map colors the 27 members and the 6 founders from lists in the script; the livret answers give only the count, so those lists are not from the livret. A new native module needs `npx expo run:android` once.
+Every line of text in a figure comes from the answers in the livret; the figures add no fact. A test checks that each id in `visuals.json` exists in the database and that each highlighted part exists in its figure. To add a figure, write one component in `src/visuals`, list its parts in `figureData.ts`, register it in `registry.tsx`, and map the questions in `visuals.json`.
 
-To add a figure, write one component in `src/visuals`, list its parts in `figureData.ts`, register it in `registry.tsx`, and map the questions in `visuals.json`.
+#### Maps
+
+A map is a figure that draws SVG with `react-native-svg` above the list or timeline of the same topic, which takes the same highlight. `FranceMap` shows borders, seas, mountains, rivers, big cities and prefectures. `EuropeMap` shows the six founders, the 27 members, the countries that joined in 1973 and the 2020 exit of the United Kingdom. `OverseasMap` shows the 12 territories on a world map, plus a Caribbean inset when the question is about the Antilles. The parts a question can highlight are listed in `figureData.ts`.
+
+Hand-kept lists that must match the livret:
+
+- `FOUNDERS`, `JOINED_1973`, `EU_MEMBERS` and `TERRITORIES` (with the status of each territory) in `scripts/buildMapData.py`: they follow the European table and the overseas answers of the livret. `EU_MEMBERS` also holds the code of northern Cyprus, so that Cyprus is drawn whole.
+- `BIG_CITIES`, `PREFECTURES` and `RIVER_CITIES` in `FranceMap.tsx`: the cities drawn for each question.
+
+Label and marker positions in the script are drawing data.
+
+The shapes are in `src/visuals/geo` and are committed. They are generated because hand-written coordinates would be hard to check and to redo. Run the script only to change the maps, with a folder holding the [Natural Earth](https://github.com/nvkelso/natural-earth-vector) (public domain) files `ne_10m_admin_0_countries.geojson`, `ne_10m_admin_1_states_provinces.geojson` and `ne_10m_rivers_lake_centerlines.geojson`:
+
+```bash
+python3 -I scripts/buildMapData.py <folder with the three geojson files>
+```
+
+The script projects the coordinates (Lambert conformal conic for France and Europe, equirectangular for the world and the Antilles inset), joins the borders of the metropolitan departments into region borders, and simplifies the lines to keep the files near 200 KB in total. Do not edit the generated files by hand. `react-native-svg` is a native module, so rebuild the app once with `npx expo run:android` after adding it.
 
 ---
 
