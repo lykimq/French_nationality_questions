@@ -26,3 +26,6 @@ build/
 .DS_Store
 Thumbs.db
 
+
+# Map data written by scripts/buildMapData.py
+src/visuals/geo/

@@ -3,7 +3,9 @@ import AgesLadder from "./AgesLadder";
 import EuFlagFigure from "./EuFlagFigure";
 import EuropeTimeline from "./EuropeTimeline";
 import FranceGeography from "./FranceGeography";
-import OverseasFigure from "./OverseasFigure";
+import EuropeMap from "./EuropeMap";
+import FranceMap from "./FranceMap";
+import OverseasMap from "./OverseasMap";
 import HistoryTimeline from "./HistoryTimeline";
 import InstitutionsDiagram from "./InstitutionsDiagram";
 import SymbolsFigure from "./SymbolsFigure";
@@ -41,9 +43,17 @@ export const FIGURES: Readonly<Record<FigureId, Figure>> = {
         title: "Le drapeau européen",
         Component: EuFlagFigure,
     },
-    overseas: {
+    overseasMap: {
         title: "Les territoires d'outre-mer",
-        Component: OverseasFigure,
+        Component: OverseasMap,
+    },
+    europeMap: {
+        title: "L'Europe",
+        Component: EuropeMap,
+    },
+    franceMap: {
+        title: "La carte de la France",
+        Component: FranceMap,
     },
     europeTimeline: {
         title: "Les étapes de la construction européenne",

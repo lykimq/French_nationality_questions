@@ -133,3 +133,4 @@ android/app/.cxx/
 
 # Sentry properties
 **/sentry.properties
+__pycache__/

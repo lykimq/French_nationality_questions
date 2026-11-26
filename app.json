@@ -15,7 +15,8 @@
           "project": "react-native"
         }
       ],
-      "expo-sqlite"
+      "expo-sqlite",
+      "expo-font"
     ],
     "splash": {
       "image": "./assets/splash-icon.png",
