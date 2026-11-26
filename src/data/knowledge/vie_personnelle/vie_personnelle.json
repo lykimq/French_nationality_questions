@@ -748,6 +748,18 @@
             "question": "Pratiquez-vous des activités ensemble ?",
             "explanation": "Oui, nous aimons (activité, par exemple : randonner, cuisiner, visiter des musées) ensemble. Cela nous aide à renforcer notre lien.",
             "image": null
+        },
+        {
+            "id": "vpi_l_128",
+            "question": "Qui est le Président de la République actuellement ?",
+            "explanation": "Emmanuel Macron, élu le 7 mai 2017 et réélu le 24 avril 2022 (le mandat dure cinq ans).\n\nSource : elysee.fr, consulté le 26 novembre 2026. Une réponse sur une personne en fonction peut changer : vérifiez-la avant l'entretien.",
+            "image": null
+        },
+        {
+            "id": "vpi_l_129",
+            "question": "Qui est la présidente de l'Assemblée nationale actuellement ?",
+            "explanation": "Yaël Braun-Pivet, élue par les députés le 18 juillet 2024.\n\nSource : presidence.assemblee-nationale.fr, consulté le 26 novembre 2026. Une réponse sur une personne en fonction peut changer : vérifiez-la avant l'entretien.",
+            "image": null
         }
     ]
 }
