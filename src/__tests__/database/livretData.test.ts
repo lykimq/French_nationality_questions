@@ -95,7 +95,7 @@ describe("question groups", () => {
         const personal = groups[groups.length - 1].questions;
         expect([personal[0].id, personal[personal.length - 1].id]).toEqual([
             "vpi_l_1",
-            "vpi_l_127",
+            "vpi_l_129",
         ]);
     });
 });
